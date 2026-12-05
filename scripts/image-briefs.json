@@ -1,0 +1,611 @@
+[
+  {
+    "id": "hadico",
+    "idea": "Ilustración artística de la Tierra primitiva con océano de magma, volcanes e impactos, o de la colisión que formó la Luna",
+    "searchTerms": [
+      "Hadean Earth artist impression",
+      "Giant impact hypothesis illustration",
+      "Jack Hills zircon"
+    ]
+  },
+  {
+    "id": "arcaico",
+    "idea": "Estromatolitos vivos de Shark Bay (Australia), el mejor análogo actual del Arcaico",
+    "searchTerms": [
+      "Stromatolites Shark Bay",
+      "Hamelin Pool stromatolites"
+    ]
+  },
+  {
+    "id": "eoarcaico",
+    "idea": "Muestra del gneis de Acasta o rocas del cinturón de Isua",
+    "searchTerms": [
+      "Acasta gneiss",
+      "Isua greenstone belt"
+    ]
+  },
+  {
+    "id": "paleoarcaico",
+    "idea": "Estromatolito fósil de Pilbara o de Strelley Pool",
+    "searchTerms": [
+      "Strelley Pool stromatolite",
+      "Pilbara stromatolite fossil",
+      "Barberton greenstone belt"
+    ]
+  },
+  {
+    "id": "mesoarcaico",
+    "idea": "Tapete microbiano o afloramiento de rocas del Mesoarcaico",
+    "searchTerms": [
+      "microbial mat",
+      "Pongola Supergroup",
+      "Archean greenstone outcrop"
+    ]
+  },
+  {
+    "id": "neoarcaico",
+    "idea": "Roca de hierro bandeado (capas rojas y grises)",
+    "searchTerms": [
+      "banded iron formation",
+      "Hamersley banded iron"
+    ]
+  },
+  {
+    "id": "proterozoico",
+    "idea": "Fósil de *Dickinsonia* o reconstrucción de la fauna de Ediacara",
+    "searchTerms": [
+      "Dickinsonia fossil",
+      "Ediacaran biota reconstruction"
+    ]
+  },
+  {
+    "id": "paleoproterozoico",
+    "idea": "Cráter/cúpula de Vredefort desde el espacio o rocas oxidadas (lechos rojos)",
+    "searchTerms": [
+      "Vredefort crater satellite",
+      "Grypania fossil"
+    ]
+  },
+  {
+    "id": "siderico",
+    "idea": "Formación de hierro bandeado pulida",
+    "searchTerms": [
+      "banded iron formation polished",
+      "Huronian glaciation tillite"
+    ]
+  },
+  {
+    "id": "riacico",
+    "idea": "Fósiles de Franceville o roca del Complejo de Bushveld",
+    "searchTerms": [
+      "Francevillian biota",
+      "Bushveld Igneous Complex"
+    ]
+  },
+  {
+    "id": "orosirico",
+    "idea": "Estructura de impacto de Vredefort o Sudbury desde satélite",
+    "searchTerms": [
+      "Vredefort Dome",
+      "Sudbury Basin satellite"
+    ]
+  },
+  {
+    "id": "estaterico",
+    "idea": "Acritarco al microscopio",
+    "searchTerms": [
+      "acritarch microfossil",
+      "Proterozoic acritarch"
+    ]
+  },
+  {
+    "id": "mesoproterozoico",
+    "idea": "Fósil o recreación de *Bangiomorpha* o algas rojas filamentosas",
+    "searchTerms": [
+      "Bangiomorpha",
+      "Rodinia supercontinent map"
+    ]
+  },
+  {
+    "id": "calimico",
+    "idea": "Mapa paleogeográfico de Columbia o estratos sedimentarios proterozoicos",
+    "searchTerms": [
+      "Columbia supercontinent",
+      "Proterozoic sedimentary rocks"
+    ]
+  },
+  {
+    "id": "ectasico",
+    "idea": "Diques volcánicos o fósiles de algas proterozoicas",
+    "searchTerms": [
+      "Mackenzie dike swarm",
+      "Mesoproterozoic fossil algae"
+    ]
+  },
+  {
+    "id": "estenico",
+    "idea": "Mapa de Rodinia o *Bangiomorpha*",
+    "searchTerms": [
+      "Rodinia",
+      "Bangiomorpha pubescens"
+    ]
+  },
+  {
+    "id": "neoproterozoico",
+    "idea": "Ilustración de la \"Tierra bola de nieve\"",
+    "searchTerms": [
+      "Snowball Earth illustration"
+    ]
+  },
+  {
+    "id": "tonico",
+    "idea": "Microfósiles de amebas con concha (vasos) o algas",
+    "searchTerms": [
+      "vase-shaped microfossil",
+      "Tonian fossil"
+    ]
+  },
+  {
+    "id": "criogenico",
+    "idea": "Ilustración de la Tierra totalmente helada",
+    "searchTerms": [
+      "Snowball Earth",
+      "Cryogenian glacial deposit"
+    ]
+  },
+  {
+    "id": "ediacarico",
+    "idea": "Fósil de *Dickinsonia* o de *Charnia*, o reconstrucción de un fondo marino ediacárico",
+    "searchTerms": [
+      "Charnia",
+      "Ediacaran seafloor reconstruction",
+      "Dickinsonia costata"
+    ]
+  },
+  {
+    "id": "fanerozoico",
+    "idea": "Composición o reconstrucción con fauna diversa; alternativa: fósil de trilobites como icono del inicio del eón",
+    "searchTerms": [
+      "Burgess Shale fauna reconstruction",
+      "trilobite fossil"
+    ]
+  },
+  {
+    "id": "paleozoico",
+    "idea": "Fósil de trilobites",
+    "searchTerms": [
+      "trilobite fossil",
+      "Paleozoic marine diorama"
+    ]
+  },
+  {
+    "id": "cambrico",
+    "idea": "Reconstrucción de *Anomalocaris* o de la fauna de Burgess Shale",
+    "searchTerms": [
+      "Anomalocaris reconstruction",
+      "Burgess Shale reconstruction"
+    ]
+  },
+  {
+    "id": "terreneuviense",
+    "idea": "Huella fósil de *Treptichnus pedum* o pequeña fauna con concha",
+    "searchTerms": [
+      "Treptichnus pedum",
+      "small shelly fauna"
+    ]
+  },
+  {
+    "id": "serie-2-cambrico",
+    "idea": "Fósil de Chengjiang o trilobite del Cámbrico inferior",
+    "searchTerms": [
+      "Chengjiang biota fossil",
+      "Archaeocyatha"
+    ]
+  },
+  {
+    "id": "miaolingiense",
+    "idea": "Fósil o reconstrucción de *Hallucigenia*, *Opabinia* o *Marrella*",
+    "searchTerms": [
+      "Opabinia",
+      "Marrella splendens fossil",
+      "Hallucigenia"
+    ]
+  },
+  {
+    "id": "furongiense",
+    "idea": "Trilobites del Cámbrico superior",
+    "searchTerms": [
+      "Furongian trilobite",
+      "Cambrian trilobite fossil"
+    ]
+  },
+  {
+    "id": "ordovicico",
+    "idea": "Diorama o reconstrucción de un fondo marino ordovícico con nautiloideos",
+    "searchTerms": [
+      "Ordovician seabed diorama",
+      "Cameroceras",
+      "Ordovician reconstruction"
+    ]
+  },
+  {
+    "id": "ordovicico-inferior",
+    "idea": "Fósil de graptolito",
+    "searchTerms": [
+      "graptolite fossil"
+    ]
+  },
+  {
+    "id": "ordovicico-medio",
+    "idea": "Nautiloideo ortocono fósil o hepática actual como análogo",
+    "searchTerms": [
+      "orthoceras fossil",
+      "Ordovician cryptospore"
+    ]
+  },
+  {
+    "id": "ordovicico-superior",
+    "idea": "Fósil de coral tabulado o de trilobite del Ordovícico superior",
+    "searchTerms": [
+      "Late Ordovician fossil",
+      "tabulate coral fossil"
+    ]
+  },
+  {
+    "id": "silurico",
+    "idea": "Reconstrucción de un euriptérido o de *Cooksonia*",
+    "searchTerms": [
+      "Eurypterus reconstruction",
+      "Cooksonia reconstruction"
+    ]
+  },
+  {
+    "id": "llandovery",
+    "idea": "Graptolitos silúricos",
+    "searchTerms": [
+      "Silurian graptolite"
+    ]
+  },
+  {
+    "id": "wenlock",
+    "idea": "*Cooksonia* fósil o reconstrucción",
+    "searchTerms": [
+      "Cooksonia"
+    ]
+  },
+  {
+    "id": "ludlow",
+    "idea": "Fósil de euriptérido",
+    "searchTerms": [
+      "Eurypterus fossil"
+    ]
+  },
+  {
+    "id": "pridoli",
+    "idea": "Fósil de acantodio o pez silúrico",
+    "searchTerms": [
+      "acanthodian fossil",
+      "Silurian fish"
+    ]
+  },
+  {
+    "id": "devonico",
+    "idea": "Reconstrucción de *Dunkleosteus* o de *Tiktaalik*",
+    "searchTerms": [
+      "Dunkleosteus reconstruction",
+      "Tiktaalik roseae"
+    ]
+  },
+  {
+    "id": "devonico-inferior",
+    "idea": "Reconstrucción del ecosistema de Rhynie o fósil de *Rhynia*",
+    "searchTerms": [
+      "Rhynie chert",
+      "Rhynia reconstruction"
+    ]
+  },
+  {
+    "id": "devonico-medio",
+    "idea": "Reconstrucción de *Wattieza* o del bosque de Gilboa",
+    "searchTerms": [
+      "Wattieza",
+      "Gilboa fossil forest"
+    ]
+  },
+  {
+    "id": "devonico-superior",
+    "idea": "*Tiktaalik* o *Acanthostega*",
+    "searchTerms": [
+      "Tiktaalik",
+      "Acanthostega reconstruction"
+    ]
+  },
+  {
+    "id": "carbonifero",
+    "idea": "Reconstrucción de un bosque pantanoso del Carbonífero",
+    "searchTerms": [
+      "Carboniferous forest reconstruction",
+      "coal swamp painting",
+      "Meganeura"
+    ]
+  },
+  {
+    "id": "misisipico",
+    "idea": "Caliza con crinoideos fósiles",
+    "searchTerms": [
+      "crinoid fossil Mississippian",
+      "crinoid limestone"
+    ]
+  },
+  {
+    "id": "misisipico-inferior",
+    "idea": "Crinoideo fósil",
+    "searchTerms": [
+      "Tournaisian fossil",
+      "crinoid fossil"
+    ]
+  },
+  {
+    "id": "misisipico-medio",
+    "idea": "Reconstrucción de un tetrápodo del Carbonífero inferior",
+    "searchTerms": [
+      "Westlothiana",
+      "Visean tetrapod"
+    ]
+  },
+  {
+    "id": "misisipico-superior",
+    "idea": "Reconstrucción de *Stethacanthus*",
+    "searchTerms": [
+      "Stethacanthus"
+    ]
+  },
+  {
+    "id": "pensilvanico",
+    "idea": "Reconstrucción de un bosque de carbón con *Meganeura*",
+    "searchTerms": [
+      "Pennsylvanian coal forest",
+      "Lepidodendron reconstruction"
+    ]
+  },
+  {
+    "id": "pensilvanico-inferior",
+    "idea": "Reconstrucción de *Hylonomus* o acantilados fósiles de Joggins",
+    "searchTerms": [
+      "Hylonomus",
+      "Joggins Fossil Cliffs"
+    ]
+  },
+  {
+    "id": "pensilvanico-medio",
+    "idea": "Fósil de helecho del Carbonífero o de Mazon Creek",
+    "searchTerms": [
+      "Mazon Creek fossil",
+      "Tullimonstrum"
+    ]
+  },
+  {
+    "id": "pensilvanico-superior",
+    "idea": "Reconstrucción de *Meganeura*",
+    "searchTerms": [
+      "Meganeura",
+      "Arthropleura"
+    ]
+  },
+  {
+    "id": "permico",
+    "idea": "Reconstrucción de *Dimetrodon*",
+    "searchTerms": [
+      "Dimetrodon reconstruction",
+      "Permian landscape"
+    ]
+  },
+  {
+    "id": "cisuraliense",
+    "idea": "*Dimetrodon* o *Edaphosaurus*",
+    "searchTerms": [
+      "Dimetrodon",
+      "Edaphosaurus"
+    ]
+  },
+  {
+    "id": "guadalupiense",
+    "idea": "Reconstrucción de *Moschops* o el arrecife fósil del Capitán (Guadalupe Mountains)",
+    "searchTerms": [
+      "Moschops",
+      "Guadalupe Mountains El Capitan reef"
+    ]
+  },
+  {
+    "id": "lopingiense",
+    "idea": "Gorgonópsido (*Inostrancevia*) o *Scutosaurus*",
+    "searchTerms": [
+      "Inostrancevia",
+      "Scutosaurus",
+      "gorgonopsid"
+    ]
+  },
+  {
+    "id": "mesozoico",
+    "idea": "Reconstrucción de dinosaurios en su paisaje",
+    "searchTerms": [
+      "Mesozoic dinosaurs reconstruction"
+    ]
+  },
+  {
+    "id": "triasico",
+    "idea": "Reconstrucción de *Coelophysis* o de *Lystrosaurus*",
+    "searchTerms": [
+      "Coelophysis reconstruction",
+      "Lystrosaurus",
+      "Triassic landscape"
+    ]
+  },
+  {
+    "id": "triasico-inferior",
+    "idea": "*Lystrosaurus*",
+    "searchTerms": [
+      "Lystrosaurus"
+    ]
+  },
+  {
+    "id": "triasico-medio",
+    "idea": "*Nothosaurus* o *Tanystropheus*",
+    "searchTerms": [
+      "Nothosaurus",
+      "Tanystropheus"
+    ]
+  },
+  {
+    "id": "triasico-superior",
+    "idea": "*Plateosaurus* o *Herrerasaurus*",
+    "searchTerms": [
+      "Plateosaurus",
+      "Herrerasaurus"
+    ]
+  },
+  {
+    "id": "jurasico",
+    "idea": "Reconstrucción de saurópodos o fósil de *Archaeopteryx* (ejemplar de Berlín)",
+    "searchTerms": [
+      "Brachiosaurus reconstruction",
+      "Archaeopteryx Berlin specimen",
+      "Jurassic landscape"
+    ]
+  },
+  {
+    "id": "jurasico-inferior",
+    "idea": "Ictiosaurio fósil o *Dilophosaurus*",
+    "searchTerms": [
+      "Ichthyosaur fossil Lyme Regis",
+      "Dilophosaurus"
+    ]
+  },
+  {
+    "id": "jurasico-medio",
+    "idea": "*Megalosaurus*",
+    "searchTerms": [
+      "Megalosaurus"
+    ]
+  },
+  {
+    "id": "jurasico-superior",
+    "idea": "*Stegosaurus* o *Diplodocus*",
+    "searchTerms": [
+      "Stegosaurus reconstruction",
+      "Diplodocus"
+    ]
+  },
+  {
+    "id": "cretacico",
+    "idea": "Reconstrucción de *Tyrannosaurus* y *Triceratops*",
+    "searchTerms": [
+      "Tyrannosaurus reconstruction",
+      "Triceratops",
+      "Cretaceous landscape"
+    ]
+  },
+  {
+    "id": "cretacico-inferior",
+    "idea": "*Iguanodon* o *Microraptor*",
+    "searchTerms": [
+      "Iguanodon reconstruction",
+      "Microraptor",
+      "Concavenator"
+    ]
+  },
+  {
+    "id": "cretacico-superior",
+    "idea": "*Tyrannosaurus rex* o ilustración del impacto de Chicxulub",
+    "searchTerms": [
+      "Tyrannosaurus rex reconstruction",
+      "Chicxulub impact illustration"
+    ]
+  },
+  {
+    "id": "cenozoico",
+    "idea": "Megafauna del Cenozoico (por ejemplo, mamuts o mamíferos del Eoceno)",
+    "searchTerms": [
+      "Cenozoic mammals reconstruction",
+      "Pleistocene megafauna"
+    ]
+  },
+  {
+    "id": "paleogeno",
+    "idea": "Fósil de Messel (por ejemplo, *Darwinius* o un caballo primitivo)",
+    "searchTerms": [
+      "Messel pit fossil",
+      "Eohippus reconstruction"
+    ]
+  },
+  {
+    "id": "paleoceno",
+    "idea": "Reconstrucción de *Titanoboa*",
+    "searchTerms": [
+      "Titanoboa"
+    ]
+  },
+  {
+    "id": "eoceno",
+    "idea": "*Basilosaurus* o fósil de Messel",
+    "searchTerms": [
+      "Basilosaurus",
+      "Darwinius masillae"
+    ]
+  },
+  {
+    "id": "oligoceno",
+    "idea": "Reconstrucción de *Paraceratherium*",
+    "searchTerms": [
+      "Paraceratherium"
+    ]
+  },
+  {
+    "id": "neogeno",
+    "idea": "Paisaje de sabana con fauna del Mioceno o megalodón",
+    "searchTerms": [
+      "Miocene fauna reconstruction",
+      "Megalodon reconstruction"
+    ]
+  },
+  {
+    "id": "mioceno",
+    "idea": "Megalodón o dientes de sable del Mioceno",
+    "searchTerms": [
+      "Otodus megalodon",
+      "Machairodus"
+    ]
+  },
+  {
+    "id": "plioceno",
+    "idea": "Esqueleto de Lucy o huellas de Laetoli",
+    "searchTerms": [
+      "Lucy Australopithecus skeleton",
+      "Laetoli footprints"
+    ]
+  },
+  {
+    "id": "cuaternario",
+    "idea": "Reconstrucción de mamuts lanudos en la estepa",
+    "searchTerms": [
+      "woolly mammoth reconstruction",
+      "Ice age fauna"
+    ]
+  },
+  {
+    "id": "pleistoceno",
+    "idea": "Mamut lanudo o reproducción del arte rupestre de Altamira",
+    "searchTerms": [
+      "woolly mammoth",
+      "Altamira bison"
+    ]
+  },
+  {
+    "id": "holoceno",
+    "idea": "Paisaje agrícola antiguo o yacimiento neolítico",
+    "searchTerms": [
+      "Neolithic agriculture",
+      "Göbekli Tepe"
+    ]
+  }
+]

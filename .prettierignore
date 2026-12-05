@@ -1,0 +1,7 @@
+dist
+node_modules
+docs
+src/data/timeline.json
+scripts/image-briefs.json
+scripts/image-candidates.json
+scripts/image-candidates.html

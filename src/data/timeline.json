@@ -1,0 +1,4508 @@
+[
+  {
+    "id": "hadico",
+    "slug": "hadico",
+    "rank": "eon",
+    "parentId": null,
+    "order": 0,
+    "name": {
+      "es": "Hádico"
+    },
+    "startMa": 4567,
+    "endMa": 4031,
+    "approximate": true,
+    "color": "#AE027E",
+    "image": {
+      "file": "/images/segments/hadico",
+      "alt": {
+        "es": "Paisaje volcánico al rojo vivo con ríos de lava, volcanes en erupción, rayos y meteoritos cayendo, bajo una Luna enorme que ocupa buena parte del cielo."
+      },
+      "caption": {
+        "es": "Recreación artística de la Tierra en el Hádico: lava, volcanes, impactos de meteoritos y una Luna mucho más cercana que hoy."
+      },
+      "author": "Tim Bertelink",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hadean.png",
+      "modified": false
+    },
+    "summary": {
+      "es": "El primer capítulo de la Tierra, desde su formación hace unos 4.567 millones de años. Un planeta joven, muy caliente y bombardeado por meteoritos, del que casi no quedan rocas: solo diminutos cristales de circón."
+    },
+    "climate": {
+      "es": "Al principio la superficie es un océano de magma. A medida que se enfría se forma una atmósfera de vapor de agua, CO₂ y nitrógeno, sin oxígeno libre. Los circones de Jack Hills (Australia), de hasta 4.400 millones de años, sugieren que ya había agua líquida y quizá océanos muy pronto."
+    },
+    "life": {
+      "es": "No hay pruebas firmes de vida. Algunos estudios proponen indicios químicos muy antiguos, pero siguen en debate."
+    },
+    "geography": {
+      "es": "Una corteza primitiva que se forma y se destruye una y otra vez. El nombre viene de Hades, el inframundo griego, por las condiciones infernales."
+    },
+    "keyEvents": {
+      "es": [
+        "Formación de la Tierra a partir del disco de polvo y gas del Sol joven (~4.567 Ma)",
+        "Choque con un cuerpo del tamaño de Marte (Tea) que origina la Luna (~4.500 Ma)",
+        "Diferenciación del núcleo de hierro y del manto",
+        "Primeros océanos",
+        "Posible bombardeo intenso tardío de asteroides (hipótesis discutida)"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Britannica, *Hadean Eon*",
+        "url": "https://www.britannica.com/science/Hadean-Eon"
+      },
+      {
+        "title": "Wilde, S.A. et al. (2001). Evidence from detrital zircons for the existence of continental crust and oceans on the Earth 4.4 Gyr ago. *Nature* 409: 175-178."
+      },
+      {
+        "title": "Wikipedia ES, *Hádico*",
+        "url": "https://es.wikipedia.org/wiki/Hádico"
+      }
+    ]
+  },
+  {
+    "id": "arcaico",
+    "slug": "arcaico",
+    "rank": "eon",
+    "parentId": null,
+    "order": 1,
+    "name": {
+      "es": "Arcaico"
+    },
+    "startMa": 4031,
+    "endMa": 2500,
+    "uncertaintyMa": 3,
+    "color": "#F0047F",
+    "image": {
+      "file": "/images/segments/arcaico",
+      "alt": {
+        "es": "Montículos oscuros y redondeados de estromatolitos bajo agua clara y poco profunda, sobre un fondo de arena blanca."
+      },
+      "caption": {
+        "es": "Estromatolitos vivos en Hamelin Pool, Shark Bay (Australia). Los microbios que los construyen dejaron estructuras parecidas en rocas de hace unos 3.480 millones de años."
+      },
+      "author": "Phil Whitehouse from London, United Kingdom",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hamelin_Pool_(Stromatolites)_(2051681803).jpg",
+      "modified": false
+    },
+    "summary": {
+      "es": "El eón en el que aparece la vida. Se forman los primeros fragmentos estables de continente y los microbios construyen estromatolitos, rocas formadas por capas de tapetes microbianos. Al final, unas bacterias empiezan a producir oxígeno."
+    },
+    "climate": {
+      "es": "El Sol brilla un 20-25 % menos que hoy, pero la Tierra no se congela gracias a una atmósfera rica en CO₂ y metano (la \"paradoja del Sol joven débil\"). La atmósfera carece casi por completo de oxígeno."
+    },
+    "life": {
+      "es": "Solo microbios: bacterias y arqueas. Los estromatolitos de Pilbara (Australia), de unos 3.480 millones de años, están entre las pruebas de vida más antiguas aceptadas. Hacia el final aparecen las cianobacterias, que hacen la fotosíntesis liberando oxígeno."
+    },
+    "geography": {
+      "es": "Pequeños núcleos continentales (cratones) rodeados de océano. Se discute si ya funcionaba la tectónica de placas como hoy. Posibles primeros supercontinentes (Vaalbara, Kenorland)."
+    },
+    "keyEvents": {
+      "es": [
+        "Rocas más antiguas conservadas (gneis de Acasta, Canadá, ~4.030 Ma)",
+        "Primeras pruebas de vida",
+        "Primeros estromatolitos",
+        "Formación de grandes depósitos de hierro bandeado",
+        "Inicio de la fotosíntesis oxigénica"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Britannica, *Archean Eon*",
+        "url": "https://www.britannica.com/science/Archean-Eon"
+      },
+      {
+        "title": "Allwood, A.C. et al. (2006). Stromatolite reef from the Early Archaean era of Australia. *Nature* 441: 714-718."
+      },
+      {
+        "title": "Wikipedia ES, *Arcaico*",
+        "url": "https://es.wikipedia.org/wiki/Arcaico"
+      }
+    ]
+  },
+  {
+    "id": "eoarcaico",
+    "slug": "eoarcaico",
+    "rank": "era",
+    "parentId": "arcaico",
+    "order": 0,
+    "name": {
+      "es": "Eoarcaico"
+    },
+    "startMa": 4031,
+    "endMa": 3600,
+    "uncertaintyMa": 3,
+    "color": "#DA037F",
+    "image": {
+      "file": "/images/segments/eoarcaico",
+      "alt": {
+        "es": "Bloque de roca pulida con bandas onduladas grises y negras."
+      },
+      "caption": {
+        "es": "Formación de hierro bandeado de Isua (Groenlandia), de unos 3.800 millones de años, una de las rocas más antiguas de la Tierra. Museo Field de Chicago."
+      },
+      "author": "James St. John",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Graphitic_BIF_(meta-BIF)_(Eoarchean,_3.8_Ga;_Isua_Supracrustal_Belt,_southwestern_Greenland)_(15056531391).jpg",
+      "modified": false
+    },
+    "summary": {
+      "es": "La \"aurora\" del Arcaico. De esta época son las rocas más antiguas que se conservan en la superficie terrestre."
+    },
+    "climate": {
+      "es": "Océanos ya formados, atmósfera sin oxígeno, bombardeo de meteoritos todavía frecuente."
+    },
+    "life": {
+      "es": "Posibles indicios químicos de vida (carbono de origen biológico) en rocas de Isua (Groenlandia), de unos 3.700-3.800 millones de años, aún discutidos."
+    },
+    "geography": {
+      "es": "Primeros fragmentos de corteza continental, como el gneis de Acasta (Canadá) y el cinturón de Isua (Groenlandia)."
+    },
+    "keyEvents": {
+      "es": [
+        "Gneis de Acasta (~4.030 Ma)",
+        "Rocas de Isua (~3.800 Ma)",
+        "Posibles primeras señales de vida"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Britannica, *Eoarchean Era*",
+        "url": "https://www.britannica.com/science/Eoarchean-Era"
+      },
+      {
+        "title": "Bowring, S.A. & Williams, I.S. (1999). Priscoan (4.00-4.03 Ga) orthogneisses from northwestern Canada. *Contrib. Mineral. Petrol.* 134: 3-16."
+      }
+    ]
+  },
+  {
+    "id": "paleoarcaico",
+    "slug": "paleoarcaico",
+    "rank": "era",
+    "parentId": "arcaico",
+    "order": 1,
+    "name": {
+      "es": "Paleoarcaico"
+    },
+    "startMa": 3600,
+    "endMa": 3200,
+    "color": "#F4449F",
+    "image": {
+      "file": "/images/segments/paleoarcaico",
+      "alt": {
+        "es": "Estromatolito fósil cortado: capas finas y onduladas de tonos amarillos y ocres."
+      },
+      "caption": {
+        "es": "Estromatolito del Paleoarcaico, formado capa a capa por tapetes de microbios. Museo de Historia Natural de Toulouse."
+      },
+      "author": "Didier Descouens",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stromatolithe_Pal%C3%A9oarch%C3%A9en_-_MNHT.PAL.2009.10.1.jpg",
+      "modified": false
+    },
+    "summary": {
+      "es": "La era de los fósiles más antiguos ampliamente aceptados: estromatolitos y microfósiles de bacterias."
+    },
+    "climate": {
+      "es": "Cálido, con océanos extensos y atmósfera sin oxígeno."
+    },
+    "life": {
+      "es": "Estromatolitos de Pilbara (Australia, ~3.480 Ma) y de Barberton (Sudáfrica). Comunidades microbianas en aguas someras."
+    },
+    "geography": {
+      "es": "Cratones de Pilbara y Kaapvaal, que algunos autores unen en un primer supercontinente, Vaalbara."
+    },
+    "keyEvents": {
+      "es": [
+        "Formación Dresser y Strelley Pool (Pilbara) con estromatolitos",
+        "Cinturón de rocas verdes de Barberton",
+        "Capas de esférulas de grandes impactos de meteoritos"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Britannica, *Paleoarchean Era*",
+        "url": "https://www.britannica.com/science/Paleoarchean-Era"
+      },
+      {
+        "title": "Allwood, A.C. et al. (2006), *Nature* 441: 714-718."
+      }
+    ]
+  },
+  {
+    "id": "mesoarcaico",
+    "slug": "mesoarcaico",
+    "rank": "era",
+    "parentId": "arcaico",
+    "order": 2,
+    "name": {
+      "es": "Mesoarcaico"
+    },
+    "startMa": 3200,
+    "endMa": 2800,
+    "color": "#F768A9",
+    "image": {
+      "file": "/images/segments/mesoarcaico",
+      "alt": {
+        "es": "Superficie anaranjada y rugosa de un tapete microbiano en agua poco profunda."
+      },
+      "caption": {
+        "es": "Tapete microbiano en una fuente termal de Yellowstone (EE. UU.). Comunidades microbianas parecidas cubrían las aguas someras del Mesoarcaico."
+      },
+      "author": "Alicejmichel",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Microbial_mat_-_asessions.jpg",
+      "modified": false
+    },
+    "summary": {
+      "es": "Los continentes crecen y se hacen más estables. Hay indicios de las primeras glaciaciones y de que la vida microbiana se diversifica."
+    },
+    "climate": {
+      "es": "Primeras huellas de glaciación, en el Supergrupo Pongola (Sudáfrica, ~2.900 Ma)."
+    },
+    "life": {
+      "es": "Tapetes microbianos en aguas someras y probablemente en tierra firme húmeda."
+    },
+    "geography": {
+      "es": "Crecimiento de los cratones; posible inicio de una tectónica de placas parecida a la actual."
+    },
+    "keyEvents": {
+      "es": [
+        "Glaciación de Pongola",
+        "Crecimiento de los cratones de Kaapvaal y Pilbara"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Britannica, *Mesoarchean Era*",
+        "url": "https://www.britannica.com/science/Mesoarchean-Era"
+      }
+    ]
+  },
+  {
+    "id": "neoarcaico",
+    "slug": "neoarcaico",
+    "rank": "era",
+    "parentId": "arcaico",
+    "order": 3,
+    "name": {
+      "es": "Neoarcaico"
+    },
+    "startMa": 2800,
+    "endMa": 2500,
+    "color": "#F99BC1",
+    "image": {
+      "file": "/images/segments/neoarcaico",
+      "alt": {
+        "es": "Roca pulida con bandas rojas de jaspe y bandas grises de hierro, plegadas en el centro."
+      },
+      "caption": {
+        "es": "Jaspilita de la Formación de hierro de Temagami (Canadá), de unos 2.700 millones de años: hierro bandeado formado cuando el oxígeno reaccionó con el hierro del mar."
+      },
+      "author": "James St. John",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jaspilite_banded_iron_formation_(BIF)_(Temagami_Iron-Formation,_Neoarchean,_2.736_Ga;_iron_mine_at_or_near_Temagami,_southeastern_Ontario,_Canada)_2_(14872602219).jpg",
+      "modified": false
+    },
+    "summary": {
+      "es": "Las cianobacterias ya producen oxígeno. Ese oxígeno reacciona con el hierro disuelto en el mar y forma enormes depósitos de hierro bandeado, la principal fuente de hierro que usamos hoy."
+    },
+    "climate": {
+      "es": "Atmósfera todavía pobre en oxígeno, aunque con \"soplos\" temporales de oxígeno."
+    },
+    "life": {
+      "es": "Cianobacterias y estromatolitos abundantes."
+    },
+    "geography": {
+      "es": "Posible supercontinente Kenorland. Grandes cuencas marinas con depósitos de hierro."
+    },
+    "keyEvents": {
+      "es": [
+        "Generalización de la fotosíntesis oxigénica",
+        "Formaciones de hierro bandeado (Hamersley, Australia)",
+        "Preparación de la Gran Oxidación"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Britannica, *Neoarchean Era*",
+        "url": "https://www.britannica.com/science/Neoarchean-Era"
+      },
+      {
+        "title": "Britannica, *banded-iron formation*",
+        "url": "https://www.britannica.com/science/banded-iron-formation"
+      }
+    ]
+  },
+  {
+    "id": "proterozoico",
+    "slug": "proterozoico",
+    "rank": "eon",
+    "parentId": null,
+    "order": 2,
+    "name": {
+      "es": "Proterozoico"
+    },
+    "startMa": 2500,
+    "endMa": 538.8,
+    "color": "#F73563",
+    "image": {
+      "file": "/images/segments/proterozoico",
+      "alt": {
+        "es": "Fósil ovalado de Dickinsonia, con finos surcos que salen de una línea central, marcado en una roca rojiza."
+      },
+      "caption": {
+        "es": "Fósil de Dickinsonia en el Parque Nacional Nilpena Ediacara (Australia). Forma parte de la fauna de Ediacara, los primeros animales grandes, al final del Proterozoico."
+      },
+      "author": "Citronnel",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dickinsonia_observed_in_situ_at_Nilpena_Ediacara_National_Park.jpg",
+      "modified": false
+    },
+    "summary": {
+      "es": "El eón más largo, casi 2.000 millones de años. El oxígeno llega a la atmósfera, aparecen las células complejas (eucariotas), la Tierra se congela casi por completo al menos dos veces y, al final, surgen los primeros animales."
+    },
+    "climate": {
+      "es": "Grandes cambios: la Gran Oxidación (~2.400 Ma), la glaciación huroniana y las glaciaciones globales del Criogénico (\"Tierra bola de nieve\")."
+    },
+    "life": {
+      "es": "De bacterias a eucariotas, algas, primeros organismos con reproducción sexual y, al final, la fauna de Ediacara, los primeros animales grandes."
+    },
+    "geography": {
+      "es": "Se forman y se rompen varios supercontinentes: Columbia (Nuna) y Rodinia."
+    },
+    "keyEvents": {
+      "es": [
+        "Gran Oxidación",
+        "Primeros eucariotas",
+        "Reproducción sexual",
+        "Glaciaciones globales",
+        "Fauna de Ediacara"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Britannica, *Proterozoic Eon*",
+        "url": "https://www.britannica.com/science/Proterozoic-Eon"
+      },
+      {
+        "title": "Wikipedia ES, *Proterozoico*",
+        "url": "https://es.wikipedia.org/wiki/Proterozoico"
+      }
+    ]
+  },
+  {
+    "id": "paleoproterozoico",
+    "slug": "paleoproterozoico",
+    "rank": "era",
+    "parentId": "proterozoico",
+    "order": 0,
+    "name": {
+      "es": "Paleoproterozoico"
+    },
+    "startMa": 2500,
+    "endMa": 1600,
+    "color": "#F74370",
+    "image": {
+      "file": "/images/segments/paleoproterozoico",
+      "alt": {
+        "es": "Losa de roca rojiza con varias marcas finas en forma de espiral."
+      },
+      "caption": {
+        "es": "Fósiles de *Grypania spiralis* de Míchigan (EE. UU.), un posible alga en espiral visible a simple vista. CosmoCaixa, Barcelona."
+      },
+      "author": "Xvazquez",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grypania_spiralis.JPG",
+      "modified": false
+    },
+    "summary": {
+      "es": "La era en que la atmósfera se llena de oxígeno por primera vez. Este cambio transforma la química del planeta y abre la puerta a la vida compleja."
+    },
+    "climate": {
+      "es": "La Gran Oxidación elimina parte del metano de la atmósfera y provoca la glaciación huroniana, una de las más largas de la historia."
+    },
+    "life": {
+      "es": "Aparecen los primeros eucariotas, células con núcleo. *Grypania*, un posible alga en espiral visible a simple vista, tiene unos 1.870 millones de años."
+    },
+    "geography": {
+      "es": "Se forma el supercontinente Columbia (Nuna)."
+    },
+    "keyEvents": {
+      "es": [
+        "Gran Oxidación (~2.400-2.100 Ma)",
+        "Glaciación huroniana",
+        "Impactos de Vredefort (~2.020 Ma, el mayor cráter conocido) y Sudbury (~1.850 Ma)",
+        "Formación de Columbia"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Britannica, *Paleoproterozoic Era*",
+        "url": "https://www.britannica.com/science/Paleoproterozoic-Era"
+      },
+      {
+        "title": "Lyons, T.W., Reinhard, C.T. & Planavsky, N.J. (2014). The rise of oxygen in Earth's early ocean and atmosphere. *Nature* 506: 307-315."
+      }
+    ]
+  },
+  {
+    "id": "siderico",
+    "slug": "siderico",
+    "rank": "period",
+    "parentId": "paleoproterozoico",
+    "order": 0,
+    "name": {
+      "es": "Sidérico"
+    },
+    "startMa": 2500,
+    "endMa": 2300,
+    "color": "#F74F7C",
+    "image": {
+      "file": "/images/segments/siderico",
+      "alt": {
+        "es": "Pared de roca con capas rojas, marrones y grises perfectamente horizontales."
+      },
+      "caption": {
+        "es": "Hierro bandeado en Dales Gorge (Australia Occidental). El Sidérico es la época de máxima formación de estas rocas."
+      },
+      "author": "Graeme Churchard from Bristol, UK",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banded_iron_formation_Dales_Gorge.jpg",
+      "modified": false
+    },
+    "summary": {
+      "es": "Su nombre viene del griego *sideros*, hierro. Es el momento de máxima formación de hierro bandeado, justo cuando el oxígeno empieza a acumularse en la atmósfera."
+    },
+    "climate": {
+      "es": "Comienzo de la glaciación huroniana."
+    },
+    "life": {
+      "es": "Cianobacterias y microbios; el oxígeno que producen resulta tóxico para muchos microbios anaerobios."
+    },
+    "geography": {
+      "es": "Cratones dispersos tras la rotura de los bloques arcaicos."
+    },
+    "keyEvents": {
+      "es": [
+        "Inicio de la Gran Oxidación (~2.400 Ma)",
+        "Máximo de las formaciones de hierro bandeado",
+        "Inicio de la glaciación huroniana"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Britannica, *Siderian Period*",
+        "url": "https://www.britannica.com/science/Siderian-Period"
+      }
+    ]
+  },
+  {
+    "id": "riacico",
+    "slug": "riacico",
+    "rank": "period",
+    "parentId": "paleoproterozoico",
+    "order": 1,
+    "name": {
+      "es": "Riácico"
+    },
+    "startMa": 2300,
+    "endMa": 2050,
+    "color": "#F75B89",
+    "image": {
+      "file": "/images/segments/riacico",
+      "alt": {
+        "es": "Fósil plano y ondulado, de color ocre, sobre fondo negro."
+      },
+      "caption": {
+        "es": "Fósil de la biota de Franceville (Gabón), de unos 2.100 millones de años. Algunos lo interpretan como uno de los primeros organismos multicelulares; es muy debatido."
+      },
+      "author": "Ventus55",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gabonionta_II.jpg",
+      "modified": false
+    },
+    "summary": {
+      "es": "De *rhyax*, corriente de lava. Gigantescas intrusiones de magma, como el Complejo de Bushveld (Sudáfrica), que hoy es la mayor fuente de platino del mundo."
+    },
+    "climate": {
+      "es": "Final de la glaciación huroniana. Gran alteración del ciclo del carbono (excursión de Lomagundi)."
+    },
+    "life": {
+      "es": "La biota de Franceville (Gabón, ~2.100 Ma) muestra estructuras que algunos interpretan como los primeros organismos multicelulares, aunque es muy debatido."
+    },
+    "geography": {
+      "es": "Formación de cinturones montañosos que preceden a Columbia."
+    },
+    "keyEvents": {
+      "es": [
+        "Complejo ígneo de Bushveld (~2.060 Ma)",
+        "Excursión isotópica de Lomagundi",
+        "Biota de Franceville"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Britannica, *Rhyacian Period*",
+        "url": "https://www.britannica.com/science/Rhyacian-Period"
+      },
+      {
+        "title": "El Albani, A. et al. (2010). Large colonial organisms with coordinated growth in oxygenated environments 2.1 Gyr ago. *Nature* 466: 100-104."
+      }
+    ]
+  },
+  {
+    "id": "orosirico",
+    "slug": "orosirico",
+    "rank": "period",
+    "parentId": "paleoproterozoico",
+    "order": 2,
+    "name": {
+      "es": "Orosírico"
+    },
+    "startMa": 2050,
+    "endMa": 1800,
+    "color": "#F76898",
+    "image": {
+      "file": "/images/segments/orosirico",
+      "alt": {
+        "es": "Imagen de satélite de un paisaje marrón y verde con un arco de colinas que marca los restos de un cráter."
+      },
+      "caption": {
+        "es": "La cúpula de Vredefort (Sudáfrica) desde el satélite Landsat 8. Mide unos 90 km y es lo que queda del mayor cráter de impacto conocido."
+      },
+      "author": "NASA",
+      "license": "Dominio público",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing#Material_in_the_public_domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blast_From_the_Past-_Vredefort_Crater_(154502_-_lrg).jpg",
+      "modified": false
+    },
+    "summary": {
+      "es": "De *oroseira*, cordillera. Choques entre continentes levantan cordilleras en casi todos los continentes y se forma el supercontinente Columbia. También caen dos de los mayores meteoritos conocidos."
+    },
+    "climate": {
+      "es": "Atmósfera ya con oxígeno, aunque en niveles muy inferiores a los actuales."
+    },
+    "life": {
+      "es": "Microbios y probables primeros eucariotas (*Grypania*)."
+    },
+    "geography": {
+      "es": "Ensamblaje de Columbia (Nuna)."
+    },
+    "keyEvents": {
+      "es": [
+        "Impacto de Vredefort (~2.020 Ma, Sudáfrica)",
+        "Impacto de Sudbury (~1.850 Ma, Canadá)",
+        "Orogenias que forman Columbia"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Britannica, *Orosirian Period*",
+        "url": "https://www.britannica.com/science/Orosirian-Period"
+      }
+    ]
+  },
+  {
+    "id": "estaterico",
+    "slug": "estaterico",
+    "rank": "period",
+    "parentId": "paleoproterozoico",
+    "order": 3,
+    "name": {
+      "es": "Estatérico"
+    },
+    "startMa": 1800,
+    "endMa": 1600,
+    "color": "#F875A7",
+    "image": {
+      "file": "/images/segments/estaterico",
+      "alt": {
+        "es": "Río que cae en pequeñas cascadas entre bloques de roca rosada."
+      },
+      "caption": {
+        "es": "Cuarcita de Sioux en las cataratas de Sioux Falls (EE. UU.), de 1.650 a 1.700 millones de años: arenas antiguas convertidas en roca sobre un continente ya estable."
+      },
+      "author": "James St. John",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sioux_Falls_%26_Sioux_Quartzite_(Paleoproterozoic,_1.65-1.70_Ga;_Falls_Park,_Sioux_Falls,_South_Dakota,_USA)_11.jpg",
+      "modified": false
+    },
+    "summary": {
+      "es": "De *statheros*, estable. Los continentes se estabilizan dentro de Columbia y aparecen los primeros fósiles de eucariotas indiscutibles."
+    },
+    "climate": {
+      "es": "Relativamente estable."
+    },
+    "life": {
+      "es": "Microfósiles de eucariotas (acritarcos) en China (Grupo Changcheng, ~1.650 Ma)."
+    },
+    "geography": {
+      "es": "Columbia completamente formado."
+    },
+    "keyEvents": {
+      "es": [
+        "Estabilización de Columbia",
+        "Primeros eucariotas aceptados"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Britannica, *Statherian Period*",
+        "url": "https://www.britannica.com/science/Statherian-Period"
+      }
+    ]
+  },
+  {
+    "id": "mesoproterozoico",
+    "slug": "mesoproterozoico",
+    "rank": "era",
+    "parentId": "proterozoico",
+    "order": 1,
+    "name": {
+      "es": "Mesoproterozoico"
+    },
+    "startMa": 1600,
+    "endMa": 1000,
+    "color": "#FDB462",
+    "image": {
+      "file": "/images/segments/mesoproterozoico",
+      "alt": {
+        "es": "Corte pulido de roca con capas onduladas en forma de cúpula, en tonos rojizos y verdes."
+      },
+      "caption": {
+        "es": "Estromatolitos del Supergrupo Belt, en el Parque Nacional de los Glaciares (EE. UU.), formados por tapetes microbianos en el Mesoproterozoico."
+      },
+      "author": "James St. John",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stromatolites,_Belt_Supergroup,_Glacier_National_Park.jpg",
+      "modified": false
+    },
+    "summary": {
+      "es": "A menudo llamada \"el billón aburrido\" por su estabilidad climática y química. En realidad, en esta era los eucariotas se diversifican y aparece la reproducción sexual."
+    },
+    "climate": {
+      "es": "Estable, sin glaciaciones conocidas. Océanos con poco oxígeno en profundidad."
+    },
+    "life": {
+      "es": "Algas rojas (*Bangiomorpha*, ~1.050 Ma), el primer organismo conocido con reproducción sexual."
+    },
+    "geography": {
+      "es": "Columbia se fragmenta y, al final, se forma el supercontinente Rodinia con la orogenia de Grenville."
+    },
+    "keyEvents": {
+      "es": [
+        "Rotura de Columbia",
+        "Aparición de la reproducción sexual",
+        "Formación de Rodinia"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Britannica, *Mesoproterozoic Era*",
+        "url": "https://www.britannica.com/science/Mesoproterozoic-Era"
+      },
+      {
+        "title": "Butterfield, N.J. (2000). *Bangiomorpha pubescens* n. gen., n. sp. *Paleobiology* 26: 386-404."
+      }
+    ]
+  },
+  {
+    "id": "calimico",
+    "slug": "calimico",
+    "rank": "period",
+    "parentId": "mesoproterozoico",
+    "order": 0,
+    "name": {
+      "es": "Calímico"
+    },
+    "startMa": 1600,
+    "endMa": 1400,
+    "color": "#FDC07A",
+    "image": {
+      "file": "/images/segments/calimico",
+      "alt": {
+        "es": "Superficie de roca clara dividida en polígonos por grietas rellenas."
+      },
+      "caption": {
+        "es": "Grietas de desecación en sedimentos del Supergrupo Belt (Parque Nacional de los Glaciares, EE. UU.): barro que se secó al sol hace más de 1.400 millones de años."
+      },
+      "author": "James St. John",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mudcracks_(Belt_Supergroup,_Mesoproterozoic;_Logan_Pass,_Glacier_National_Park,_Montana,_USA)_2.jpg",
+      "modified": false
+    },
+    "summary": {
+      "es": "De *calymma*, cobertura. Grandes plataformas de sedimentos cubren los continentes mientras Columbia empieza a fragmentarse."
+    },
+    "climate": {
+      "es": "Estable."
+    },
+    "life": {
+      "es": "Eucariotas unicelulares y comunidades microbianas."
+    },
+    "geography": {
+      "es": "Inicio de la rotura de Columbia; extensas coberteras sedimentarias."
+    },
+    "keyEvents": {
+      "es": [
+        "Inicio de la fragmentación de Columbia",
+        "Expansión de plataformas sedimentarias"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Britannica, *Calymmian Period*",
+        "url": "https://www.britannica.com/science/Calymmian-Period"
+      }
+    ]
+  },
+  {
+    "id": "ectasico",
+    "slug": "ectasico",
+    "rank": "period",
+    "parentId": "mesoproterozoico",
+    "order": 1,
+    "name": {
+      "es": "Ectásico"
+    },
+    "startMa": 1400,
+    "endMa": 1200,
+    "color": "#FDCC8A",
+    "image": {
+      "file": "/images/segments/ectasico",
+      "alt": {
+        "es": "Mapa del globo con los continentes de hace 1.260 millones de años en tonos verdes y ocres sobre fondo gris."
+      },
+      "caption": {
+        "es": "Reconstrucción de los continentes hace unos 1.260 millones de años, en pleno Ectásico."
+      },
+      "author": "Sammy2012",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1260_Ma_paleoglobe.png",
+      "modified": false
+    },
+    "summary": {
+      "es": "De *ectasis*, extensión. Las plataformas sedimentarias siguen expandiéndose y hay grandes episodios volcánicos."
+    },
+    "climate": {
+      "es": "Estable."
+    },
+    "life": {
+      "es": "Diversificación de eucariotas, incluidas algas."
+    },
+    "geography": {
+      "es": "Provincia ígnea de Mackenzie (Canadá, ~1.270 Ma), uno de los mayores enjambres de diques de la Tierra."
+    },
+    "keyEvents": {
+      "es": [
+        "Gran provincia ígnea de Mackenzie",
+        "Diversificación de algas"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Britannica, *Ectasian Period*",
+        "url": "https://www.britannica.com/science/Ectasian-Period"
+      }
+    ]
+  },
+  {
+    "id": "estenico",
+    "slug": "estenico",
+    "rank": "period",
+    "parentId": "mesoproterozoico",
+    "order": 2,
+    "name": {
+      "es": "Esténico"
+    },
+    "startMa": 1200,
+    "endMa": 1000,
+    "color": "#FED99A",
+    "image": {
+      "file": "/images/segments/estenico",
+      "alt": {
+        "es": "Mapa del globo con los continentes de hace 1.040 millones de años, en tonos verdes y ocres sobre fondo gris."
+      },
+      "caption": {
+        "es": "Reconstrucción de los continentes hace unos 1.040 millones de años, mientras se forma el supercontinente Rodinia."
+      },
+      "author": "Sammy2012",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1040_Ma_paleoglobe.png",
+      "modified": false
+    },
+    "summary": {
+      "es": "De *stenos*, estrecho, por sus estrechas franjas de rocas metamórficas. Se forma el supercontinente Rodinia y aparece la reproducción sexual."
+    },
+    "climate": {
+      "es": "Estable."
+    },
+    "life": {
+      "es": "*Bangiomorpha pubescens* (~1.050 Ma), alga roja, el primer organismo conocido con reproducción sexual."
+    },
+    "geography": {
+      "es": "Orogenia de Grenville y ensamblaje de Rodinia; Rift del Medio Continente en Norteamérica (~1.100 Ma)."
+    },
+    "keyEvents": {
+      "es": [
+        "Formación de Rodinia",
+        "Primera reproducción sexual conocida"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Britannica, *Stenian Period*",
+        "url": "https://www.britannica.com/science/Stenian-Period"
+      }
+    ]
+  },
+  {
+    "id": "neoproterozoico",
+    "slug": "neoproterozoico",
+    "rank": "era",
+    "parentId": "proterozoico",
+    "order": 2,
+    "name": {
+      "es": "Neoproterozoico"
+    },
+    "startMa": 1000,
+    "endMa": 538.8,
+    "color": "#FEB342",
+    "image": {
+      "file": "/images/segments/neoproterozoico",
+      "alt": {
+        "es": "Primer plano de roca gris con muchas capas finas, oscuras y claras, alternas."
+      },
+      "caption": {
+        "es": "Ritmitas glaciares del Neoproterozoico en el desierto de Mojave (EE. UU.): capas depositadas bajo el hielo durante las glaciaciones de la «Tierra bola de nieve»."
+      },
+      "author": "James St. John",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Snowball_Earth_glacial_rhythmites_(Neoproterozoic;_Mojave_Desert,_California,_USA)_7.jpg",
+      "modified": false
+    },
+    "summary": {
+      "es": "Una era de extremos: Rodinia se rompe, la Tierra se congela casi por completo y, después, aparecen los primeros animales."
+    },
+    "climate": {
+      "es": "Glaciaciones globales del Criogénico (\"Tierra bola de nieve\") y nueva subida del oxígeno."
+    },
+    "life": {
+      "es": "Algas, protistas, primeras esponjas y la fauna de Ediacara."
+    },
+    "geography": {
+      "es": "Rotura de Rodinia y formación de Gondwana al final."
+    },
+    "keyEvents": {
+      "es": [
+        "Fragmentación de Rodinia",
+        "Glaciaciones sturtiana y marinoana",
+        "Fauna de Ediacara"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Britannica, *Neoproterozoic Era*",
+        "url": "https://www.britannica.com/science/Neoproterozoic-Era"
+      }
+    ]
+  },
+  {
+    "id": "tonico",
+    "slug": "tonico",
+    "rank": "period",
+    "parentId": "neoproterozoico",
+    "order": 0,
+    "name": {
+      "es": "Tónico"
+    },
+    "startMa": 1000,
+    "endMa": 720,
+    "endApproximate": true,
+    "color": "#FEBF4E",
+    "image": {
+      "file": "/images/segments/tonico",
+      "alt": {
+        "es": "Corte pulido de roca con columnas de capas curvas, rosadas y grises."
+      },
+      "caption": {
+        "es": "Estromatolitos de la Formación Bitter Springs (Australia), de unos 850 millones de años. Colección del Cranbrook Institute of Science (EE. UU.)."
+      },
+      "author": "James St. John",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stromatolites_(Bitter_Springs_Formation,_Neoproterozoic,_850_Ma;_Amadeus_Basin,_Australia)_2_(17371900891).jpg",
+      "modified": false
+    },
+    "summary": {
+      "es": "De *tonas*, estiramiento. Rodinia empieza a estirarse y romperse, y la vida eucariota se diversifica."
+    },
+    "climate": {
+      "es": "Templado, hasta el inicio de las glaciaciones globales."
+    },
+    "life": {
+      "es": "Algas verdes y rojas, amebas con concha; posibles primeros animales (indicios químicos de esponjas, debatidos)."
+    },
+    "geography": {
+      "es": "Inicio de la rotura de Rodinia."
+    },
+    "keyEvents": {
+      "es": [
+        "Fragmentación de Rodinia",
+        "Diversificación de eucariotas"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Britannica, *Tonian Period*",
+        "url": "https://www.britannica.com/science/Tonian-Period"
+      }
+    ]
+  },
+  {
+    "id": "criogenico",
+    "slug": "criogenico",
+    "rank": "period",
+    "parentId": "neoproterozoico",
+    "order": 1,
+    "name": {
+      "es": "Criogénico"
+    },
+    "startMa": 720,
+    "endMa": 635,
+    "approximate": true,
+    "endApproximate": true,
+    "color": "#FECC5C",
+    "image": {
+      "file": "/images/segments/criogenico",
+      "alt": {
+        "es": "La Tierra vista desde el espacio, casi completamente cubierta de hielo blanco."
+      },
+      "caption": {
+        "es": "Recreación artística de una Tierra helada. Así pudo verse el planeta en las glaciaciones del Criogénico, cuando el hielo llegó casi hasta el ecuador."
+      },
+      "author": "Oleg Kuznetsov - 3depix - http://3depix.com/",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Snowball_Huronian.jpg",
+      "modified": false
+    },
+    "summary": {
+      "es": "De *cryos*, frío. Dos glaciaciones cubren de hielo el planeta casi hasta el ecuador: la hipótesis de la \"Tierra bola de nieve\"."
+    },
+    "climate": {
+      "es": "Glaciación sturtiana (~717-660 Ma) y marinoana (~650-635 Ma). Al final, deshielo brusco por la acumulación de CO₂ volcánico."
+    },
+    "life": {
+      "es": "La vida sobrevive en refugios. Posibles esponjas primitivas."
+    },
+    "geography": {
+      "es": "Continentes de Rodinia dispersos en latitudes bajas."
+    },
+    "keyEvents": {
+      "es": [
+        "Glaciación sturtiana",
+        "Glaciación marinoana",
+        "Carbonatos de techo tras el deshielo"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Britannica, *Cryogenian Period*",
+        "url": "https://www.britannica.com/science/Cryogenian-Period"
+      },
+      {
+        "title": "Hoffman, P.F. et al. (1998). A Neoproterozoic snowball Earth. *Science* 281: 1342-1346."
+      }
+    ]
+  },
+  {
+    "id": "ediacarico",
+    "slug": "ediacarico",
+    "rank": "period",
+    "parentId": "neoproterozoico",
+    "order": 2,
+    "name": {
+      "es": "Ediacárico"
+    },
+    "startMa": 635,
+    "endMa": 538.8,
+    "approximate": true,
+    "color": "#FED96A",
+    "image": {
+      "file": "/images/segments/ediacarico",
+      "alt": {
+        "es": "Maqueta de un fondo marino con organismos en forma de hoja, discos y colchones acolchados."
+      },
+      "caption": {
+        "es": "Diorama del fondo marino del Ediacárico en el Museo de Historia Natural del Estado de Nebraska (EE. UU.), con organismos blandos de la fauna de Ediacara."
+      },
+      "author": "James St. John",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diorama_of_an_Ediacaran_seafloor_(44695869355).jpg",
+      "modified": false
+    },
+    "summary": {
+      "es": "Aparecen los primeros organismos complejos grandes: la fauna de Ediacara, seres blandos con formas de hoja, disco o colchón. Fue el primer periodo nuevo añadido a la escala en más de un siglo (2004)."
+    },
+    "climate": {
+      "es": "Recuperación tras las glaciaciones; glaciación de Gaskiers (~580 Ma)."
+    },
+    "life": {
+      "es": "*Dickinsonia*, *Charnia*, *Kimberella*; primeros rastros de animales que se desplazan y primeras conchas (*Cloudina*)."
+    },
+    "geography": {
+      "es": "Formación de Gondwana."
+    },
+    "keyEvents": {
+      "es": [
+        "Fauna de Ediacara (~575-539 Ma)",
+        "Primeros animales móviles",
+        "Primeros esqueletos"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Britannica, *Ediacaran Period*",
+        "url": "https://www.britannica.com/science/Ediacaran-Period"
+      },
+      {
+        "title": "Knoll, A.H. et al. (2006). The Ediacaran Period: a new addition to the geologic time scale. *Lethaia* 39: 13-30."
+      }
+    ]
+  },
+  {
+    "id": "fanerozoico",
+    "slug": "fanerozoico",
+    "rank": "eon",
+    "parentId": null,
+    "order": 3,
+    "name": {
+      "es": "Fanerozoico"
+    },
+    "startMa": 538.8,
+    "endMa": 0,
+    "uncertaintyMa": 0.2,
+    "color": "#9AD9DD",
+    "image": {
+      "file": "/images/segments/fanerozoico",
+      "alt": {
+        "es": "Gran fósil de trilobites en una placa de roca ovalada: cuerpo segmentado con un eje central y costillas a ambos lados, expuesto sobre fondo oscuro."
+      },
+      "caption": {
+        "es": "Fósil de trilobites en el Museo del Desierto de Saltillo (México). Estos artrópodos marinos son uno de los iconos de la explosión cámbrica, con la que empieza el Fanerozoico."
+      },
+      "author": "Juan Carlos Fonseca Mata",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trilobite_fossil,_Desert_Museum.jpg",
+      "modified": false
+    },
+    "summary": {
+      "es": "\"Vida visible\" en griego. Empieza con la explosión cámbrica y llega hasta hoy. Es solo el último 12 % de la historia de la Tierra, pero en él ocurre casi todo lo que reconocemos: peces, bosques, dinosaurios, mamíferos y humanos."
+    },
+    "climate": {
+      "es": "Alterna épocas de invernadero muy cálidas con edades de hielo (finales del Ordovícico, finales del Paleozoico y el Cuaternario)."
+    },
+    "life": {
+      "es": "Aparecen casi todos los grupos de animales, las plantas colonizan la tierra firme y la biodiversidad crece, interrumpida por cinco grandes extinciones masivas."
+    },
+    "geography": {
+      "es": "Los continentes se reúnen en Pangea (~335-175 Ma) y después se separan hasta su posición actual."
+    },
+    "keyEvents": {
+      "es": [
+        "Explosión cámbrica",
+        "Colonización de la tierra firme",
+        "Las \"cinco grandes\" extinciones (Ordovícico-Silúrico, Devónico superior, Pérmico-Triásico, Triásico-Jurásico y Cretácico-Paleógeno)",
+        "Pangea",
+        "Aparición del ser humano"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Britannica, *Phanerozoic Eon*",
+        "url": "https://www.britannica.com/science/Phanerozoic-Eon"
+      },
+      {
+        "title": "Wikipedia ES, *Fanerozoico*",
+        "url": "https://es.wikipedia.org/wiki/Fanerozoico"
+      }
+    ]
+  },
+  {
+    "id": "paleozoico",
+    "slug": "paleozoico",
+    "rank": "era",
+    "parentId": "fanerozoico",
+    "order": 0,
+    "name": {
+      "es": "Paleozoico"
+    },
+    "startMa": 538.8,
+    "endMa": 251.902,
+    "uncertaintyMa": 0.2,
+    "color": "#99C08D",
+    "image": {
+      "file": "/images/segments/paleozoico",
+      "alt": {
+        "es": "Trilobite fósil dorado, con el cuerpo dividido en tres lóbulos, sobre una losa de roca."
+      },
+      "caption": {
+        "es": "Trilobite fósil en el Museo Geológico de Henan (China). Los trilobites vivieron durante todo el Paleozoico y se extinguieron al final del Pérmico."
+      },
+      "author": "Gary Todd",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fossil_Trilobite_(with_cast).jpg",
+      "modified": false
+    },
+    "summary": {
+      "es": "\"Vida antigua\". Empieza con la explosión de la vida animal en el mar y termina con la mayor extinción de la historia. Entre medias, las plantas y los animales conquistan la tierra firme."
+    },
+    "climate": {
+      "es": "Muy variable: invernaderos cálidos y dos grandes edades de hielo (Ordovícico final y Carbonífero-Pérmico)."
+    },
+    "life": {
+      "es": "Trilobites, peces, primeras plantas terrestres, bosques, insectos, anfibios y los primeros reptiles y sinápsidos."
+    },
+    "geography": {
+      "es": "Los continentes, dispersos al principio, se unen al final en el supercontinente Pangea."
+    },
+    "keyEvents": {
+      "es": [
+        "Explosión cámbrica",
+        "Colonización de la tierra",
+        "Primeros bosques",
+        "Formación de Pangea",
+        "Extinción del Pérmico-Triásico"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Britannica, *Paleozoic Era*",
+        "url": "https://www.britannica.com/science/Paleozoic-Era"
+      },
+      {
+        "title": "UCMP, *The Paleozoic Era*",
+        "url": "https://ucmp.berkeley.edu/paleozoic/paleozoic.php"
+      }
+    ]
+  },
+  {
+    "id": "cambrico",
+    "slug": "cambrico",
+    "rank": "period",
+    "parentId": "paleozoico",
+    "order": 0,
+    "name": {
+      "es": "Cámbrico"
+    },
+    "startMa": 538.8,
+    "endMa": 485.4,
+    "uncertaintyMa": 0.2,
+    "color": "#7FA056",
+    "image": {
+      "file": "/images/segments/cambrico",
+      "alt": {
+        "es": "Ilustración de un fondo marino oscuro junto a un gran escarpe, con animales cámbricos nadando y animales luminiscentes en grupo."
+      },
+      "caption": {
+        "es": "Recreación artística de la fauna de Burgess Shale (Canadá), uno de los yacimientos más famosos del Cámbrico."
+      },
+      "author": "PaleoEquii",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burgess_Shale_reconstruction.jpg",
+      "modified": false
+    },
+    "summary": {
+      "es": "El periodo de la \"explosión cámbrica\": en pocos millones de años aparecen casi todos los grandes grupos de animales actuales, muchos con conchas, ojos y patas articuladas."
+    },
+    "climate": {
+      "es": "Cálido, sin casquetes polares, con el nivel del mar muy alto."
+    },
+    "life": {
+      "es": "Trilobites, *Anomalocaris* (el gran depredador), *Opabinia*, *Hallucigenia*, esponjas, primeros cordados como *Pikaia*. La tierra firme está casi desierta."
+    },
+    "geography": {
+      "es": "Gondwana en el hemisferio sur; Laurentia, Báltica y Siberia como continentes separados."
+    },
+    "keyEvents": {
+      "es": [
+        "Explosión cámbrica",
+        "Yacimientos de Chengjiang (China, ~518 Ma) y Burgess Shale (Canadá, ~508 Ma)",
+        "Primeros trilobites (~521 Ma)"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Britannica, *Cambrian Period*",
+        "url": "https://www.britannica.com/science/Cambrian-Period"
+      },
+      {
+        "title": "UCMP, *The Cambrian Period*",
+        "url": "https://ucmp.berkeley.edu/cambrian/cambrian.php"
+      },
+      {
+        "title": "Wikipedia ES, *Cámbrico*",
+        "url": "https://es.wikipedia.org/wiki/Cámbrico"
+      }
+    ]
+  },
+  {
+    "id": "terreneuviense",
+    "slug": "terreneuviense",
+    "rank": "epoch",
+    "parentId": "cambrico",
+    "order": 0,
+    "name": {
+      "es": "Terreneuviense"
+    },
+    "startMa": 538.8,
+    "endMa": 521,
+    "uncertaintyMa": 0.2,
+    "endApproximate": true,
+    "color": "#8CB06C",
+    "image": {
+      "file": "/images/segments/terreneuviense",
+      "alt": {
+        "es": "Superficie de roca gris con una fina huella fósil de excavación."
+      },
+      "caption": {
+        "es": "Huella fósil de *Treptichnus pedum*. Su primera aparición, en Terranova (Canadá), marca el inicio del Cámbrico."
+      },
+      "author": "Martin Smith",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:T_pedum_at_base_of_Cambrian.jpg",
+      "modified": false
+    },
+    "summary": {
+      "es": "El arranque del Cámbrico, definido por la primera aparición de unas huellas de excavación complejas (*Treptichnus pedum*) en Terranova (Canadá). Aún no hay trilobites."
+    },
+    "life": {
+      "es": "\"Pequeña fauna con concha\": tubos, conos y placas de animales diminutos; madrigueras cada vez más profundas."
+    },
+    "keyEvents": {
+      "es": [
+        "Primeras excavaciones complejas",
+        "Primeros esqueletos minerales diversos"
+      ]
+    },
+    "stages": {
+      "es": [
+        "Fortuniense",
+        "Piso 2"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Britannica, *Cambrian Period*",
+        "url": "https://www.britannica.com/science/Cambrian-Period"
+      },
+      {
+        "title": "UCMP, *The Cambrian Period*",
+        "url": "https://ucmp.berkeley.edu/cambrian/cambrian.php"
+      },
+      {
+        "title": "Wikipedia ES, *Cámbrico*",
+        "url": "https://es.wikipedia.org/wiki/Cámbrico"
+      }
+    ]
+  },
+  {
+    "id": "serie-2-cambrico",
+    "slug": "serie-2-cambrico",
+    "rank": "epoch",
+    "parentId": "cambrico",
+    "order": 1,
+    "name": {
+      "es": "Serie 2"
+    },
+    "startMa": 521,
+    "endMa": 509,
+    "approximate": true,
+    "endApproximate": true,
+    "color": "#99C078",
+    "image": {
+      "file": "/images/segments/serie-2-cambrico",
+      "alt": {
+        "es": "Fósil aplanado de un animal de cuerpo alargado, dividido en dos partes, sobre roca amarillenta."
+      },
+      "caption": {
+        "es": "*Vetulicola cuneatus*, de la biota de Chengjiang (China), un cordado primitivo de unos 10 cm."
+      },
+      "author": "Woudloper",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vetulicola_cuneatus,_Chengjiang_biota_1.jpg",
+      "modified": false
+    },
+    "summary": {
+      "es": "Época aún sin nombre oficial. Aparecen los trilobites y los primeros arrecifes construidos por animales (arqueociatos)."
+    },
+    "life": {
+      "es": "Biota de Chengjiang (China), con algunos de los primeros vertebrados (*Myllokunmingia*)."
+    },
+    "keyEvents": {
+      "es": [
+        "Primeros trilobites",
+        "Biota de Chengjiang (~518 Ma)",
+        "Arrecifes de arqueociatos"
+      ]
+    },
+    "stages": {
+      "es": [
+        "Piso 3",
+        "Piso 4"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Britannica, *Cambrian Period*",
+        "url": "https://www.britannica.com/science/Cambrian-Period"
+      },
+      {
+        "title": "UCMP, *The Cambrian Period*",
+        "url": "https://ucmp.berkeley.edu/cambrian/cambrian.php"
+      },
+      {
+        "title": "Wikipedia ES, *Cámbrico*",
+        "url": "https://es.wikipedia.org/wiki/Cámbrico"
+      }
+    ]
+  },
+  {
+    "id": "miaolingiense",
+    "slug": "miaolingiense",
+    "rank": "epoch",
+    "parentId": "cambrico",
+    "order": 2,
+    "name": {
+      "es": "Miaolingiense"
+    },
+    "startMa": 509,
+    "endMa": 497,
+    "approximate": true,
+    "endApproximate": true,
+    "color": "#A6CF86",
+    "image": {
+      "file": "/images/segments/miaolingiense",
+      "alt": {
+        "es": "Ilustración de un animal segmentado verde con cinco ojos y una trompa larga terminada en pinza."
+      },
+      "caption": {
+        "es": "Reconstrucción de *Opabinia regalis*, uno de los animales más extraños de Burgess Shale (Canadá)."
+      },
+      "author": "Junnn11",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20191108_Opabinia_regalis.png",
+      "modified": false
+    },
+    "summary": {
+      "es": "La época de Burgess Shale, el yacimiento canadiense que conserva con detalle excepcional animales de cuerpo blando."
+    },
+    "life": {
+      "es": "*Anomalocaris*, *Opabinia*, *Hallucigenia*, *Marrella*, *Pikaia*."
+    },
+    "keyEvents": {
+      "es": [
+        "Burgess Shale (~508 Ma)"
+      ]
+    },
+    "stages": {
+      "es": [
+        "Wuliuense",
+        "Drumiense",
+        "Guzhangiense"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Britannica, *Cambrian Period*",
+        "url": "https://www.britannica.com/science/Cambrian-Period"
+      },
+      {
+        "title": "UCMP, *The Cambrian Period*",
+        "url": "https://ucmp.berkeley.edu/cambrian/cambrian.php"
+      },
+      {
+        "title": "Wikipedia ES, *Cámbrico*",
+        "url": "https://es.wikipedia.org/wiki/Cámbrico"
+      }
+    ]
+  },
+  {
+    "id": "furongiense",
+    "slug": "furongiense",
+    "rank": "epoch",
+    "parentId": "cambrico",
+    "order": 3,
+    "name": {
+      "es": "Furongiense"
+    },
+    "startMa": 497,
+    "endMa": 485.4,
+    "approximate": true,
+    "color": "#B3E095",
+    "image": {
+      "file": "/images/segments/furongiense",
+      "alt": {
+        "es": "Placa dorada redonda clavada en una pared de roca gris estratificada."
+      },
+      "caption": {
+        "es": "El «clavo dorado» de Paibi (Hunan, China), que marca en la roca el comienzo del Furongiense, la última época del Cámbrico."
+      },
+      "author": "Woudloper",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paibian_GSSP,_Huaqiao_Formation,_Hunan,_China.jpg",
+      "modified": false
+    },
+    "summary": {
+      "es": "Última época del Cámbrico, marcada por renovaciones sucesivas de los trilobites y un gran cambio en el ciclo del carbono (evento SPICE)."
+    },
+    "life": {
+      "es": "Trilobites, braquiópodos y primeros conodontos abundantes."
+    },
+    "keyEvents": {
+      "es": [
+        "Evento SPICE (~497-494 Ma)",
+        "Extinciones de trilobites"
+      ]
+    },
+    "stages": {
+      "es": [
+        "Paibiense",
+        "Jiangshaniense",
+        "Piso 10"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Britannica, *Cambrian Period*",
+        "url": "https://www.britannica.com/science/Cambrian-Period"
+      },
+      {
+        "title": "UCMP, *The Cambrian Period*",
+        "url": "https://ucmp.berkeley.edu/cambrian/cambrian.php"
+      },
+      {
+        "title": "Wikipedia ES, *Cámbrico*",
+        "url": "https://es.wikipedia.org/wiki/Cámbrico"
+      }
+    ]
+  },
+  {
+    "id": "ordovicico",
+    "slug": "ordovicico",
+    "rank": "period",
+    "parentId": "paleozoico",
+    "order": 1,
+    "name": {
+      "es": "Ordovícico"
+    },
+    "startMa": 485.4,
+    "endMa": 443.8,
+    "uncertaintyMa": 1.9,
+    "color": "#009270",
+    "image": {
+      "file": "/images/segments/ordovicico",
+      "alt": {
+        "es": "Maqueta de un fondo marino con corales, briozoos, braquiópodos, trilobites y un nautiloideo de concha recta."
+      },
+      "caption": {
+        "es": "Diorama de un fondo marino del Ordovícico Superior en la zona de Cincinnati (EE. UU.). Museo de Historia Natural del Estado de Nebraska."
+      },
+      "author": "James St. John",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diorama_of_a_Cincinnatian_seafloor_(Late_Ordovician)_(44702899525).jpg",
+      "modified": false
+    },
+    "summary": {
+      "es": "La vida marina se diversifica como nunca antes (la Gran Biodiversificación del Ordovícico) y las primeras plantas pisan tierra firme. Acaba con una glaciación y la segunda mayor extinción de la historia."
+    },
+    "climate": {
+      "es": "Cálido durante la mayor parte; glaciación brusca al final en Gondwana, que estaba sobre el polo sur."
+    },
+    "life": {
+      "es": "Trilobites, braquiópodos, graptolitos, corales, nautiloideos gigantes (*Cameroceras*), peces sin mandíbula; primeras plantas terrestres parecidas a hepáticas."
+    },
+    "geography": {
+      "es": "Gondwana en el hemisferio sur; mar extenso sobre los continentes."
+    },
+    "keyEvents": {
+      "es": [
+        "Gran Biodiversificación del Ordovícico",
+        "Primeras plantas terrestres (~470 Ma)",
+        "Glaciación hirnantiense y extinción del final del Ordovícico (~85 % de especies marinas)"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Britannica, *Ordovician Period*",
+        "url": "https://www.britannica.com/science/Ordovician-Period"
+      },
+      {
+        "title": "UCMP, *The Ordovician*",
+        "url": "https://ucmp.berkeley.edu/ordovician/ordovician.php"
+      },
+      {
+        "title": "Wikipedia ES, *Ordovícico*",
+        "url": "https://es.wikipedia.org/wiki/Ordovícico"
+      }
+    ]
+  },
+  {
+    "id": "ordovicico-inferior",
+    "slug": "ordovicico-inferior",
+    "rank": "epoch",
+    "parentId": "ordovicico",
+    "order": 0,
+    "name": {
+      "es": "Ordovícico Inferior"
+    },
+    "startMa": 485.4,
+    "endMa": 470,
+    "uncertaintyMa": 1.9,
+    "color": "#1A9D6F",
+    "image": {
+      "file": "/images/segments/ordovicico-inferior",
+      "alt": {
+        "es": "Fósiles oscuros con forma de ramas finas y dentadas sobre roca amarillenta."
+      },
+      "caption": {
+        "es": "Graptolitos (*Pendeograptus fruticosus*) de hace unos 475 millones de años, cerca de Bendigo (Australia)."
+      },
+      "author": "Wilson44691",
+      "license": "Dominio público",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing#Material_in_the_public_domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:TetragraptusfruticosusBendigonian.jpg",
+      "modified": false
+    },
+    "summary": {
+      "es": "Comienza la gran diversificación marina. Los graptolitos, colonias flotantes, se extienden por los océanos."
+    },
+    "life": {
+      "es": "Graptolitos, trilobites, braquiópodos."
+    },
+    "keyEvents": {
+      "es": [
+        "Inicio de la Gran Biodiversificación del Ordovícico"
+      ]
+    },
+    "stages": {
+      "es": [
+        "Tremadociense",
+        "Floiense"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Britannica, *Ordovician Period*",
+        "url": "https://www.britannica.com/science/Ordovician-Period"
+      },
+      {
+        "title": "UCMP, *The Ordovician*",
+        "url": "https://ucmp.berkeley.edu/ordovician/ordovician.php"
+      },
+      {
+        "title": "Wikipedia ES, *Ordovícico*",
+        "url": "https://es.wikipedia.org/wiki/Ordovícico"
+      }
+    ]
+  },
+  {
+    "id": "ordovicico-medio",
+    "slug": "ordovicico-medio",
+    "rank": "epoch",
+    "parentId": "ordovicico",
+    "order": 1,
+    "name": {
+      "es": "Ordovícico Medio"
+    },
+    "startMa": 470,
+    "endMa": 458.4,
+    "uncertaintyMa": 1.4,
+    "color": "#4DB47E",
+    "image": {
+      "file": "/images/segments/ordovicico-medio",
+      "alt": {
+        "es": "Fósil cilíndrico de concha recta y segmentada, sobre fondo oscuro."
+      },
+      "caption": {
+        "es": "Ortoceras, un nautiloideo de concha recta encontrado en Erfoud (Marruecos). Este ejemplar es del Silúrico, pero sus parientes ya abundaban en los mares del Ordovícico."
+      },
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Orthoceras,_Erfoud,_Marruecos,_2021-01-24,_DD_001-047_FS.jpg",
+      "modified": false
+    },
+    "summary": {
+      "es": "Pico de la diversificación marina y llegada de las primeras plantas a tierra firme, conocidas por sus esporas fósiles."
+    },
+    "life": {
+      "es": "Primeras plantas terrestres (esporas, ~470 Ma); arrecifes; nautiloideos."
+    },
+    "keyEvents": {
+      "es": [
+        "Primeras plantas terrestres",
+        "Lluvia de meteoritos tras la ruptura de un asteroide (~466 Ma)"
+      ]
+    },
+    "stages": {
+      "es": [
+        "Dapingiense",
+        "Darriwiliense"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Britannica, *Ordovician Period*",
+        "url": "https://www.britannica.com/science/Ordovician-Period"
+      },
+      {
+        "title": "UCMP, *The Ordovician*",
+        "url": "https://ucmp.berkeley.edu/ordovician/ordovician.php"
+      },
+      {
+        "title": "Wikipedia ES, *Ordovícico*",
+        "url": "https://es.wikipedia.org/wiki/Ordovícico"
+      }
+    ]
+  },
+  {
+    "id": "ordovicico-superior",
+    "slug": "ordovicico-superior",
+    "rank": "epoch",
+    "parentId": "ordovicico",
+    "order": 2,
+    "name": {
+      "es": "Ordovícico Superior"
+    },
+    "startMa": 458.4,
+    "endMa": 443.8,
+    "uncertaintyMa": 0.9,
+    "color": "#7FCA93",
+    "image": {
+      "file": "/images/segments/ordovicico-superior",
+      "alt": {
+        "es": "Crinoideo fósil con los brazos enrollados en espiral sobre una roca gris."
+      },
+      "caption": {
+        "es": "Crinoideo (*Iocrinus subcrassus*) del Ordovícico Superior de Ohio (EE. UU.). Museo de Ciencias Naturales de Houston."
+      },
+      "author": "Daderot",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Iocrinus_subcrassus,_crinoid,_Late_Ordovician,_McMillan_Formation,_Butler_County,_Ohio,_USA_-_Houston_Museum_of_Natural_Science_-_DSC01499.JPG",
+      "modified": false
+    },
+    "summary": {
+      "es": "Arrecifes y mares cálidos que terminan con una glaciación rápida y una extinción masiva."
+    },
+    "life": {
+      "es": "Corales rugosos y tabulados, briozoos, trilobites."
+    },
+    "keyEvents": {
+      "es": [
+        "Glaciación hirnantiense",
+        "Extinción del Ordovícico-Silúrico"
+      ]
+    },
+    "stages": {
+      "es": [
+        "Sandbiense",
+        "Katiense",
+        "Hirnantiense"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Britannica, *Ordovician Period*",
+        "url": "https://www.britannica.com/science/Ordovician-Period"
+      },
+      {
+        "title": "UCMP, *The Ordovician*",
+        "url": "https://ucmp.berkeley.edu/ordovician/ordovician.php"
+      },
+      {
+        "title": "Wikipedia ES, *Ordovícico*",
+        "url": "https://es.wikipedia.org/wiki/Ordovícico"
+      }
+    ]
+  },
+  {
+    "id": "silurico",
+    "slug": "silurico",
+    "rank": "period",
+    "parentId": "paleozoico",
+    "order": 2,
+    "name": {
+      "es": "Silúrico"
+    },
+    "startMa": 443.8,
+    "endMa": 419.2,
+    "uncertaintyMa": 1.5,
+    "color": "#B3E1B6",
+    "image": {
+      "file": "/images/segments/silurico",
+      "alt": {
+        "es": "Ilustración de un euriptérido azulado caminando por un fondo marino arenoso, con otro nadando detrás."
+      },
+      "caption": {
+        "es": "Recreación de *Eurypterus*, un «escorpión marino». Los euriptéridos fueron grandes depredadores de los mares del Silúrico."
+      },
+      "author": "Obsidian Soul Background: Dimitris Siskopoulos from Alexandroupolis, Greece",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eurypterus_Paleoart.jpg",
+      "modified": false
+    },
+    "summary": {
+      "es": "La vida se recupera tras la extinción. Aparecen los peces con mandíbula y las primeras plantas vasculares, y los primeros animales respiran aire en tierra firme."
+    },
+    "climate": {
+      "es": "Cálido y estable, con deshielo inicial y mares altos."
+    },
+    "life": {
+      "es": "Arrecifes de coral, euriptéridos (\"escorpiones marinos\" de hasta 2,5 m), peces con mandíbula, *Cooksonia* (planta vascular), primeros milpiés."
+    },
+    "geography": {
+      "es": "Choque de Laurentia y Báltica (orogenia caledoniana)."
+    },
+    "keyEvents": {
+      "es": [
+        "Primeros peces con mandíbula",
+        "Primeras plantas vasculares (~430 Ma)",
+        "Primeros animales terrestres"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Britannica, *Silurian Period*",
+        "url": "https://www.britannica.com/science/Silurian-Period"
+      },
+      {
+        "title": "UCMP, *The Silurian*",
+        "url": "https://ucmp.berkeley.edu/silurian/silurian.php"
+      },
+      {
+        "title": "Wikipedia ES, *Silúrico*",
+        "url": "https://es.wikipedia.org/wiki/Silúrico"
+      }
+    ]
+  },
+  {
+    "id": "llandovery",
+    "slug": "llandovery",
+    "rank": "epoch",
+    "parentId": "silurico",
+    "order": 0,
+    "name": {
+      "es": "Llandovery"
+    },
+    "startMa": 443.8,
+    "endMa": 433.4,
+    "uncertaintyMa": 1.5,
+    "color": "#99D7B3",
+    "image": {
+      "file": "/images/segments/llandovery",
+      "alt": {
+        "es": "Losa de pizarra negra con pequeños fósiles curvos de graptolitos."
+      },
+      "caption": {
+        "es": "Graptolitos (*Campograptus millepeda*) en pizarras negras de El Pintado (España), de la época Llandovery."
+      },
+      "author": "Emilia Jarochowska",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Silurian_graptolite_Campograptus_millepeda.jpg",
+      "modified": false
+    },
+    "summary": {
+      "es": "Recuperación tras la extinción del Ordovícico. El hielo se funde y el mar inunda los continentes."
+    },
+    "life": {
+      "es": "Graptolitos y braquiópodos se rediversifican."
+    },
+    "keyEvents": {
+      "es": [
+        "Deshielo y subida del nivel del mar"
+      ]
+    },
+    "stages": {
+      "es": [
+        "Rhuddaniense",
+        "Aeroniense",
+        "Telychiense"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Britannica, *Silurian Period*",
+        "url": "https://www.britannica.com/science/Silurian-Period"
+      },
+      {
+        "title": "UCMP, *The Silurian*",
+        "url": "https://ucmp.berkeley.edu/silurian/silurian.php"
+      },
+      {
+        "title": "Wikipedia ES, *Silúrico*",
+        "url": "https://es.wikipedia.org/wiki/Silúrico"
+      }
+    ]
+  },
+  {
+    "id": "wenlock",
+    "slug": "wenlock",
+    "rank": "epoch",
+    "parentId": "silurico",
+    "order": 1,
+    "name": {
+      "es": "Wenlock"
+    },
+    "startMa": 433.4,
+    "endMa": 427.4,
+    "uncertaintyMa": 0.8,
+    "color": "#B3E1C2",
+    "image": {
+      "file": "/images/segments/wenlock",
+      "alt": {
+        "es": "Bloque de roca beige con la marca de una pequeña planta ramificada."
+      },
+      "caption": {
+        "es": "*Cooksonia barrandei*, de unos 432 millones de años, una de las plantas terrestres más antiguas. Museo Nacional de Praga."
+      },
+      "author": "Skot",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cooksonia_barrandei_(National_Museum_in_Prague).jpg",
+      "modified": false
+    },
+    "summary": {
+      "es": "Época de arrecifes y de las primeras plantas vasculares, como *Cooksonia*, de solo unos centímetros."
+    },
+    "life": {
+      "es": "*Cooksonia*; arrecifes de Wenlock (Inglaterra)."
+    },
+    "keyEvents": {
+      "es": [
+        "Evento de Ireviken (extinción menor, ~433 Ma)",
+        "Primeras plantas vasculares"
+      ]
+    },
+    "stages": {
+      "es": [
+        "Sheinwoodiense",
+        "Homeriense"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Britannica, *Silurian Period*",
+        "url": "https://www.britannica.com/science/Silurian-Period"
+      },
+      {
+        "title": "UCMP, *The Silurian*",
+        "url": "https://ucmp.berkeley.edu/silurian/silurian.php"
+      },
+      {
+        "title": "Wikipedia ES, *Silúrico*",
+        "url": "https://es.wikipedia.org/wiki/Silúrico"
+      }
+    ]
+  },
+  {
+    "id": "ludlow",
+    "slug": "ludlow",
+    "rank": "epoch",
+    "parentId": "silurico",
+    "order": 2,
+    "name": {
+      "es": "Ludlow"
+    },
+    "startMa": 427.4,
+    "endMa": 423,
+    "uncertaintyMa": 0.5,
+    "color": "#BFE6CF",
+    "image": {
+      "file": "/images/segments/ludlow",
+      "alt": {
+        "es": "Fósil oscuro de un euriptérido sobre una placa de roca gris."
+      },
+      "caption": {
+        "es": "Fósil de *Eurypterus remipes*, un «escorpión marino» del Silúrico Superior de Nueva York (EE. UU.)."
+      },
+      "author": "Photographer: Jon Augier",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eurypterus_remipes_remipes_fossil_2.jpg",
+      "modified": false
+    },
+    "summary": {
+      "es": "Los euriptéridos alcanzan su apogeo y los primeros animales que respiran aire, como el milpiés *Pneumodesmus*, caminan por tierra firme."
+    },
+    "life": {
+      "es": "Euriptéridos, peces acorazados, plantas como *Baragwanathia*."
+    },
+    "keyEvents": {
+      "es": [
+        "Primeros animales terrestres que respiran aire",
+        "Evento de Lau (extinción menor)"
+      ]
+    },
+    "stages": {
+      "es": [
+        "Gorstiense",
+        "Ludfordiense"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Britannica, *Silurian Period*",
+        "url": "https://www.britannica.com/science/Silurian-Period"
+      },
+      {
+        "title": "UCMP, *The Silurian*",
+        "url": "https://ucmp.berkeley.edu/silurian/silurian.php"
+      },
+      {
+        "title": "Wikipedia ES, *Silúrico*",
+        "url": "https://es.wikipedia.org/wiki/Silúrico"
+      }
+    ]
+  },
+  {
+    "id": "pridoli",
+    "slug": "pridoli",
+    "rank": "epoch",
+    "parentId": "silurico",
+    "order": 3,
+    "name": {
+      "es": "Přídolí"
+    },
+    "startMa": 423,
+    "endMa": 419.2,
+    "uncertaintyMa": 2.3,
+    "color": "#E6F5E1",
+    "image": {
+      "file": "/images/segments/pridoli",
+      "alt": {
+        "es": "Maqueta colorida de un fondo marino con crinoideos, corales, peces, trilobites y un cefalópodo."
+      },
+      "caption": {
+        "es": "Diorama de un fondo marino del Silúrico en el Museo de Historia Natural del Estado de Nebraska (EE. UU.)."
+      },
+      "author": "James St. John",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diorama_of_a_Silurian_seafloor_-_cephalopod,_trilobites,_fish,_crinoids,_gastropods,_corals,_algae,_starfish,_brachiopods,_bryozoans_(44982225194).jpg",
+      "modified": false
+    },
+    "summary": {
+      "es": "La época más corta del Silúrico y la única de la escala sin pisos. Los peces con mandíbula se diversifican."
+    },
+    "life": {
+      "es": "Peces acantodios y placodermos primitivos."
+    },
+    "keyEvents": {
+      "es": [
+        "Diversificación de peces con mandíbula"
+      ]
+    },
+    "stages": {
+      "es": []
+    },
+    "sources": [
+      {
+        "title": "Britannica, *Silurian Period*",
+        "url": "https://www.britannica.com/science/Silurian-Period"
+      },
+      {
+        "title": "UCMP, *The Silurian*",
+        "url": "https://ucmp.berkeley.edu/silurian/silurian.php"
+      },
+      {
+        "title": "Wikipedia ES, *Silúrico*",
+        "url": "https://es.wikipedia.org/wiki/Silúrico"
+      }
+    ]
+  },
+  {
+    "id": "devonico",
+    "slug": "devonico",
+    "rank": "period",
+    "parentId": "paleozoico",
+    "order": 3,
+    "name": {
+      "es": "Devónico"
+    },
+    "startMa": 419.2,
+    "endMa": 358.9,
+    "uncertaintyMa": 3.2,
+    "color": "#CB8C37",
+    "image": {
+      "file": "/images/segments/devonico",
+      "alt": {
+        "es": "Reconstrucción de la cabeza acorazada de un pez enorme con la boca abierta y placas cortantes en lugar de dientes."
+      },
+      "caption": {
+        "es": "Reconstrucción de la cabeza de *Dunkleosteus*, uno de los mayores peces acorazados (placodermos) del Devónico."
+      },
+      "author": "Neil Conway from Oakland, USA",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dunkleosteus_profile.jpg",
+      "modified": false
+    },
+    "summary": {
+      "es": "\"La edad de los peces\". Los mares se llenan de peces acorazados gigantes, se forman los primeros bosques y los primeros vertebrados de cuatro patas salen del agua."
+    },
+    "climate": {
+      "es": "Cálido; al final se enfría y aparecen glaciares en Gondwana."
+    },
+    "life": {
+      "es": "*Dunkleosteus* (placodermo de hasta 6-9 m), tiburones primitivos, peces de aletas lobuladas, *Tiktaalik*, *Acanthostega*; *Archaeopteris*, primer árbol moderno; primeros insectos y primeras semillas."
+    },
+    "geography": {
+      "es": "Euramérica (Laurusia) y Gondwana acercándose."
+    },
+    "keyEvents": {
+      "es": [
+        "Primeros bosques",
+        "Primeros tetrápodos",
+        "Extinciones del Devónico superior (Kellwasser ~372 Ma y Hangenberg ~359 Ma)"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Britannica, *Devonian Period*",
+        "url": "https://www.britannica.com/science/Devonian-Period"
+      },
+      {
+        "title": "UCMP, *The Devonian*",
+        "url": "https://ucmp.berkeley.edu/devonian/devonian.php"
+      },
+      {
+        "title": "Daeschler, E.B., Shubin, N.H. & Jenkins, F.A. (2006). A Devonian tetrapod-like fish and the evolution of the tetrapod body plan. *Nature* 440: 757-763."
+      },
+      {
+        "title": "Wikipedia ES, *Devónico*",
+        "url": "https://es.wikipedia.org/wiki/Devónico"
+      }
+    ]
+  },
+  {
+    "id": "devonico-inferior",
+    "slug": "devonico-inferior",
+    "rank": "epoch",
+    "parentId": "devonico",
+    "order": 0,
+    "name": {
+      "es": "Devónico Inferior"
+    },
+    "startMa": 419.2,
+    "endMa": 393.3,
+    "uncertaintyMa": 3.2,
+    "color": "#E5AC4D",
+    "image": {
+      "file": "/images/segments/devonico-inferior",
+      "alt": {
+        "es": "Dibujo de seis plantas pequeñas y sin hojas, con tallos que se dividen en dos."
+      },
+      "caption": {
+        "es": "Reconstrucción de las plantas del sílex de Rhynie (Escocia), como *Rhynia* y *Aglaophyton*, de los primeros ecosistemas terrestres."
+      },
+      "author": "Falconaumanni",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rhynie_Chert_flora.jpg",
+      "modified": false
+    },
+    "summary": {
+      "es": "Las plantas terrestres se diversifican. El sílex de Rhynie (Escocia) conserva, casi como en una foto, uno de los primeros ecosistemas terrestres."
+    },
+    "life": {
+      "es": "Plantas como *Rhynia* y *Aglaophyton*, ácaros, colémbolos; primeros ammonoideos."
+    },
+    "keyEvents": {
+      "es": [
+        "Sílex de Rhynie (~407 Ma)",
+        "Primeros ammonoideos"
+      ]
+    },
+    "stages": {
+      "es": [
+        "Lochkoviense",
+        "Praguiense",
+        "Emsiense"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Britannica, *Devonian Period*",
+        "url": "https://www.britannica.com/science/Devonian-Period"
+      },
+      {
+        "title": "UCMP, *The Devonian*",
+        "url": "https://ucmp.berkeley.edu/devonian/devonian.php"
+      },
+      {
+        "title": "Daeschler, E.B., Shubin, N.H. & Jenkins, F.A. (2006). A Devonian tetrapod-like fish and the evolution of the tetrapod body plan. *Nature* 440: 757-763."
+      },
+      {
+        "title": "Wikipedia ES, *Devónico*",
+        "url": "https://es.wikipedia.org/wiki/Devónico"
+      }
+    ]
+  },
+  {
+    "id": "devonico-medio",
+    "slug": "devonico-medio",
+    "rank": "epoch",
+    "parentId": "devonico",
+    "order": 1,
+    "name": {
+      "es": "Devónico Medio"
+    },
+    "startMa": 393.3,
+    "endMa": 382.7,
+    "uncertaintyMa": 1.2,
+    "color": "#F1C868",
+    "image": {
+      "file": "/images/segments/devonico-medio",
+      "alt": {
+        "es": "Fragmento fósil de un tronco de árbol con la corteza marcada, expuesto en un museo."
+      },
+      "caption": {
+        "es": "Tronco fósil de *Wattieza* de Gilboa (Nueva York), uno de los primeros árboles. Museo del Estado de Nueva York."
+      },
+      "author": "Skye McDavid",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wattieza_trunk.jpg",
+      "modified": false
+    },
+    "summary": {
+      "es": "Aparecen los primeros árboles y bosques, como el de Gilboa (Nueva York), y las primeras huellas de tetrápodos."
+    },
+    "life": {
+      "es": "*Wattieza* y *Eospermatopteris* (árboles parecidos a helechos); huellas de Zachełmie (Polonia, ~395 Ma)."
+    },
+    "keyEvents": {
+      "es": [
+        "Primeros bosques",
+        "Primeras huellas de tetrápodos"
+      ]
+    },
+    "stages": {
+      "es": [
+        "Eifeliense",
+        "Givetiense"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Britannica, *Devonian Period*",
+        "url": "https://www.britannica.com/science/Devonian-Period"
+      },
+      {
+        "title": "UCMP, *The Devonian*",
+        "url": "https://ucmp.berkeley.edu/devonian/devonian.php"
+      },
+      {
+        "title": "Daeschler, E.B., Shubin, N.H. & Jenkins, F.A. (2006). A Devonian tetrapod-like fish and the evolution of the tetrapod body plan. *Nature* 440: 757-763."
+      },
+      {
+        "title": "Wikipedia ES, *Devónico*",
+        "url": "https://es.wikipedia.org/wiki/Devónico"
+      }
+    ]
+  },
+  {
+    "id": "devonico-superior",
+    "slug": "devonico-superior",
+    "rank": "epoch",
+    "parentId": "devonico",
+    "order": 2,
+    "name": {
+      "es": "Devónico Superior"
+    },
+    "startMa": 382.7,
+    "endMa": 358.9,
+    "uncertaintyMa": 1.6,
+    "color": "#F1E19D",
+    "image": {
+      "file": "/images/segments/devonico-superior",
+      "alt": {
+        "es": "Ilustración de un pez con aletas carnosas y cabeza plana, apoyado en una orilla arenosa."
+      },
+      "caption": {
+        "es": "Recreación de *Tiktaalik roseae*, un pez de aletas lobuladas de hace unos 375 millones de años, a medio camino hacia los tetrápodos."
+      },
+      "author": "Zina Deretsky, National Science Foundation",
+      "license": "Dominio público",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing#Material_in_the_public_domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tiktaalik_roseae_life_restor.jpg",
+      "modified": false
+    },
+    "summary": {
+      "es": "Los peces de aletas lobuladas dan el salto a tierra: *Tiktaalik* y *Acanthostega*. Los bosques de *Archaeopteris* se extienden. Termina con dos grandes crisis biológicas."
+    },
+    "life": {
+      "es": "*Tiktaalik* (~375 Ma), *Acanthostega*, *Ichthyostega*, *Dunkleosteus*, *Archaeopteris*."
+    },
+    "keyEvents": {
+      "es": [
+        "Primeros tetrápodos",
+        "Eventos de Kellwasser y Hangenberg (una de las \"cinco grandes\" extinciones)"
+      ]
+    },
+    "stages": {
+      "es": [
+        "Frasniense",
+        "Fameniense"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Britannica, *Devonian Period*",
+        "url": "https://www.britannica.com/science/Devonian-Period"
+      },
+      {
+        "title": "UCMP, *The Devonian*",
+        "url": "https://ucmp.berkeley.edu/devonian/devonian.php"
+      },
+      {
+        "title": "Daeschler, E.B., Shubin, N.H. & Jenkins, F.A. (2006). A Devonian tetrapod-like fish and the evolution of the tetrapod body plan. *Nature* 440: 757-763."
+      },
+      {
+        "title": "Wikipedia ES, *Devónico*",
+        "url": "https://es.wikipedia.org/wiki/Devónico"
+      }
+    ]
+  },
+  {
+    "id": "carbonifero",
+    "slug": "carbonifero",
+    "rank": "period",
+    "parentId": "paleozoico",
+    "order": 4,
+    "name": {
+      "es": "Carbonífero"
+    },
+    "startMa": 358.9,
+    "endMa": 298.9,
+    "uncertaintyMa": 0.4,
+    "color": "#67A599",
+    "image": {
+      "file": "/images/segments/carbonifero",
+      "alt": {
+        "es": "Lámina antigua coloreada de un pantano con árboles altos y rectos, helechos y aguas tranquilas."
+      },
+      "caption": {
+        "es": "«Paisaje ideal de la época del carbón», lámina escolar alemana de paleontología del siglo XIX con un bosque pantanoso del Carbonífero."
+      },
+      "author": "Unknown authorUnknown author",
+      "license": "Dominio público",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing#Material_in_the_public_domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palaeontologische_Wandtafeln_-_Tafel_06_-_Ideale_Landschaft_aus_der_Steinkohlezeit.jpg",
+      "modified": false
+    },
+    "summary": {
+      "es": "El periodo de los grandes bosques pantanosos, cuyos restos forman hoy el carbón. El oxígeno sube tanto que hay libélulas de 70 cm, y aparecen los primeros reptiles."
+    },
+    "climate": {
+      "es": "Cálido y húmedo en el ecuador; gran edad de hielo en Gondwana en la segunda mitad. Oxígeno hasta un ~30-35 %."
+    },
+    "life": {
+      "es": "Licopodios gigantes (*Lepidodendron*), helechos arborescentes, colas de caballo gigantes (*Calamites*); *Meganeura*, el milpiés gigante *Arthropleura*; anfibios grandes; primeros amniotas (*Hylonomus*)."
+    },
+    "geography": {
+      "es": "Euramérica y Gondwana chocan y forman Pangea; nacen los Apalaches y las cordilleras variscas (incluida buena parte del zócalo de la península ibérica)."
+    },
+    "keyEvents": {
+      "es": [
+        "Formación del carbón",
+        "Primeros amniotas",
+        "Formación de Pangea",
+        "Colapso de la selva carbonífera (~305 Ma)"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Britannica, *Carboniferous Period*",
+        "url": "https://www.britannica.com/science/Carboniferous-Period"
+      },
+      {
+        "title": "UCMP, *The Carboniferous*",
+        "url": "https://ucmp.berkeley.edu/carboniferous/carboniferous.php"
+      },
+      {
+        "title": "Wikipedia ES, *Carbonífero*",
+        "url": "https://es.wikipedia.org/wiki/Carbonífero"
+      }
+    ]
+  },
+  {
+    "id": "misisipico",
+    "slug": "misisipico",
+    "rank": "subperiod",
+    "parentId": "carbonifero",
+    "order": 0,
+    "name": {
+      "es": "Misisípico"
+    },
+    "startMa": 358.9,
+    "endMa": 323.2,
+    "uncertaintyMa": 0.4,
+    "color": "#678F66",
+    "image": {
+      "file": "/images/segments/misisipico",
+      "alt": {
+        "es": "Crinoideo fósil con un tallo largo y fino, sobre una losa de roca gris."
+      },
+      "caption": {
+        "es": "Crinoideo (*Cyathocrinites parvibrachiatus*) del Misisípico de Indiana (EE. UU.). Estos «lirios de mar» llenaban los mares someros de la época."
+      },
+      "author": "James St. John",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cyathocrinites_parvibrachiatus_(fossil_crinoid)_(Mississippian;_Crawfordsville,_Indiana,_USA)_1_(43319702742).jpg",
+      "modified": false
+    },
+    "summary": {
+      "es": "Primera mitad del Carbonífero. Mares someros y cálidos llenos de crinoideos (\"lirios de mar\") cubren gran parte de Norteamérica y Europa."
+    },
+    "climate": {
+      "es": "Cálido; al final comienza la glaciación de Gondwana."
+    },
+    "life": {
+      "es": "Crinoideos, tiburones muy diversos, tetrápodos que se diversifican tras el \"vacío de Romer\"."
+    },
+    "geography": {
+      "es": "Mares epicontinentales con calizas."
+    },
+    "keyEvents": {
+      "es": [
+        "Grandes calizas de crinoideos",
+        "Recuperación de los tetrápodos"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Britannica, *Carboniferous Period*",
+        "url": "https://www.britannica.com/science/Carboniferous-Period"
+      },
+      {
+        "title": "UCMP, *The Carboniferous*",
+        "url": "https://ucmp.berkeley.edu/carboniferous/carboniferous.php"
+      },
+      {
+        "title": "Wikipedia ES, *Carbonífero*",
+        "url": "https://es.wikipedia.org/wiki/Carbonífero"
+      }
+    ]
+  },
+  {
+    "id": "misisipico-inferior",
+    "slug": "misisipico-inferior",
+    "rank": "epoch",
+    "parentId": "misisipico",
+    "order": 0,
+    "name": {
+      "es": "Misisípico Inferior"
+    },
+    "startMa": 358.9,
+    "endMa": 346.7,
+    "uncertaintyMa": 0.4,
+    "color": "#80AB6C",
+    "image": {
+      "file": "/images/segments/misisipico-inferior",
+      "alt": {
+        "es": "Crinoideo fósil con el cáliz y los brazos conservados, sobre roca gris."
+      },
+      "caption": {
+        "es": "Crinoideo fósil *Platycrinites hemisphericus*. Los crinoideos fueron muy abundantes en los mares del Misisípico Inferior."
+      },
+      "author": "Dwergenpaartje",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Platycrinites_hemisphericus.jpg",
+      "modified": false
+    },
+    "summary": {
+      "es": "Recuperación tras la extinción de Hangenberg. Pocos fósiles de tetrápodos (el \"vacío de Romer\")."
+    },
+    "life": {
+      "es": "Crinoideos, braquiópodos, tiburones."
+    },
+    "keyEvents": {
+      "es": [
+        "Vacío de Romer"
+      ]
+    },
+    "stages": {
+      "es": [
+        "Tournaisiense"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Britannica, *Carboniferous Period*",
+        "url": "https://www.britannica.com/science/Carboniferous-Period"
+      },
+      {
+        "title": "UCMP, *The Carboniferous*",
+        "url": "https://ucmp.berkeley.edu/carboniferous/carboniferous.php"
+      },
+      {
+        "title": "Wikipedia ES, *Carbonífero*",
+        "url": "https://es.wikipedia.org/wiki/Carbonífero"
+      }
+    ]
+  },
+  {
+    "id": "misisipico-medio",
+    "slug": "misisipico-medio",
+    "rank": "epoch",
+    "parentId": "misisipico",
+    "order": 1,
+    "name": {
+      "es": "Misisípico Medio"
+    },
+    "startMa": 346.7,
+    "endMa": 330.9,
+    "uncertaintyMa": 0.4,
+    "color": "#99B46C",
+    "image": {
+      "file": "/images/segments/misisipico-medio",
+      "alt": {
+        "es": "Ilustración de un pequeño animal parecido a un lagarto, de cuerpo largo y patas cortas, sobre fondo negro."
+      },
+      "caption": {
+        "es": "Recreación de *Westlothiana lizziae*, un tetrápodo primitivo del yacimiento de East Kirkton (Escocia)."
+      },
+      "author": "Jacob Schick is the artist who recreated this artwork",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Westlothiana_render.png",
+      "modified": false
+    },
+    "summary": {
+      "es": "Los tetrápodos se diversifican en tierra firme. El yacimiento de East Kirkton (Escocia) conserva algunos de ellos."
+    },
+    "life": {
+      "es": "*Westlothiana*, anfibios primitivos, escorpiones terrestres."
+    },
+    "keyEvents": {
+      "es": [
+        "Diversificación de tetrápodos"
+      ]
+    },
+    "stages": {
+      "es": [
+        "Viseense"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Britannica, *Carboniferous Period*",
+        "url": "https://www.britannica.com/science/Carboniferous-Period"
+      },
+      {
+        "title": "UCMP, *The Carboniferous*",
+        "url": "https://ucmp.berkeley.edu/carboniferous/carboniferous.php"
+      },
+      {
+        "title": "Wikipedia ES, *Carbonífero*",
+        "url": "https://es.wikipedia.org/wiki/Carbonífero"
+      }
+    ]
+  },
+  {
+    "id": "misisipico-superior",
+    "slug": "misisipico-superior",
+    "rank": "epoch",
+    "parentId": "misisipico",
+    "order": 2,
+    "name": {
+      "es": "Misisípico Superior"
+    },
+    "startMa": 330.9,
+    "endMa": 323.2,
+    "uncertaintyMa": 0.2,
+    "color": "#B3BE6C",
+    "image": {
+      "file": "/images/segments/misisipico-superior",
+      "alt": {
+        "es": "Maqueta de un tiburón con una estructura plana y dentada sobre el lomo, entre algas."
+      },
+      "caption": {
+        "es": "Diorama de *Stethacanthus*, un pez parecido a un tiburón del Misisípico. Museo de las Rocosas (Montana, EE. UU.)."
+      },
+      "author": "James St. John",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diorama_of_Mississippian_fossil_fish_-_Stethacanthus_(31828333408).jpg",
+      "modified": false
+    },
+    "summary": {
+      "es": "Se intensifica la glaciación en el sur de Gondwana y el nivel del mar empieza a oscilar."
+    },
+    "life": {
+      "es": "Tiburones peculiares como *Stethacanthus*; bosques de licopodios."
+    },
+    "keyEvents": {
+      "es": [
+        "Avance de la Edad de Hielo del Paleozoico tardío"
+      ]
+    },
+    "stages": {
+      "es": [
+        "Serpujoviense"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Britannica, *Carboniferous Period*",
+        "url": "https://www.britannica.com/science/Carboniferous-Period"
+      },
+      {
+        "title": "UCMP, *The Carboniferous*",
+        "url": "https://ucmp.berkeley.edu/carboniferous/carboniferous.php"
+      },
+      {
+        "title": "Wikipedia ES, *Carbonífero*",
+        "url": "https://es.wikipedia.org/wiki/Carbonífero"
+      }
+    ]
+  },
+  {
+    "id": "pensilvanico",
+    "slug": "pensilvanico",
+    "rank": "subperiod",
+    "parentId": "carbonifero",
+    "order": 1,
+    "name": {
+      "es": "Pensilvánico"
+    },
+    "startMa": 323.2,
+    "endMa": 298.9,
+    "uncertaintyMa": 0.4,
+    "color": "#99C2B5",
+    "image": {
+      "file": "/images/segments/pensilvanico",
+      "alt": {
+        "es": "Dos ilustraciones de un árbol muy alto con tronco recto y copa ramificada, contra un cielo azul."
+      },
+      "caption": {
+        "es": "Dos reconstrucciones de *Lepidodendron aculeatum*, un licopodio gigante de los bosques de carbón."
+      },
+      "author": "Pott, Christian; Schöllmann, Lothar, Stefan Sølberg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lepidodendron_aculeatum_life_restoration.jpg",
+      "modified": false
+    },
+    "summary": {
+      "es": "Segunda mitad del Carbonífero: la época dorada de los bosques de carbón, los insectos gigantes y los primeros reptiles."
+    },
+    "climate": {
+      "es": "Ciclos glaciales en el sur; trópico húmedo que se vuelve más seco al final."
+    },
+    "life": {
+      "es": "*Lepidodendron*, *Sigillaria*, *Meganeura*, *Arthropleura*, *Hylonomus*."
+    },
+    "geography": {
+      "es": "Pangea casi formada."
+    },
+    "keyEvents": {
+      "es": [
+        "Máxima formación de carbón",
+        "Primeros amniotas",
+        "Colapso de la selva carbonífera"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Britannica, *Carboniferous Period*",
+        "url": "https://www.britannica.com/science/Carboniferous-Period"
+      },
+      {
+        "title": "UCMP, *The Carboniferous*",
+        "url": "https://ucmp.berkeley.edu/carboniferous/carboniferous.php"
+      },
+      {
+        "title": "Wikipedia ES, *Carbonífero*",
+        "url": "https://es.wikipedia.org/wiki/Carbonífero"
+      }
+    ]
+  },
+  {
+    "id": "pensilvanico-inferior",
+    "slug": "pensilvanico-inferior",
+    "rank": "epoch",
+    "parentId": "pensilvanico",
+    "order": 0,
+    "name": {
+      "es": "Pensilvánico Inferior"
+    },
+    "startMa": 323.2,
+    "endMa": 315.2,
+    "uncertaintyMa": 0.4,
+    "color": "#8CBEB4",
+    "image": {
+      "file": "/images/segments/pensilvanico-inferior",
+      "alt": {
+        "es": "Acantilado de rocas rojizas y grises junto al mar en la costa de Nueva Escocia."
+      },
+      "caption": {
+        "es": "Acantilados fósiles de Joggins (Canadá), donde se encontró *Hylonomus*, uno de los primeros reptiles."
+      },
+      "author": "Dustin M. Ramsey (Kralizec!)",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Joggins_Fossil_Cliffs_on_the_Bay_of_Fundy_at_Joggins,_NS_-_08734.JPG",
+      "modified": false
+    },
+    "summary": {
+      "es": "Aparecen los amniotas, animales cuyos huevos pueden desarrollarse fuera del agua. *Hylonomus*, en los acantilados de Joggins (Canadá), es uno de los primeros reptiles."
+    },
+    "life": {
+      "es": "*Hylonomus*; bosques de licopodios."
+    },
+    "keyEvents": {
+      "es": [
+        "Primeros amniotas"
+      ]
+    },
+    "stages": {
+      "es": [
+        "Bashkiriense"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Britannica, *Carboniferous Period*",
+        "url": "https://www.britannica.com/science/Carboniferous-Period"
+      },
+      {
+        "title": "UCMP, *The Carboniferous*",
+        "url": "https://ucmp.berkeley.edu/carboniferous/carboniferous.php"
+      },
+      {
+        "title": "Wikipedia ES, *Carbonífero*",
+        "url": "https://es.wikipedia.org/wiki/Carbonífero"
+      }
+    ]
+  },
+  {
+    "id": "pensilvanico-medio",
+    "slug": "pensilvanico-medio",
+    "rank": "epoch",
+    "parentId": "pensilvanico",
+    "order": 1,
+    "name": {
+      "es": "Pensilvánico Medio"
+    },
+    "startMa": 315.2,
+    "endMa": 307,
+    "uncertaintyMa": 0.2,
+    "color": "#A6C7B7",
+    "image": {
+      "file": "/images/segments/pensilvanico-medio",
+      "alt": {
+        "es": "Ilustración de un animal alargado con una trompa fina terminada en pinza y ojos en los extremos de una barra."
+      },
+      "caption": {
+        "es": "Recreación del «monstruo de Tully» (*Tullimonstrum gregarium*), el enigmático animal del yacimiento de Mazon Creek (EE. UU.)."
+      },
+      "author": "Entelognathus",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tullimonstrum_recon.png",
+      "modified": false
+    },
+    "summary": {
+      "es": "Apogeo de los bosques de carbón. El yacimiento de Mazon Creek (EE. UU.) conserva cientos de especies, incluido el enigmático \"monstruo de Tully\"."
+    },
+    "life": {
+      "es": "*Tullimonstrum*, artrópodos, helechos con semilla."
+    },
+    "keyEvents": {
+      "es": [
+        "Máxima formación de carbón",
+        "Yacimiento de Mazon Creek"
+      ]
+    },
+    "stages": {
+      "es": [
+        "Moscoviense"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Britannica, *Carboniferous Period*",
+        "url": "https://www.britannica.com/science/Carboniferous-Period"
+      },
+      {
+        "title": "UCMP, *The Carboniferous*",
+        "url": "https://ucmp.berkeley.edu/carboniferous/carboniferous.php"
+      },
+      {
+        "title": "Wikipedia ES, *Carbonífero*",
+        "url": "https://es.wikipedia.org/wiki/Carbonífero"
+      }
+    ]
+  },
+  {
+    "id": "pensilvanico-superior",
+    "slug": "pensilvanico-superior",
+    "rank": "epoch",
+    "parentId": "pensilvanico",
+    "order": 2,
+    "name": {
+      "es": "Pensilvánico Superior"
+    },
+    "startMa": 307,
+    "endMa": 298.9,
+    "uncertaintyMa": 0.1,
+    "color": "#BFD0BA",
+    "image": {
+      "file": "/images/segments/pensilvanico-superior",
+      "alt": {
+        "es": "Maqueta de una libélula gigante posada en el tronco de un árbol, en un bosque oscuro."
+      },
+      "caption": {
+        "es": "Maqueta de *Meganeura*, la libélula gigante, en el Museo Público de Milwaukee (EE. UU.)."
+      },
+      "author": "Michael Barera",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Milwaukee_Public_Museum_May_2023_10_(Third_Planet--Primeval_Forest_of_Northern_Illinois,_310_million_years_ago--Meganeura).jpg",
+      "modified": false
+    },
+    "summary": {
+      "es": "El clima se vuelve más seco, los bosques pantanosos se fragmentan y los reptiles y sinápsidos ganan terreno. Vuela *Meganeura*, la libélula gigante."
+    },
+    "life": {
+      "es": "*Meganeura*, *Arthropleura*, primeros sinápsidos (antepasados lejanos de los mamíferos)."
+    },
+    "keyEvents": {
+      "es": [
+        "Colapso de la selva carbonífera (~305 Ma)"
+      ]
+    },
+    "stages": {
+      "es": [
+        "Kasimoviense",
+        "Gzheliense"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Britannica, *Carboniferous Period*",
+        "url": "https://www.britannica.com/science/Carboniferous-Period"
+      },
+      {
+        "title": "UCMP, *The Carboniferous*",
+        "url": "https://ucmp.berkeley.edu/carboniferous/carboniferous.php"
+      },
+      {
+        "title": "Wikipedia ES, *Carbonífero*",
+        "url": "https://es.wikipedia.org/wiki/Carbonífero"
+      }
+    ]
+  },
+  {
+    "id": "permico",
+    "slug": "permico",
+    "rank": "period",
+    "parentId": "paleozoico",
+    "order": 5,
+    "name": {
+      "es": "Pérmico"
+    },
+    "startMa": 298.9,
+    "endMa": 251.902,
+    "uncertaintyMa": 0.15,
+    "color": "#F04028",
+    "image": {
+      "file": "/images/segments/permico",
+      "alt": {
+        "es": "Modelo 3D de un animal de cuatro patas con una gran vela anaranjada sobre la espalda."
+      },
+      "caption": {
+        "es": "Reconstrucción de *Dimetrodon grandis*, un sinápsido con vela, pariente lejano de los mamíferos."
+      },
+      "author": "Max Bellomio",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dimetrodon_grandis_3D_Model_Reconstruction.png",
+      "modified": false
+    },
+    "summary": {
+      "es": "Todos los continentes forman Pangea, con enormes desiertos interiores. Dominan los sinápsidos, antepasados de los mamíferos. Termina con la mayor extinción de la historia de la vida."
+    },
+    "climate": {
+      "es": "Final de la edad de hielo y paso a un clima cálido y árido; al final, calentamiento extremo."
+    },
+    "life": {
+      "es": "*Dimetrodon*, terápsidos (gorgonópsidos, dicinodontes), coníferas, *Glossopteris*; en el mar, trilobites hasta su extinción."
+    },
+    "geography": {
+      "es": "Pangea completa, rodeada por el superocéano Panthalassa; mar de Tetis al este."
+    },
+    "keyEvents": {
+      "es": [
+        "Pangea",
+        "Erupciones de las Traps Siberianas",
+        "Extinción del Pérmico-Triásico (~252 Ma; desaparece ~80-90 % de las especies marinas)"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Britannica, *Permian Period*",
+        "url": "https://www.britannica.com/science/Permian-Period"
+      },
+      {
+        "title": "UCMP, *The Permian*",
+        "url": "https://ucmp.berkeley.edu/permian/permian.php"
+      },
+      {
+        "title": "Wikipedia ES, *Pérmico*",
+        "url": "https://es.wikipedia.org/wiki/Pérmico"
+      }
+    ]
+  },
+  {
+    "id": "cisuraliense",
+    "slug": "cisuraliense",
+    "rank": "epoch",
+    "parentId": "permico",
+    "order": 0,
+    "name": {
+      "es": "Cisuraliense"
+    },
+    "startMa": 298.9,
+    "endMa": 273.01,
+    "uncertaintyMa": 0.15,
+    "color": "#EF5845",
+    "image": {
+      "file": "/images/segments/cisuraliense",
+      "alt": {
+        "es": "Esqueleto montado de un animal con una vela de espinas largas sobre la espalda."
+      },
+      "caption": {
+        "es": "Esqueleto de *Edaphosaurus pogonias*, un sinápsido herbívoro con vela. Museo Field de Chicago."
+      },
+      "author": "Jonathan Chen",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Edaphosaurus-Field_Museum.jpg",
+      "modified": false
+    },
+    "summary": {
+      "es": "Termina la edad de hielo y los sinápsidos con vela, como *Dimetrodon* y *Edaphosaurus*, dominan los ecosistemas terrestres."
+    },
+    "life": {
+      "es": "*Dimetrodon*, *Edaphosaurus*, anfibios como *Eryops*."
+    },
+    "keyEvents": {
+      "es": [
+        "Fin de la Edad de Hielo del Paleozoico tardío"
+      ]
+    },
+    "stages": {
+      "es": [
+        "Asseliense",
+        "Sakmariense",
+        "Artinskiense",
+        "Kunguriense"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Britannica, *Permian Period*",
+        "url": "https://www.britannica.com/science/Permian-Period"
+      },
+      {
+        "title": "UCMP, *The Permian*",
+        "url": "https://ucmp.berkeley.edu/permian/permian.php"
+      },
+      {
+        "title": "Wikipedia ES, *Pérmico*",
+        "url": "https://es.wikipedia.org/wiki/Pérmico"
+      }
+    ]
+  },
+  {
+    "id": "guadalupiense",
+    "slug": "guadalupiense",
+    "rank": "epoch",
+    "parentId": "permico",
+    "order": 1,
+    "name": {
+      "es": "Guadalupiense"
+    },
+    "startMa": 273.01,
+    "endMa": 259.51,
+    "uncertaintyMa": 0.14,
+    "color": "#FB745C",
+    "image": {
+      "file": "/images/segments/guadalupiense",
+      "alt": {
+        "es": "Ilustración de dos animales robustos de cabeza grande y patas cortas en un paisaje seco."
+      },
+      "caption": {
+        "es": "Recreación de *Moschops capensis*, un dinocéfalo herbívoro del Pérmico Medio de Sudáfrica."
+      },
+      "author": "Creator:Dmitry Bogdanov",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Moschops_capensis.jpg",
+      "modified": false
+    },
+    "summary": {
+      "es": "Los terápsidos, más parecidos a mamíferos, se diversifican. El gran arrecife del Capitán (Texas) se forma en esta época. Termina con una extinción importante."
+    },
+    "life": {
+      "es": "Dinocéfalos (*Moschops*), primeros dicinodontes."
+    },
+    "keyEvents": {
+      "es": [
+        "Arrecife del Capitán",
+        "Traps de Emeishan y extinción del final del Capitaniense (~260 Ma)"
+      ]
+    },
+    "stages": {
+      "es": [
+        "Roadiense",
+        "Wordiense",
+        "Capitaniense"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Britannica, *Permian Period*",
+        "url": "https://www.britannica.com/science/Permian-Period"
+      },
+      {
+        "title": "UCMP, *The Permian*",
+        "url": "https://ucmp.berkeley.edu/permian/permian.php"
+      },
+      {
+        "title": "Wikipedia ES, *Pérmico*",
+        "url": "https://es.wikipedia.org/wiki/Pérmico"
+      }
+    ]
+  },
+  {
+    "id": "lopingiense",
+    "slug": "lopingiense",
+    "rank": "epoch",
+    "parentId": "permico",
+    "order": 2,
+    "name": {
+      "es": "Lopingiense"
+    },
+    "startMa": 259.51,
+    "endMa": 251.902,
+    "uncertaintyMa": 0.21,
+    "color": "#FBA794",
+    "image": {
+      "file": "/images/segments/lopingiense",
+      "alt": {
+        "es": "Ilustración de un depredador de cuatro patas, rojizo, con grandes colmillos en forma de sable."
+      },
+      "caption": {
+        "es": "Recreación de *Inostrancevia africana*, un gorgonópsido de finales del Pérmico de Sudáfrica."
+      },
+      "author": "ДиБгд",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Inostrancevia_africana.jpg",
+      "modified": false
+    },
+    "summary": {
+      "es": "Última época del Paleozoico. Gorgonópsidos y dicinodontes pueblan Pangea hasta que las erupciones de Siberia desencadenan la \"Gran Mortandad\"."
+    },
+    "life": {
+      "es": "*Inostrancevia*, *Dicynodon*, *Scutosaurus*."
+    },
+    "keyEvents": {
+      "es": [
+        "Traps Siberianas",
+        "Extinción del Pérmico-Triásico"
+      ]
+    },
+    "stages": {
+      "es": [
+        "Wuchiapingiense",
+        "Changhsingiense"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Burgess, S.D., Bowring, S. & Shen, S. (2014). High-precision timeline for Earth's most severe extinction. *PNAS* 111: 3316-3321."
+      },
+      {
+        "title": "Britannica, *Permian Period*",
+        "url": "https://www.britannica.com/science/Permian-Period"
+      },
+      {
+        "title": "UCMP, *The Permian*",
+        "url": "https://ucmp.berkeley.edu/permian/permian.php"
+      },
+      {
+        "title": "Wikipedia ES, *Pérmico*",
+        "url": "https://es.wikipedia.org/wiki/Pérmico"
+      }
+    ]
+  },
+  {
+    "id": "mesozoico",
+    "slug": "mesozoico",
+    "rank": "era",
+    "parentId": "fanerozoico",
+    "order": 1,
+    "name": {
+      "es": "Mesozoico"
+    },
+    "startMa": 251.902,
+    "endMa": 66,
+    "uncertaintyMa": 0.024,
+    "color": "#67C5CA",
+    "image": {
+      "file": "/images/segments/mesozoico",
+      "alt": {
+        "es": "Ammonite fósil enrollado en espiral, con la concha marrón, en una roca caliza clara."
+      },
+      "caption": {
+        "es": "Ammonite en caliza. Los ammonites, parientes de los calamares con concha en espiral, son de los fósiles más comunes de los mares del Mesozoico."
+      },
+      "author": "James St. John",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ammonite_in_limestone_(Mesozoic).jpg",
+      "modified": false
+    },
+    "summary": {
+      "es": "\"Vida media\", la era de los dinosaurios. Empieza tras la Gran Mortandad del Pérmico y termina con el impacto del asteroide de Chicxulub. Pangea se rompe y nacen el océano Atlántico y las plantas con flor."
+    },
+    "climate": {
+      "es": "Cálido en general, sin casquetes polares permanentes."
+    },
+    "life": {
+      "es": "Dinosaurios, pterosaurios, reptiles marinos (ictiosaurios, plesiosaurios, mosasaurios), ammonites, primeros mamíferos y aves, primeras plantas con flor."
+    },
+    "geography": {
+      "es": "Fragmentación de Pangea en Laurasia y Gondwana, y después en los continentes actuales."
+    },
+    "keyEvents": {
+      "es": [
+        "Aparición de dinosaurios y mamíferos (Triásico)",
+        "Primeras aves (Jurásico)",
+        "Plantas con flor (Cretácico)",
+        "Extinción del Cretácico-Paleógeno"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Britannica, *Mesozoic Era*",
+        "url": "https://www.britannica.com/science/Mesozoic-Era"
+      },
+      {
+        "title": "UCMP, *The Mesozoic Era*",
+        "url": "https://ucmp.berkeley.edu/mesozoic/mesozoic.php"
+      }
+    ]
+  },
+  {
+    "id": "triasico",
+    "slug": "triasico",
+    "rank": "period",
+    "parentId": "mesozoico",
+    "order": 0,
+    "name": {
+      "es": "Triásico"
+    },
+    "startMa": 251.902,
+    "endMa": 201.4,
+    "uncertaintyMa": 0.024,
+    "color": "#812B92",
+    "image": {
+      "file": "/images/segments/triasico",
+      "alt": {
+        "es": "Ilustración de un bosque con un gran depredador de cuatro patas, un herbívoro robusto y pequeños dinosaurios."
+      },
+      "caption": {
+        "es": "Recreación de un paisaje del Triásico Superior con *Postosuchus*, *Coelophysis* y *Placerias*."
+      },
+      "author": "ABelov2014",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Postosuchus,_Coelophysis,_and_Placerias.jpg",
+      "modified": false
+    },
+    "summary": {
+      "es": "La vida se recupera lentamente de la mayor extinción conocida. En un Pangea caluroso y seco aparecen los primeros dinosaurios, pterosaurios y mamíferos. Su nombre viene de las tres capas de roca con que se definió en Alemania."
+    },
+    "climate": {
+      "es": "Muy cálido y árido en el interior de Pangea; episodio pluvial del Carniense (~234-232 Ma), un periodo de lluvias de un millón de años."
+    },
+    "life": {
+      "es": "*Lystrosaurus*, arcosaurios, primeros dinosaurios (*Eoraptor*, *Herrerasaurus*), pterosaurios, ictiosaurios, notosaurios, primeros mamaliaformes; coníferas, cícadas y helechos."
+    },
+    "geography": {
+      "es": "Pangea unido; empieza a abrirse por rifts al final."
+    },
+    "keyEvents": {
+      "es": [
+        "Recuperación tras el Pérmico",
+        "Primeros dinosaurios (~233 Ma)",
+        "Episodio pluvial del Carniense",
+        "Provincia Magmática del Atlántico Central y extinción del Triásico-Jurásico"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Britannica, *Triassic Period*",
+        "url": "https://www.britannica.com/science/Triassic-Period"
+      },
+      {
+        "title": "UCMP, *The Triassic*",
+        "url": "https://ucmp.berkeley.edu/mesozoic/triassic/triassic.php"
+      },
+      {
+        "title": "Wikipedia ES, *Triásico*",
+        "url": "https://es.wikipedia.org/wiki/Triásico"
+      }
+    ]
+  },
+  {
+    "id": "triasico-inferior",
+    "slug": "triasico-inferior",
+    "rank": "epoch",
+    "parentId": "triasico",
+    "order": 0,
+    "name": {
+      "es": "Triásico Inferior"
+    },
+    "startMa": 251.902,
+    "endMa": 247.2,
+    "uncertaintyMa": 0.024,
+    "color": "#983999",
+    "image": {
+      "file": "/images/segments/triasico-inferior",
+      "alt": {
+        "es": "Esqueleto montado de un animal robusto de cuatro patas con cabeza corta y dos colmillos."
+      },
+      "caption": {
+        "es": "Esqueleto de *Lystrosaurus georgi*, el herbívoro que se extendió por casi todo Pangea tras la gran extinción del Pérmico."
+      },
+      "author": "Jon Augier Museums Victoria",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lystrosaurus_georgi_mounted_skeleton.jpg",
+      "modified": false
+    },
+    "summary": {
+      "es": "Un mundo arrasado y muy caluroso tras la extinción. *Lystrosaurus*, un herbívoro del tamaño de un cerdo, se extiende por casi todo Pangea."
+    },
+    "life": {
+      "es": "*Lystrosaurus*, primeros ictiosaurios; ecosistemas pobres."
+    },
+    "keyEvents": {
+      "es": [
+        "Recuperación lenta",
+        "\"invernadero\" extremo"
+      ]
+    },
+    "stages": {
+      "es": [
+        "Induense",
+        "Olenekiense"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Britannica, *Triassic Period*",
+        "url": "https://www.britannica.com/science/Triassic-Period"
+      },
+      {
+        "title": "UCMP, *The Triassic*",
+        "url": "https://ucmp.berkeley.edu/mesozoic/triassic/triassic.php"
+      },
+      {
+        "title": "Wikipedia ES, *Triásico*",
+        "url": "https://es.wikipedia.org/wiki/Triásico"
+      }
+    ]
+  },
+  {
+    "id": "triasico-medio",
+    "slug": "triasico-medio",
+    "rank": "epoch",
+    "parentId": "triasico",
+    "order": 1,
+    "name": {
+      "es": "Triásico Medio"
+    },
+    "startMa": 247.2,
+    "endMa": 237,
+    "endApproximate": true,
+    "color": "#B168B1",
+    "image": {
+      "file": "/images/segments/triasico-medio",
+      "alt": {
+        "es": "Esqueleto de un reptil con un cuello larguísimo, más largo que el resto del cuerpo, colgado en una pared."
+      },
+      "caption": {
+        "es": "Esqueleto de *Tanystropheus*, un reptil de cuello extraordinariamente largo del Triásico Medio."
+      },
+      "author": "Ghedoghedo",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tanystropheus_longobardicus_4.JPG",
+      "modified": false
+    },
+    "summary": {
+      "es": "Los reptiles marinos se diversifican en los mares cálidos de Tetis. El yacimiento de Monte San Giorgio (Suiza-Italia) es uno de sus mejores registros."
+    },
+    "life": {
+      "es": "Notosaurios, placodontos, *Tanystropheus*, arcosaurios terrestres."
+    },
+    "keyEvents": {
+      "es": [
+        "Diversificación de reptiles marinos"
+      ]
+    },
+    "stages": {
+      "es": [
+        "Anisiense",
+        "Ladiniense"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Britannica, *Triassic Period*",
+        "url": "https://www.britannica.com/science/Triassic-Period"
+      },
+      {
+        "title": "UCMP, *The Triassic*",
+        "url": "https://ucmp.berkeley.edu/mesozoic/triassic/triassic.php"
+      },
+      {
+        "title": "Wikipedia ES, *Triásico*",
+        "url": "https://es.wikipedia.org/wiki/Triásico"
+      }
+    ]
+  },
+  {
+    "id": "triasico-superior",
+    "slug": "triasico-superior",
+    "rank": "epoch",
+    "parentId": "triasico",
+    "order": 2,
+    "name": {
+      "es": "Triásico Superior"
+    },
+    "startMa": 237,
+    "endMa": 201.4,
+    "approximate": true,
+    "color": "#BD8CC3",
+    "image": {
+      "file": "/images/segments/triasico-superior",
+      "alt": {
+        "es": "Ilustración de un dinosaurio carnívoro bípedo, con manchas oscuras, sobre fondo blanco."
+      },
+      "caption": {
+        "es": "Reconstrucción de *Herrerasaurus ischigualastensis*, uno de los dinosaurios más antiguos conocidos (Argentina)."
+      },
+      "author": "Fred Wierum",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Herrerasaurus_ischigualastensis_Illustration.jpg",
+      "modified": false
+    },
+    "summary": {
+      "es": "Aparecen los dinosaurios, los pterosaurios y los primeros mamíferos. Termina con una extinción masiva provocada por grandes erupciones al abrirse el Atlántico."
+    },
+    "life": {
+      "es": "*Eoraptor*, *Herrerasaurus*, *Plateosaurus*, *Coelophysis*, *Eudimorphodon*."
+    },
+    "keyEvents": {
+      "es": [
+        "Episodio pluvial del Carniense",
+        "Primeros dinosaurios",
+        "Extinción del Triásico-Jurásico"
+      ]
+    },
+    "stages": {
+      "es": [
+        "Carniense",
+        "Noriense",
+        "Rhaetiense"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Britannica, *Triassic Period*",
+        "url": "https://www.britannica.com/science/Triassic-Period"
+      },
+      {
+        "title": "UCMP, *The Triassic*",
+        "url": "https://ucmp.berkeley.edu/mesozoic/triassic/triassic.php"
+      },
+      {
+        "title": "Wikipedia ES, *Triásico*",
+        "url": "https://es.wikipedia.org/wiki/Triásico"
+      }
+    ]
+  },
+  {
+    "id": "jurasico",
+    "slug": "jurasico",
+    "rank": "period",
+    "parentId": "mesozoico",
+    "order": 1,
+    "name": {
+      "es": "Jurásico"
+    },
+    "startMa": 201.4,
+    "endMa": 145,
+    "uncertaintyMa": 0.2,
+    "endApproximate": true,
+    "color": "#34B2C9",
+    "image": {
+      "file": "/images/segments/jurasico",
+      "alt": {
+        "es": "Ilustración de un dinosaurio de cuello muy largo y patas delanteras altas, sobre fondo negro."
+      },
+      "caption": {
+        "es": "Reconstrucción de *Brachiosaurus altithorax*, un saurópodo gigante del Jurásico Superior de Norteamérica."
+      },
+      "author": "DataBase Center for Life Science (DBCLS)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:202009_Brachiosaurus_altithorax.png",
+      "modified": false
+    },
+    "summary": {
+      "es": "Los dinosaurios dominan la Tierra: saurópodos de cuello largo, estegosaurios y grandes depredadores. Aparecen las primeras aves. Su nombre viene de las montañas del Jura (Francia-Suiza)."
+    },
+    "climate": {
+      "es": "Cálido y más húmedo que el Triásico; sin hielo polar."
+    },
+    "life": {
+      "es": "*Brachiosaurus*, *Diplodocus*, *Stegosaurus*, *Allosaurus*, *Archaeopteryx*; pterosaurios, ictiosaurios, plesiosaurios, ammonites; bosques de coníferas, helechos y cícadas."
+    },
+    "geography": {
+      "es": "Pangea se divide en Laurasia y Gondwana; empieza a abrirse el Atlántico central."
+    },
+    "keyEvents": {
+      "es": [
+        "Dominio de los dinosaurios",
+        "Primeras aves (~150 Ma)",
+        "Apertura del Atlántico"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Britannica, *Jurassic Period*",
+        "url": "https://www.britannica.com/science/Jurassic-Period"
+      },
+      {
+        "title": "UCMP, *The Jurassic*",
+        "url": "https://ucmp.berkeley.edu/mesozoic/jurassic/jurassic.php"
+      },
+      {
+        "title": "Wikipedia ES, *Jurásico*",
+        "url": "https://es.wikipedia.org/wiki/Jurásico"
+      }
+    ]
+  },
+  {
+    "id": "jurasico-inferior",
+    "slug": "jurasico-inferior",
+    "rank": "epoch",
+    "parentId": "jurasico",
+    "order": 0,
+    "name": {
+      "es": "Jurásico Inferior"
+    },
+    "startMa": 201.4,
+    "endMa": 174.7,
+    "uncertaintyMa": 0.2,
+    "color": "#42AED0",
+    "image": {
+      "file": "/images/segments/jurasico-inferior",
+      "alt": {
+        "es": "Cráneo fósil alargado de un reptil marino con un hocico largo y fino."
+      },
+      "caption": {
+        "es": "Cráneo de *Ichthyosaurus communis* de Lyme Regis (Inglaterra), los yacimientos donde buscaba fósiles Mary Anning. Museo Carnegie de Pittsburgh."
+      },
+      "author": "James St. John",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ichthyosaurus_communis_(fossil_ichthyosaur)_(Lower_Jurassic;_Lyme_Regis,_England)_1_(34978157203).jpg",
+      "modified": false
+    },
+    "summary": {
+      "es": "Tras la extinción del Triásico, los dinosaurios se diversifican. En los mares abundan ictiosaurios y plesiosaurios, como los que descubrió Mary Anning en Lyme Regis (Inglaterra)."
+    },
+    "life": {
+      "es": "*Dilophosaurus*, *Scelidosaurus*, ictiosaurios, plesiosaurios."
+    },
+    "keyEvents": {
+      "es": [
+        "Radiación de los dinosaurios",
+        "Evento anóxico oceánico del Toarciense (~183 Ma)"
+      ]
+    },
+    "stages": {
+      "es": [
+        "Hettangiense",
+        "Sinemuriense",
+        "Pliensbachiense",
+        "Toarciense"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Britannica, *Jurassic Period*",
+        "url": "https://www.britannica.com/science/Jurassic-Period"
+      },
+      {
+        "title": "UCMP, *The Jurassic*",
+        "url": "https://ucmp.berkeley.edu/mesozoic/jurassic/jurassic.php"
+      },
+      {
+        "title": "Wikipedia ES, *Jurásico*",
+        "url": "https://es.wikipedia.org/wiki/Jurásico"
+      }
+    ]
+  },
+  {
+    "id": "jurasico-medio",
+    "slug": "jurasico-medio",
+    "rank": "epoch",
+    "parentId": "jurasico",
+    "order": 1,
+    "name": {
+      "es": "Jurásico Medio"
+    },
+    "startMa": 174.7,
+    "endMa": 161.5,
+    "uncertaintyMa": 0.8,
+    "color": "#80CFD8",
+    "image": {
+      "file": "/images/segments/jurasico-medio",
+      "alt": {
+        "es": "Ilustración de dos dinosaurios carnívoros bípedos, de color marrón, sobre fondo blanco."
+      },
+      "caption": {
+        "es": "Recreación de *Megalosaurus*, el primer dinosaurio con nombre científico (1824)."
+      },
+      "author": "LadyofHats Mariana Ruiz Altered by FunkMonk and Steveoc 86",
+      "license": "Dominio público",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing#Material_in_the_public_domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Megalosaurus_dinosaur.png",
+      "modified": false
+    },
+    "summary": {
+      "es": "Época menos conocida por su registro fósil más escaso. De ella es *Megalosaurus*, el primer dinosaurio con nombre científico (1824)."
+    },
+    "life": {
+      "es": "*Megalosaurus*, saurópodos primitivos, primeros parientes de las aves con plumas."
+    },
+    "keyEvents": {
+      "es": [
+        "Separación de Laurasia y Gondwana"
+      ]
+    },
+    "stages": {
+      "es": [
+        "Aaleniense",
+        "Bayociense",
+        "Bathoniense",
+        "Calloviense"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Britannica, *Jurassic Period*",
+        "url": "https://www.britannica.com/science/Jurassic-Period"
+      },
+      {
+        "title": "UCMP, *The Jurassic*",
+        "url": "https://ucmp.berkeley.edu/mesozoic/jurassic/jurassic.php"
+      },
+      {
+        "title": "Wikipedia ES, *Jurásico*",
+        "url": "https://es.wikipedia.org/wiki/Jurásico"
+      }
+    ]
+  },
+  {
+    "id": "jurasico-superior",
+    "slug": "jurasico-superior",
+    "rank": "epoch",
+    "parentId": "jurasico",
+    "order": 2,
+    "name": {
+      "es": "Jurásico Superior"
+    },
+    "startMa": 161.5,
+    "endMa": 145,
+    "uncertaintyMa": 1,
+    "endApproximate": true,
+    "color": "#B3E3EE",
+    "image": {
+      "file": "/images/segments/jurasico-superior",
+      "alt": {
+        "es": "Ilustración de un estegosaurio con placas en el lomo y púas en la cola, sobre fondo negro."
+      },
+      "caption": {
+        "es": "Reconstrucción de *Stegosaurus ungulatus*, de la Formación Morrison (EE. UU.)."
+      },
+      "author": "Connor Ashbridge",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stegosaurus_ungulatus.png",
+      "modified": false
+    },
+    "summary": {
+      "es": "La época de los gigantes de la Formación Morrison (EE. UU.) y de *Archaeopteryx* en Solnhofen (Alemania). También de los yacimientos de huellas de dinosaurio de Asturias."
+    },
+    "life": {
+      "es": "*Diplodocus*, *Brachiosaurus*, *Stegosaurus*, *Allosaurus*, *Archaeopteryx*."
+    },
+    "keyEvents": {
+      "es": [
+        "Formación Morrison",
+        "*Archaeopteryx* (~150 Ma)"
+      ]
+    },
+    "stages": {
+      "es": [
+        "Oxfordiense",
+        "Kimmeridgiense",
+        "Titoniense"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Britannica, *Archaeopteryx*",
+        "url": "https://www.britannica.com/animal/Archaeopteryx"
+      },
+      {
+        "title": "Britannica, *Jurassic Period*",
+        "url": "https://www.britannica.com/science/Jurassic-Period"
+      },
+      {
+        "title": "UCMP, *The Jurassic*",
+        "url": "https://ucmp.berkeley.edu/mesozoic/jurassic/jurassic.php"
+      },
+      {
+        "title": "Wikipedia ES, *Jurásico*",
+        "url": "https://es.wikipedia.org/wiki/Jurásico"
+      }
+    ]
+  },
+  {
+    "id": "cretacico",
+    "slug": "cretacico",
+    "rank": "period",
+    "parentId": "mesozoico",
+    "order": 2,
+    "name": {
+      "es": "Cretácico"
+    },
+    "startMa": 145,
+    "endMa": 66,
+    "approximate": true,
+    "color": "#7FC64E",
+    "image": {
+      "file": "/images/segments/cretacico",
+      "alt": {
+        "es": "Maqueta de un triceratops entre helechos en un bosque húmedo."
+      },
+      "caption": {
+        "es": "Maqueta de un *Triceratops* a la mitad de su tamaño real, en un bosque de helechos del Parque Nacional Great Otway (Australia)."
+      },
+      "author": "Martinvl",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:TriceratopsFernForest.jpg",
+      "modified": false
+    },
+    "summary": {
+      "es": "El último y más largo periodo de los dinosaurios. Aparecen las plantas con flor y se extienden por todo el planeta. Su nombre viene de *creta*, la tiza que forma los acantilados de Dover. Termina con el impacto de un asteroide en Chicxulub (México)."
+    },
+    "climate": {
+      "es": "Uno de los más cálidos de la historia; mares muy altos que inundan los continentes."
+    },
+    "life": {
+      "es": "*Tyrannosaurus*, *Triceratops*, *Spinosaurus*, *Iguanodon*, *Velociraptor*; mosasaurios, ammonites; primeras plantas con flor, abejas; mamíferos pequeños."
+    },
+    "geography": {
+      "es": "Gondwana se fragmenta; se abre el Atlántico sur; el mar interior de Norteamérica divide el continente."
+    },
+    "keyEvents": {
+      "es": [
+        "Primeras plantas con flor",
+        "Máximo térmico (~90 Ma)",
+        "Impacto de Chicxulub y extinción del Cretácico-Paleógeno (66 Ma; desaparecen los dinosaurios no avianos)"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Britannica, *Cretaceous Period*",
+        "url": "https://www.britannica.com/science/Cretaceous-Period"
+      },
+      {
+        "title": "UCMP, *The Cretaceous*",
+        "url": "https://ucmp.berkeley.edu/mesozoic/cretaceous/cretaceous.php"
+      },
+      {
+        "title": "Schulte, P. et al. (2010). The Chicxulub asteroid impact and mass extinction at the Cretaceous-Paleogene boundary. *Science* 327: 1214-1218."
+      },
+      {
+        "title": "Wikipedia ES, *Cretácico*",
+        "url": "https://es.wikipedia.org/wiki/Cretácico"
+      }
+    ]
+  },
+  {
+    "id": "cretacico-inferior",
+    "slug": "cretacico-inferior",
+    "rank": "epoch",
+    "parentId": "cretacico",
+    "order": 0,
+    "name": {
+      "es": "Cretácico Inferior"
+    },
+    "startMa": 145,
+    "endMa": 100.5,
+    "approximate": true,
+    "color": "#8CCD57",
+    "image": {
+      "file": "/images/segments/cretacico-inferior",
+      "alt": {
+        "es": "Ilustración de un pequeño dinosaurio con plumas negras y azuladas que salta entre árboles tras un pequeño pterosaurio."
+      },
+      "caption": {
+        "es": "Recreación de *Microraptor*, un dinosaurio con plumas de la biota de Jehol (China), cazando al pterosaurio *Nemicolopterus*."
+      },
+      "author": "User Lai bou shi",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Microraptor_hunting_Nemicolopterus.png",
+      "modified": false
+    },
+    "summary": {
+      "es": "Aparecen las plantas con flor; una de las más antiguas, *Montsechia* (~130 Ma), se encontró en Lleida. Dinosaurios con plumas en China (biota de Jehol) e iguanodontes en Europa."
+    },
+    "life": {
+      "es": "*Iguanodon*, *Microraptor*, *Archaefructus*, *Montsechia*; yacimientos españoles de Las Hoyas (Cuenca) y Morella (Castellón)."
+    },
+    "keyEvents": {
+      "es": [
+        "Origen y expansión de las plantas con flor",
+        "Biota de Jehol"
+      ]
+    },
+    "stages": {
+      "es": [
+        "Berriasiense",
+        "Valanginiense",
+        "Hauteriviense",
+        "Barremiense",
+        "Aptiense",
+        "Albiense"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Gomez, B. et al. (2015). *Montsechia*, an ancient aquatic angiosperm. *PNAS* 112: 10985-10988."
+      },
+      {
+        "title": "Britannica, *Cretaceous Period*",
+        "url": "https://www.britannica.com/science/Cretaceous-Period"
+      },
+      {
+        "title": "UCMP, *The Cretaceous*",
+        "url": "https://ucmp.berkeley.edu/mesozoic/cretaceous/cretaceous.php"
+      },
+      {
+        "title": "Schulte, P. et al. (2010). The Chicxulub asteroid impact and mass extinction at the Cretaceous-Paleogene boundary. *Science* 327: 1214-1218."
+      },
+      {
+        "title": "Wikipedia ES, *Cretácico*",
+        "url": "https://es.wikipedia.org/wiki/Cretácico"
+      }
+    ]
+  },
+  {
+    "id": "cretacico-superior",
+    "slug": "cretacico-superior",
+    "rank": "epoch",
+    "parentId": "cretacico",
+    "order": 1,
+    "name": {
+      "es": "Cretácico Superior"
+    },
+    "startMa": 100.5,
+    "endMa": 66,
+    "color": "#A6D84A",
+    "image": {
+      "file": "/images/segments/cretacico-superior",
+      "alt": {
+        "es": "Ilustración de un tiranosaurio caminando, visto de perfil sobre fondo negro."
+      },
+      "caption": {
+        "es": "Reconstrucción de *Tyrannosaurus rex* basada en el ejemplar «Black Beauty» (Canadá)."
+      },
+      "author": "Connor Ashbridge",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Life_reconstruction_of_Tyrannosaurus_rex_specimen_TMP_1981.006.0001_(%22Black_Beauty%22).png",
+      "modified": false
+    },
+    "summary": {
+      "es": "Los dinosaurios más famosos: *Tyrannosaurus*, *Triceratops*, *Velociraptor*. Mosasaurios en los mares. Termina con el asteroide de Chicxulub y las erupciones del Decán."
+    },
+    "life": {
+      "es": "*Tyrannosaurus rex*, *Triceratops*, *Velociraptor*, *Spinosaurus*, mosasaurios; titanosaurios en la península ibérica (Lo Hueco, Cuenca)."
+    },
+    "keyEvents": {
+      "es": [
+        "Máximo térmico del Turoniense",
+        "Impacto de Chicxulub (66,0 Ma)",
+        "Extinción del Cretácico-Paleógeno"
+      ]
+    },
+    "stages": {
+      "es": [
+        "Cenomaniense",
+        "Turoniense",
+        "Coniaciense",
+        "Santoniense",
+        "Campaniense",
+        "Maastrichtiense"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Britannica, *Cretaceous Period*",
+        "url": "https://www.britannica.com/science/Cretaceous-Period"
+      },
+      {
+        "title": "UCMP, *The Cretaceous*",
+        "url": "https://ucmp.berkeley.edu/mesozoic/cretaceous/cretaceous.php"
+      },
+      {
+        "title": "Schulte, P. et al. (2010). The Chicxulub asteroid impact and mass extinction at the Cretaceous-Paleogene boundary. *Science* 327: 1214-1218."
+      },
+      {
+        "title": "Wikipedia ES, *Cretácico*",
+        "url": "https://es.wikipedia.org/wiki/Cretácico"
+      }
+    ]
+  },
+  {
+    "id": "cenozoico",
+    "slug": "cenozoico",
+    "rank": "era",
+    "parentId": "fanerozoico",
+    "order": 2,
+    "name": {
+      "es": "Cenozoico"
+    },
+    "startMa": 66,
+    "endMa": 0,
+    "color": "#F2F91D",
+    "image": {
+      "file": "/images/segments/cenozoico",
+      "alt": {
+        "es": "Pintura de una llanura con varios mamíferos extinguidos: rinocerontes, caballos, cerdos gigantes y camellos."
+      },
+      "caption": {
+        "es": "«Mamíferos de las llanuras del Mioceno», de Charles R. Knight: los mamíferos ocupan los ambientes que dejaron libres los dinosaurios."
+      },
+      "author": "Charles R. Knight",
+      "license": "Dominio público",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing#Material_in_the_public_domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Miocene_Plains_Mammals_by_Knight.jpg",
+      "modified": false
+    },
+    "summary": {
+      "es": "\"Vida reciente\", la era de los mamíferos. Tras la desaparición de los dinosaurios, mamíferos y aves ocupan todos los ambientes. El planeta se enfría, se forman los Alpes y el Himalaya y, al final, aparecemos los humanos."
+    },
+    "climate": {
+      "es": "De un mundo muy cálido a las glaciaciones del Cuaternario."
+    },
+    "life": {
+      "es": "Mamíferos de todo tipo, aves, plantas con flor, praderas; homininos y *Homo sapiens*."
+    },
+    "geography": {
+      "es": "Los continentes llegan a su posición actual; la India choca con Asia; se cierra el istmo de Panamá."
+    },
+    "keyEvents": {
+      "es": [
+        "Radiación de los mamíferos",
+        "Máximo Térmico del Paleoceno-Eoceno",
+        "Glaciación de la Antártida",
+        "Expansión de las praderas",
+        "Edades de hielo",
+        "Origen del ser humano"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Britannica, *Cenozoic Era*",
+        "url": "https://www.britannica.com/science/Cenozoic-Era"
+      },
+      {
+        "title": "UCMP, *The Cenozoic Era*",
+        "url": "https://ucmp.berkeley.edu/cenozoic/cenozoic.php"
+      }
+    ]
+  },
+  {
+    "id": "paleogeno",
+    "slug": "paleogeno",
+    "rank": "period",
+    "parentId": "cenozoico",
+    "order": 0,
+    "name": {
+      "es": "Paleógeno"
+    },
+    "startMa": 66,
+    "endMa": 23.03,
+    "color": "#FD9A52",
+    "image": {
+      "file": "/images/segments/paleogeno",
+      "alt": {
+        "es": "Esqueleto fósil de un lagarto aplastado en una losa de roca oscura."
+      },
+      "caption": {
+        "es": "Fósil de lagarto (necrosáurido) del yacimiento de Messel (Alemania), que conserva con gran detalle la vida del Paleógeno. Museo de Historia Natural de Viena."
+      },
+      "author": "Armin Reindl",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Messel_Necrosauridae.jpg",
+      "modified": false
+    },
+    "summary": {
+      "es": "El mundo se recupera del impacto del asteroide. Los mamíferos pasan de ser pequeños a dar lugar a caballos, ballenas, primates y gigantes como *Paraceratherium*."
+    },
+    "climate": {
+      "es": "Muy cálido al principio (selvas casi hasta los polos); se enfría al final, cuando se forma la capa de hielo de la Antártida."
+    },
+    "life": {
+      "es": "Primeros primates, caballos (*Eohippus*), ballenas primitivas, aves gigantes no voladoras (*Gastornis*), serpientes gigantes (*Titanoboa*)."
+    },
+    "geography": {
+      "es": "La India choca con Asia y empieza a levantarse el Himalaya; Australia se separa de la Antártida."
+    },
+    "keyEvents": {
+      "es": [
+        "Recuperación tras el impacto",
+        "Máximo Térmico del Paleoceno-Eoceno (~56 Ma)",
+        "Glaciación de la Antártida (~34 Ma)"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Britannica, *Paleogene Period*",
+        "url": "https://www.britannica.com/science/Paleogene-Period"
+      },
+      {
+        "title": "Wikipedia ES, *Paleógeno*",
+        "url": "https://es.wikipedia.org/wiki/Paleógeno"
+      }
+    ]
+  },
+  {
+    "id": "paleoceno",
+    "slug": "paleoceno",
+    "rank": "epoch",
+    "parentId": "paleogeno",
+    "order": 0,
+    "name": {
+      "es": "Paleoceno"
+    },
+    "startMa": 66,
+    "endMa": 56,
+    "color": "#FDA75F",
+    "image": {
+      "file": "/images/segments/paleoceno",
+      "alt": {
+        "es": "Vértebra fósil enorme expuesta en una vitrina sobre fondo verde azulado."
+      },
+      "caption": {
+        "es": "Vértebra de *Titanoboa*, la serpiente gigante de las selvas del Paleoceno. Museo Geológico José Royo y Gómez (Bogotá)."
+      },
+      "author": "Anfecaro",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Titanoboa_paratype_precloacal_vertebra_UF-IGM_2.jpg",
+      "modified": false
+    },
+    "summary": {
+      "es": "Primeros 10 millones de años tras la extinción. Los mamíferos se diversifican rápidamente y en las selvas tropicales vive *Titanoboa*, una serpiente de 13 m."
+    },
+    "life": {
+      "es": "*Titanoboa*, mamíferos arcaicos, primeros parientes de los primates."
+    },
+    "keyEvents": {
+      "es": [
+        "Recuperación de los ecosistemas",
+        "Clima cada vez más cálido"
+      ]
+    },
+    "stages": {
+      "es": [
+        "Daniense",
+        "Selandiense",
+        "Thanetiense"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Britannica, *Paleocene Epoch*",
+        "url": "https://www.britannica.com/science/Paleocene-Epoch"
+      },
+      {
+        "title": "Britannica, *Paleogene Period*",
+        "url": "https://www.britannica.com/science/Paleogene-Period"
+      },
+      {
+        "title": "Wikipedia ES, *Paleógeno*",
+        "url": "https://es.wikipedia.org/wiki/Paleógeno"
+      }
+    ]
+  },
+  {
+    "id": "eoceno",
+    "slug": "eoceno",
+    "rank": "epoch",
+    "parentId": "paleogeno",
+    "order": 1,
+    "name": {
+      "es": "Eoceno"
+    },
+    "startMa": 56,
+    "endMa": 33.9,
+    "color": "#FDB46C",
+    "image": {
+      "file": "/images/segments/eoceno",
+      "alt": {
+        "es": "Ilustración de una ballena primitiva muy alargada nadando en aguas azules."
+      },
+      "caption": {
+        "es": "Recreación de *Basilosaurus cetoides*, una de las primeras ballenas, del Eoceno."
+      },
+      "author": "Dominik Hammelsbruch",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Basilosaurus_cetoides.png",
+      "modified": false
+    },
+    "summary": {
+      "es": "Empieza con un calentamiento brusco (el Máximo Térmico del Paleoceno-Eoceno). Aparecen los primeros caballos y ballenas, y los primates se extienden."
+    },
+    "life": {
+      "es": "*Eohippus*, *Pakicetus*, *Basilosaurus*, *Darwinius*, *Gastornis*."
+    },
+    "keyEvents": {
+      "es": [
+        "Máximo Térmico del Paleoceno-Eoceno",
+        "Yacimiento de Messel (Alemania, ~47 Ma)",
+        "Evento *Azolla* (~49 Ma)",
+        "Colisión India-Asia"
+      ]
+    },
+    "stages": {
+      "es": [
+        "Ypresiense",
+        "Luteciense",
+        "Bartoniense",
+        "Priaboniense"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Britannica, *Eocene Epoch*",
+        "url": "https://www.britannica.com/science/Eocene-Epoch"
+      },
+      {
+        "title": "Britannica, *Paleogene Period*",
+        "url": "https://www.britannica.com/science/Paleogene-Period"
+      },
+      {
+        "title": "Wikipedia ES, *Paleógeno*",
+        "url": "https://es.wikipedia.org/wiki/Paleógeno"
+      }
+    ]
+  },
+  {
+    "id": "oligoceno",
+    "slug": "oligoceno",
+    "rank": "epoch",
+    "parentId": "paleogeno",
+    "order": 2,
+    "name": {
+      "es": "Oligoceno"
+    },
+    "startMa": 33.9,
+    "endMa": 23.03,
+    "color": "#FEC07A",
+    "image": {
+      "file": "/images/segments/oligoceno",
+      "alt": {
+        "es": "Ilustración de un enorme rinoceronte sin cuernos, de patas largas y cuello alto, sobre fondo blanco."
+      },
+      "caption": {
+        "es": "Reconstrucción de *Paraceratherium*, el mamífero terrestre más grande conocido."
+      },
+      "author": "Dmitry Bogdanov",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Indricotherium11.jpg",
+      "modified": false
+    },
+    "summary": {
+      "es": "El planeta se enfría y se forma la gran capa de hielo de la Antártida. En Asia vive *Paraceratherium*, el mamífero terrestre más grande conocido."
+    },
+    "life": {
+      "es": "*Paraceratherium*, primeros gatos y perros, simios primitivos; las praderas empiezan a extenderse."
+    },
+    "keyEvents": {
+      "es": [
+        "Glaciación de la Antártida",
+        "\"Grande Coupure\" (renovación de la fauna europea)",
+        "Apertura del paso de Drake"
+      ]
+    },
+    "stages": {
+      "es": [
+        "Rupeliense",
+        "Chattiense"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Britannica, *Oligocene Epoch*",
+        "url": "https://www.britannica.com/science/Oligocene-Epoch"
+      },
+      {
+        "title": "Britannica, *Paleogene Period*",
+        "url": "https://www.britannica.com/science/Paleogene-Period"
+      },
+      {
+        "title": "Wikipedia ES, *Paleógeno*",
+        "url": "https://es.wikipedia.org/wiki/Paleógeno"
+      }
+    ]
+  },
+  {
+    "id": "neogeno",
+    "slug": "neogeno",
+    "rank": "period",
+    "parentId": "cenozoico",
+    "order": 1,
+    "name": {
+      "es": "Neógeno"
+    },
+    "startMa": 23.03,
+    "endMa": 2.58,
+    "color": "#FFE619",
+    "image": {
+      "file": "/images/segments/neogeno",
+      "alt": {
+        "es": "Ilustración de un bosque abierto con rinocerontes, cerdos y carnívoros, y un felino de dientes de sable en un árbol."
+      },
+      "caption": {
+        "es": "Recreación del ambiente y la fauna de Cerro de los Batallones (Madrid) hace unos 9 millones de años."
+      },
+      "author": "Mauricio Antón",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vallesian_Cerro_de_los_Batallones_environment_and_fauna.jpg",
+      "modified": false
+    },
+    "summary": {
+      "es": "Las praderas se extienden por el mundo junto con los grandes herbívoros que las pastan. En África, un linaje de simios empieza a caminar sobre dos patas: los homininos."
+    },
+    "climate": {
+      "es": "Templado al principio (Óptimo Climático del Mioceno) y enfriamiento progresivo."
+    },
+    "life": {
+      "es": "Caballos, mastodontes, felinos de dientes de sable, megalodón, simios; primeros homininos (*Sahelanthropus*, *Australopithecus*)."
+    },
+    "geography": {
+      "es": "Mediterráneo casi seco (crisis salina del Messiniense); cierre del istmo de Panamá."
+    },
+    "keyEvents": {
+      "es": [
+        "Expansión de las praderas",
+        "Crisis salina del Messiniense",
+        "Primeros homininos",
+        "Gran Intercambio Biótico Americano"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Britannica, *Neogene Period*",
+        "url": "https://www.britannica.com/science/Neogene-Period"
+      },
+      {
+        "title": "Wikipedia ES, *Neógeno*",
+        "url": "https://es.wikipedia.org/wiki/Neógeno"
+      }
+    ]
+  },
+  {
+    "id": "mioceno",
+    "slug": "mioceno",
+    "rank": "epoch",
+    "parentId": "neogeno",
+    "order": 0,
+    "name": {
+      "es": "Mioceno"
+    },
+    "startMa": 23.03,
+    "endMa": 5.333,
+    "color": "#FFFF00",
+    "image": {
+      "file": "/images/segments/mioceno",
+      "alt": {
+        "es": "Ilustración de un megalodón con la boca abierta en el mar, con ballenas y aves alrededor."
+      },
+      "caption": {
+        "es": "Recreación de *Otodus megalodon*, el tiburón gigante que dominó los mares del Mioceno."
+      },
+      "author": "Hugo Saláis",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Otodus_megalodon_in_sea_restoration.jpg",
+      "modified": false
+    },
+    "summary": {
+      "es": "Los simios se diversifican por África y Eurasia (en Barcelona se encontró *Pierolapithecus*), el megalodón domina los mares y el Mediterráneo llega a casi secarse."
+    },
+    "life": {
+      "es": "Megalodón, *Pierolapithecus*, *Sahelanthropus* (~7 Ma), mastodontes, dientes de sable; yacimientos de Cerro de los Batallones (Madrid)."
+    },
+    "keyEvents": {
+      "es": [
+        "Óptimo Climático del Mioceno (~17-15 Ma)",
+        "Expansión de las praderas C₄",
+        "Crisis salina del Messiniense (~5,96-5,33 Ma)"
+      ]
+    },
+    "stages": {
+      "es": [
+        "Aquitaniense",
+        "Burdigaliense",
+        "Langhiense",
+        "Serravalliense",
+        "Tortoniense",
+        "Messiniense"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Britannica, *Miocene Epoch*",
+        "url": "https://www.britannica.com/science/Miocene-Epoch"
+      },
+      {
+        "title": "Britannica, *Neogene Period*",
+        "url": "https://www.britannica.com/science/Neogene-Period"
+      },
+      {
+        "title": "Wikipedia ES, *Neógeno*",
+        "url": "https://es.wikipedia.org/wiki/Neógeno"
+      }
+    ]
+  },
+  {
+    "id": "plioceno",
+    "slug": "plioceno",
+    "rank": "epoch",
+    "parentId": "neogeno",
+    "order": 1,
+    "name": {
+      "es": "Plioceno"
+    },
+    "startMa": 5.333,
+    "endMa": 2.58,
+    "color": "#FFFF99",
+    "image": {
+      "file": "/images/segments/plioceno",
+      "alt": {
+        "es": "Esqueleto humano pequeño e incompleto expuesto en una vitrina de madera."
+      },
+      "caption": {
+        "es": "Réplica del esqueleto de «Lucy» (*Australopithecus afarensis*), de unos 3,2 millones de años. Museo de Historia Natural de Cleveland."
+      },
+      "author": "Andrew from Cleveland, Ohio, USA",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lucy_Skeleton.jpg",
+      "modified": false
+    },
+    "summary": {
+      "es": "El Mediterráneo se rellena de golpe por el estrecho de Gibraltar (inundación zancliense). En África camina *Australopithecus*, como la famosa \"Lucy\"."
+    },
+    "life": {
+      "es": "*Australopithecus afarensis* (Lucy, ~3,2 Ma), huellas de Laetoli (~3,66 Ma); intercambio de fauna entre Norteamérica y Sudamérica."
+    },
+    "keyEvents": {
+      "es": [
+        "Inundación zancliense",
+        "Cierre del istmo de Panamá (~2,8 Ma)",
+        "Periodo cálido del Plioceno medio"
+      ]
+    },
+    "stages": {
+      "es": [
+        "Zancliense",
+        "Placenciense"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Britannica, *Pliocene Epoch*",
+        "url": "https://www.britannica.com/science/Pliocene-Epoch"
+      },
+      {
+        "title": "Britannica, *Neogene Period*",
+        "url": "https://www.britannica.com/science/Neogene-Period"
+      },
+      {
+        "title": "Wikipedia ES, *Neógeno*",
+        "url": "https://es.wikipedia.org/wiki/Neógeno"
+      }
+    ]
+  },
+  {
+    "id": "cuaternario",
+    "slug": "cuaternario",
+    "rank": "period",
+    "parentId": "cenozoico",
+    "order": 2,
+    "name": {
+      "es": "Cuaternario"
+    },
+    "startMa": 2.58,
+    "endMa": 0,
+    "color": "#F9F97F",
+    "image": {
+      "file": "/images/segments/cuaternario",
+      "alt": {
+        "es": "Ilustración de un paisaje nevado con mamuts lanudos, caballos, un rinoceronte lanudo y otros animales."
+      },
+      "caption": {
+        "es": "Fauna de la última glaciación en el norte de España, por Mauricio Antón: mamuts, caballos y rinoceronte lanudo."
+      },
+      "author": "Mauricio Antón",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ice_age_fauna_of_northern_Spain_-_Mauricio_Ant%C3%B3n.jpg",
+      "modified": false
+    },
+    "summary": {
+      "es": "El periodo en el que vivimos. Los glaciares avanzan y retroceden decenas de veces, la megafauna como los mamuts recorre los continentes y aparece nuestro género, *Homo*, que acaba poblando todo el planeta."
+    },
+    "climate": {
+      "es": "Ciclos glaciales e interglaciales de unos 41.000 y, después, 100.000 años."
+    },
+    "life": {
+      "es": "Mamuts, rinocerontes lanudos, osos de las cavernas, tigres dientes de sable; *Homo erectus*, neandertales, *Homo sapiens*."
+    },
+    "geography": {
+      "es": "Continentes en su posición actual; el nivel del mar sube y baja con los hielos."
+    },
+    "keyEvents": {
+      "es": [
+        "Edades de hielo",
+        "Origen y expansión del ser humano",
+        "Extinción de la megafauna",
+        "Agricultura y civilizaciones"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Britannica, *Quaternary*",
+        "url": "https://www.britannica.com/science/Quaternary"
+      },
+      {
+        "title": "Wikipedia ES, *Cuaternario*",
+        "url": "https://es.wikipedia.org/wiki/Cuaternario"
+      }
+    ]
+  },
+  {
+    "id": "pleistoceno",
+    "slug": "pleistoceno",
+    "rank": "epoch",
+    "parentId": "cuaternario",
+    "order": 0,
+    "name": {
+      "es": "Pleistoceno"
+    },
+    "startMa": 2.58,
+    "endMa": 0.0117,
+    "color": "#FFF2AE",
+    "image": {
+      "file": "/images/segments/pleistoceno",
+      "alt": {
+        "es": "Pintura de un bisonte rojo y negro sobre un fondo claro, al estilo del arte rupestre."
+      },
+      "caption": {
+        "es": "Interpretación moderna del bisonte del techo de la cueva de Altamira (Cantabria), pintado durante la última glaciación."
+      },
+      "author": "unknown prehistoric artist",
+      "license": "Dominio público",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing#Material_in_the_public_domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Altamira,_bison.jpg",
+      "modified": false
+    },
+    "summary": {
+      "es": "La época de las edades de hielo. En Atapuerca (Burgos) vivieron algunos de los europeos más antiguos conocidos, y en África surge *Homo sapiens*, hace unos 300.000 años."
+    },
+    "life": {
+      "es": "Mamuts, megaterios, *Homo erectus*, *Homo antecessor* (Atapuerca, ~850.000 años), neandertales, *Homo sapiens* (Jebel Irhoud, Marruecos)."
+    },
+    "keyEvents": {
+      "es": [
+        "Ciclos glaciales",
+        "Expansión de *Homo sapiens* fuera de África",
+        "Arte rupestre (Altamira, Chauvet)",
+        "Extinción de la megafauna"
+      ]
+    },
+    "stages": {
+      "es": [
+        "Gelasiense",
+        "Calabriense",
+        "Chibaniense",
+        "Pleistoceno Superior (piso aún sin nombre formal)"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Britannica, *Pleistocene Epoch*",
+        "url": "https://www.britannica.com/science/Pleistocene-Epoch"
+      },
+      {
+        "title": "Hublin, J.-J. et al. (2017). New fossils from Jebel Irhoud, Morocco and the pan-African origin of *Homo sapiens*. *Nature* 546: 289-292."
+      },
+      {
+        "title": "Britannica, *Quaternary*",
+        "url": "https://www.britannica.com/science/Quaternary"
+      },
+      {
+        "title": "Wikipedia ES, *Cuaternario*",
+        "url": "https://es.wikipedia.org/wiki/Cuaternario"
+      }
+    ]
+  },
+  {
+    "id": "holoceno",
+    "slug": "holoceno",
+    "rank": "epoch",
+    "parentId": "cuaternario",
+    "order": 1,
+    "name": {
+      "es": "Holoceno"
+    },
+    "startMa": 0.0117,
+    "endMa": 0,
+    "color": "#FEF2E0",
+    "image": {
+      "file": "/images/segments/holoceno",
+      "alt": {
+        "es": "Restos de pilares de piedra en círculos en un yacimiento excavado en una colina árida."
+      },
+      "caption": {
+        "es": "Göbekli Tepe (Turquía), uno de los monumentos más antiguos conocidos, levantado al comienzo del Holoceno."
+      },
+      "author": "Teomancimit",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:G%C3%B6bekli_Tepe,_Urfa.jpg",
+      "modified": false
+    },
+    "summary": {
+      "es": "Los últimos 11.700 años, desde el final de la última glaciación. Nace la agricultura, surgen las ciudades y la escritura, y la actividad humana transforma el planeta. En 2024 la IUGS rechazó definir una nueva época llamada \"Antropoceno\", así que seguimos en el Holoceno."
+    },
+    "life": {
+      "es": "Fauna actual; domesticación de plantas y animales."
+    },
+    "keyEvents": {
+      "es": [
+        "Fin de la última glaciación",
+        "Agricultura (~10.000 años)",
+        "Primeras civilizaciones",
+        "Impacto humano global"
+      ]
+    },
+    "stages": {
+      "es": [
+        "Groenlandiense",
+        "Norgripiense",
+        "Megalayense"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Britannica, *Holocene Epoch*",
+        "url": "https://www.britannica.com/science/Holocene-Epoch"
+      },
+      {
+        "title": "Walker, M. et al. (2018). Formal ratification of the subdivision of the Holocene Series/Epoch. *Episodes* 41: 213-223."
+      },
+      {
+        "title": "Britannica, *Quaternary*",
+        "url": "https://www.britannica.com/science/Quaternary"
+      },
+      {
+        "title": "Wikipedia ES, *Cuaternario*",
+        "url": "https://es.wikipedia.org/wiki/Cuaternario"
+      }
+    ]
+  }
+]

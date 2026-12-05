@@ -1,0 +1,1066 @@
+{
+  "hadico": {
+    "file": "/images/segments/hadico",
+    "alt": {
+      "es": "Paisaje volcánico al rojo vivo con ríos de lava, volcanes en erupción, rayos y meteoritos cayendo, bajo una Luna enorme que ocupa buena parte del cielo."
+    },
+    "caption": {
+      "es": "Recreación artística de la Tierra en el Hádico: lava, volcanes, impactos de meteoritos y una Luna mucho más cercana que hoy."
+    },
+    "author": "Tim Bertelink",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hadean.png",
+    "modified": false
+  },
+  "arcaico": {
+    "file": "/images/segments/arcaico",
+    "alt": {
+      "es": "Montículos oscuros y redondeados de estromatolitos bajo agua clara y poco profunda, sobre un fondo de arena blanca."
+    },
+    "caption": {
+      "es": "Estromatolitos vivos en Hamelin Pool, Shark Bay (Australia). Los microbios que los construyen dejaron estructuras parecidas en rocas de hace unos 3.480 millones de años."
+    },
+    "author": "Phil Whitehouse from London, United Kingdom",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hamelin_Pool_(Stromatolites)_(2051681803).jpg",
+    "modified": false
+  },
+  "proterozoico": {
+    "file": "/images/segments/proterozoico",
+    "alt": {
+      "es": "Fósil ovalado de Dickinsonia, con finos surcos que salen de una línea central, marcado en una roca rojiza."
+    },
+    "caption": {
+      "es": "Fósil de Dickinsonia en el Parque Nacional Nilpena Ediacara (Australia). Forma parte de la fauna de Ediacara, los primeros animales grandes, al final del Proterozoico."
+    },
+    "author": "Citronnel",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dickinsonia_observed_in_situ_at_Nilpena_Ediacara_National_Park.jpg",
+    "modified": false
+  },
+  "fanerozoico": {
+    "file": "/images/segments/fanerozoico",
+    "alt": {
+      "es": "Gran fósil de trilobites en una placa de roca ovalada: cuerpo segmentado con un eje central y costillas a ambos lados, expuesto sobre fondo oscuro."
+    },
+    "caption": {
+      "es": "Fósil de trilobites en el Museo del Desierto de Saltillo (México). Estos artrópodos marinos son uno de los iconos de la explosión cámbrica, con la que empieza el Fanerozoico."
+    },
+    "author": "Juan Carlos Fonseca Mata",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trilobite_fossil,_Desert_Museum.jpg",
+    "modified": false
+  },
+  "eoarcaico": {
+    "file": "/images/segments/eoarcaico",
+    "alt": {
+      "es": "Bloque de roca pulida con bandas onduladas grises y negras."
+    },
+    "caption": {
+      "es": "Formación de hierro bandeado de Isua (Groenlandia), de unos 3.800 millones de años, una de las rocas más antiguas de la Tierra. Museo Field de Chicago."
+    },
+    "author": "James St. John",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Graphitic_BIF_(meta-BIF)_(Eoarchean,_3.8_Ga;_Isua_Supracrustal_Belt,_southwestern_Greenland)_(15056531391).jpg",
+    "modified": false
+  },
+  "paleoarcaico": {
+    "file": "/images/segments/paleoarcaico",
+    "alt": {
+      "es": "Estromatolito fósil cortado: capas finas y onduladas de tonos amarillos y ocres."
+    },
+    "caption": {
+      "es": "Estromatolito del Paleoarcaico, formado capa a capa por tapetes de microbios. Museo de Historia Natural de Toulouse."
+    },
+    "author": "Didier Descouens",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stromatolithe_Pal%C3%A9oarch%C3%A9en_-_MNHT.PAL.2009.10.1.jpg",
+    "modified": false
+  },
+  "mesoarcaico": {
+    "file": "/images/segments/mesoarcaico",
+    "alt": {
+      "es": "Superficie anaranjada y rugosa de un tapete microbiano en agua poco profunda."
+    },
+    "caption": {
+      "es": "Tapete microbiano en una fuente termal de Yellowstone (EE. UU.). Comunidades microbianas parecidas cubrían las aguas someras del Mesoarcaico."
+    },
+    "author": "Alicejmichel",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Microbial_mat_-_asessions.jpg",
+    "modified": false
+  },
+  "neoarcaico": {
+    "file": "/images/segments/neoarcaico",
+    "alt": {
+      "es": "Roca pulida con bandas rojas de jaspe y bandas grises de hierro, plegadas en el centro."
+    },
+    "caption": {
+      "es": "Jaspilita de la Formación de hierro de Temagami (Canadá), de unos 2.700 millones de años: hierro bandeado formado cuando el oxígeno reaccionó con el hierro del mar."
+    },
+    "author": "James St. John",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jaspilite_banded_iron_formation_(BIF)_(Temagami_Iron-Formation,_Neoarchean,_2.736_Ga;_iron_mine_at_or_near_Temagami,_southeastern_Ontario,_Canada)_2_(14872602219).jpg",
+    "modified": false
+  },
+  "paleoproterozoico": {
+    "file": "/images/segments/paleoproterozoico",
+    "alt": {
+      "es": "Losa de roca rojiza con varias marcas finas en forma de espiral."
+    },
+    "caption": {
+      "es": "Fósiles de *Grypania spiralis* de Míchigan (EE. UU.), un posible alga en espiral visible a simple vista. CosmoCaixa, Barcelona."
+    },
+    "author": "Xvazquez",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grypania_spiralis.JPG",
+    "modified": false
+  },
+  "siderico": {
+    "file": "/images/segments/siderico",
+    "alt": {
+      "es": "Pared de roca con capas rojas, marrones y grises perfectamente horizontales."
+    },
+    "caption": {
+      "es": "Hierro bandeado en Dales Gorge (Australia Occidental). El Sidérico es la época de máxima formación de estas rocas."
+    },
+    "author": "Graeme Churchard from Bristol, UK",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banded_iron_formation_Dales_Gorge.jpg",
+    "modified": false
+  },
+  "riacico": {
+    "file": "/images/segments/riacico",
+    "alt": {
+      "es": "Fósil plano y ondulado, de color ocre, sobre fondo negro."
+    },
+    "caption": {
+      "es": "Fósil de la biota de Franceville (Gabón), de unos 2.100 millones de años. Algunos lo interpretan como uno de los primeros organismos multicelulares; es muy debatido."
+    },
+    "author": "Ventus55",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gabonionta_II.jpg",
+    "modified": false
+  },
+  "orosirico": {
+    "file": "/images/segments/orosirico",
+    "alt": {
+      "es": "Imagen de satélite de un paisaje marrón y verde con un arco de colinas que marca los restos de un cráter."
+    },
+    "caption": {
+      "es": "La cúpula de Vredefort (Sudáfrica) desde el satélite Landsat 8. Mide unos 90 km y es lo que queda del mayor cráter de impacto conocido."
+    },
+    "author": "NASA",
+    "license": "Dominio público",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing#Material_in_the_public_domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blast_From_the_Past-_Vredefort_Crater_(154502_-_lrg).jpg",
+    "modified": false
+  },
+  "estaterico": {
+    "file": "/images/segments/estaterico",
+    "alt": {
+      "es": "Río que cae en pequeñas cascadas entre bloques de roca rosada."
+    },
+    "caption": {
+      "es": "Cuarcita de Sioux en las cataratas de Sioux Falls (EE. UU.), de 1.650 a 1.700 millones de años: arenas antiguas convertidas en roca sobre un continente ya estable."
+    },
+    "author": "James St. John",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sioux_Falls_%26_Sioux_Quartzite_(Paleoproterozoic,_1.65-1.70_Ga;_Falls_Park,_Sioux_Falls,_South_Dakota,_USA)_11.jpg",
+    "modified": false
+  },
+  "mesoproterozoico": {
+    "file": "/images/segments/mesoproterozoico",
+    "alt": {
+      "es": "Corte pulido de roca con capas onduladas en forma de cúpula, en tonos rojizos y verdes."
+    },
+    "caption": {
+      "es": "Estromatolitos del Supergrupo Belt, en el Parque Nacional de los Glaciares (EE. UU.), formados por tapetes microbianos en el Mesoproterozoico."
+    },
+    "author": "James St. John",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stromatolites,_Belt_Supergroup,_Glacier_National_Park.jpg",
+    "modified": false
+  },
+  "calimico": {
+    "file": "/images/segments/calimico",
+    "alt": {
+      "es": "Superficie de roca clara dividida en polígonos por grietas rellenas."
+    },
+    "caption": {
+      "es": "Grietas de desecación en sedimentos del Supergrupo Belt (Parque Nacional de los Glaciares, EE. UU.): barro que se secó al sol hace más de 1.400 millones de años."
+    },
+    "author": "James St. John",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mudcracks_(Belt_Supergroup,_Mesoproterozoic;_Logan_Pass,_Glacier_National_Park,_Montana,_USA)_2.jpg",
+    "modified": false
+  },
+  "ectasico": {
+    "file": "/images/segments/ectasico",
+    "alt": {
+      "es": "Mapa del globo con los continentes de hace 1.260 millones de años en tonos verdes y ocres sobre fondo gris."
+    },
+    "caption": {
+      "es": "Reconstrucción de los continentes hace unos 1.260 millones de años, en pleno Ectásico."
+    },
+    "author": "Sammy2012",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1260_Ma_paleoglobe.png",
+    "modified": false
+  },
+  "estenico": {
+    "file": "/images/segments/estenico",
+    "alt": {
+      "es": "Mapa del globo con los continentes de hace 1.040 millones de años, en tonos verdes y ocres sobre fondo gris."
+    },
+    "caption": {
+      "es": "Reconstrucción de los continentes hace unos 1.040 millones de años, mientras se forma el supercontinente Rodinia."
+    },
+    "author": "Sammy2012",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1040_Ma_paleoglobe.png",
+    "modified": false
+  },
+  "neoproterozoico": {
+    "file": "/images/segments/neoproterozoico",
+    "alt": {
+      "es": "Primer plano de roca gris con muchas capas finas, oscuras y claras, alternas."
+    },
+    "caption": {
+      "es": "Ritmitas glaciares del Neoproterozoico en el desierto de Mojave (EE. UU.): capas depositadas bajo el hielo durante las glaciaciones de la «Tierra bola de nieve»."
+    },
+    "author": "James St. John",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Snowball_Earth_glacial_rhythmites_(Neoproterozoic;_Mojave_Desert,_California,_USA)_7.jpg",
+    "modified": false
+  },
+  "tonico": {
+    "file": "/images/segments/tonico",
+    "alt": {
+      "es": "Corte pulido de roca con columnas de capas curvas, rosadas y grises."
+    },
+    "caption": {
+      "es": "Estromatolitos de la Formación Bitter Springs (Australia), de unos 850 millones de años. Colección del Cranbrook Institute of Science (EE. UU.)."
+    },
+    "author": "James St. John",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stromatolites_(Bitter_Springs_Formation,_Neoproterozoic,_850_Ma;_Amadeus_Basin,_Australia)_2_(17371900891).jpg",
+    "modified": false
+  },
+  "criogenico": {
+    "file": "/images/segments/criogenico",
+    "alt": {
+      "es": "La Tierra vista desde el espacio, casi completamente cubierta de hielo blanco."
+    },
+    "caption": {
+      "es": "Recreación artística de una Tierra helada. Así pudo verse el planeta en las glaciaciones del Criogénico, cuando el hielo llegó casi hasta el ecuador."
+    },
+    "author": "Oleg Kuznetsov - 3depix - http://3depix.com/",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Snowball_Huronian.jpg",
+    "modified": false
+  },
+  "ediacarico": {
+    "file": "/images/segments/ediacarico",
+    "alt": {
+      "es": "Maqueta de un fondo marino con organismos en forma de hoja, discos y colchones acolchados."
+    },
+    "caption": {
+      "es": "Diorama del fondo marino del Ediacárico en el Museo de Historia Natural del Estado de Nebraska (EE. UU.), con organismos blandos de la fauna de Ediacara."
+    },
+    "author": "James St. John",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diorama_of_an_Ediacaran_seafloor_(44695869355).jpg",
+    "modified": false
+  },
+  "paleozoico": {
+    "file": "/images/segments/paleozoico",
+    "alt": {
+      "es": "Trilobite fósil dorado, con el cuerpo dividido en tres lóbulos, sobre una losa de roca."
+    },
+    "caption": {
+      "es": "Trilobite fósil en el Museo Geológico de Henan (China). Los trilobites vivieron durante todo el Paleozoico y se extinguieron al final del Pérmico."
+    },
+    "author": "Gary Todd",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fossil_Trilobite_(with_cast).jpg",
+    "modified": false
+  },
+  "cambrico": {
+    "file": "/images/segments/cambrico",
+    "alt": {
+      "es": "Ilustración de un fondo marino oscuro junto a un gran escarpe, con animales cámbricos nadando y animales luminiscentes en grupo."
+    },
+    "caption": {
+      "es": "Recreación artística de la fauna de Burgess Shale (Canadá), uno de los yacimientos más famosos del Cámbrico."
+    },
+    "author": "PaleoEquii",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burgess_Shale_reconstruction.jpg",
+    "modified": false
+  },
+  "terreneuviense": {
+    "file": "/images/segments/terreneuviense",
+    "alt": {
+      "es": "Superficie de roca gris con una fina huella fósil de excavación."
+    },
+    "caption": {
+      "es": "Huella fósil de *Treptichnus pedum*. Su primera aparición, en Terranova (Canadá), marca el inicio del Cámbrico."
+    },
+    "author": "Martin Smith",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:T_pedum_at_base_of_Cambrian.jpg",
+    "modified": false
+  },
+  "serie-2-cambrico": {
+    "file": "/images/segments/serie-2-cambrico",
+    "alt": {
+      "es": "Fósil aplanado de un animal de cuerpo alargado, dividido en dos partes, sobre roca amarillenta."
+    },
+    "caption": {
+      "es": "*Vetulicola cuneatus*, de la biota de Chengjiang (China), un cordado primitivo de unos 10 cm."
+    },
+    "author": "Woudloper",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vetulicola_cuneatus,_Chengjiang_biota_1.jpg",
+    "modified": false
+  },
+  "miaolingiense": {
+    "file": "/images/segments/miaolingiense",
+    "alt": {
+      "es": "Ilustración de un animal segmentado verde con cinco ojos y una trompa larga terminada en pinza."
+    },
+    "caption": {
+      "es": "Reconstrucción de *Opabinia regalis*, uno de los animales más extraños de Burgess Shale (Canadá)."
+    },
+    "author": "Junnn11",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:20191108_Opabinia_regalis.png",
+    "modified": false
+  },
+  "furongiense": {
+    "file": "/images/segments/furongiense",
+    "alt": {
+      "es": "Placa dorada redonda clavada en una pared de roca gris estratificada."
+    },
+    "caption": {
+      "es": "El «clavo dorado» de Paibi (Hunan, China), que marca en la roca el comienzo del Furongiense, la última época del Cámbrico."
+    },
+    "author": "Woudloper",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paibian_GSSP,_Huaqiao_Formation,_Hunan,_China.jpg",
+    "modified": false
+  },
+  "ordovicico": {
+    "file": "/images/segments/ordovicico",
+    "alt": {
+      "es": "Maqueta de un fondo marino con corales, briozoos, braquiópodos, trilobites y un nautiloideo de concha recta."
+    },
+    "caption": {
+      "es": "Diorama de un fondo marino del Ordovícico Superior en la zona de Cincinnati (EE. UU.). Museo de Historia Natural del Estado de Nebraska."
+    },
+    "author": "James St. John",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diorama_of_a_Cincinnatian_seafloor_(Late_Ordovician)_(44702899525).jpg",
+    "modified": false
+  },
+  "ordovicico-inferior": {
+    "file": "/images/segments/ordovicico-inferior",
+    "alt": {
+      "es": "Fósiles oscuros con forma de ramas finas y dentadas sobre roca amarillenta."
+    },
+    "caption": {
+      "es": "Graptolitos (*Pendeograptus fruticosus*) de hace unos 475 millones de años, cerca de Bendigo (Australia)."
+    },
+    "author": "Wilson44691",
+    "license": "Dominio público",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing#Material_in_the_public_domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:TetragraptusfruticosusBendigonian.jpg",
+    "modified": false
+  },
+  "ordovicico-medio": {
+    "file": "/images/segments/ordovicico-medio",
+    "alt": {
+      "es": "Fósil cilíndrico de concha recta y segmentada, sobre fondo oscuro."
+    },
+    "caption": {
+      "es": "Ortoceras, un nautiloideo de concha recta encontrado en Erfoud (Marruecos). Este ejemplar es del Silúrico, pero sus parientes ya abundaban en los mares del Ordovícico."
+    },
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Orthoceras,_Erfoud,_Marruecos,_2021-01-24,_DD_001-047_FS.jpg",
+    "modified": false
+  },
+  "ordovicico-superior": {
+    "file": "/images/segments/ordovicico-superior",
+    "alt": {
+      "es": "Crinoideo fósil con los brazos enrollados en espiral sobre una roca gris."
+    },
+    "caption": {
+      "es": "Crinoideo (*Iocrinus subcrassus*) del Ordovícico Superior de Ohio (EE. UU.). Museo de Ciencias Naturales de Houston."
+    },
+    "author": "Daderot",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Iocrinus_subcrassus,_crinoid,_Late_Ordovician,_McMillan_Formation,_Butler_County,_Ohio,_USA_-_Houston_Museum_of_Natural_Science_-_DSC01499.JPG",
+    "modified": false
+  },
+  "silurico": {
+    "file": "/images/segments/silurico",
+    "alt": {
+      "es": "Ilustración de un euriptérido azulado caminando por un fondo marino arenoso, con otro nadando detrás."
+    },
+    "caption": {
+      "es": "Recreación de *Eurypterus*, un «escorpión marino». Los euriptéridos fueron grandes depredadores de los mares del Silúrico."
+    },
+    "author": "Obsidian Soul Background: Dimitris Siskopoulos from Alexandroupolis, Greece",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eurypterus_Paleoart.jpg",
+    "modified": false
+  },
+  "llandovery": {
+    "file": "/images/segments/llandovery",
+    "alt": {
+      "es": "Losa de pizarra negra con pequeños fósiles curvos de graptolitos."
+    },
+    "caption": {
+      "es": "Graptolitos (*Campograptus millepeda*) en pizarras negras de El Pintado (España), de la época Llandovery."
+    },
+    "author": "Emilia Jarochowska",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Silurian_graptolite_Campograptus_millepeda.jpg",
+    "modified": false
+  },
+  "wenlock": {
+    "file": "/images/segments/wenlock",
+    "alt": {
+      "es": "Bloque de roca beige con la marca de una pequeña planta ramificada."
+    },
+    "caption": {
+      "es": "*Cooksonia barrandei*, de unos 432 millones de años, una de las plantas terrestres más antiguas. Museo Nacional de Praga."
+    },
+    "author": "Skot",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cooksonia_barrandei_(National_Museum_in_Prague).jpg",
+    "modified": false
+  },
+  "ludlow": {
+    "file": "/images/segments/ludlow",
+    "alt": {
+      "es": "Fósil oscuro de un euriptérido sobre una placa de roca gris."
+    },
+    "caption": {
+      "es": "Fósil de *Eurypterus remipes*, un «escorpión marino» del Silúrico Superior de Nueva York (EE. UU.)."
+    },
+    "author": "Photographer: Jon Augier",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eurypterus_remipes_remipes_fossil_2.jpg",
+    "modified": false
+  },
+  "pridoli": {
+    "file": "/images/segments/pridoli",
+    "alt": {
+      "es": "Maqueta colorida de un fondo marino con crinoideos, corales, peces, trilobites y un cefalópodo."
+    },
+    "caption": {
+      "es": "Diorama de un fondo marino del Silúrico en el Museo de Historia Natural del Estado de Nebraska (EE. UU.)."
+    },
+    "author": "James St. John",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diorama_of_a_Silurian_seafloor_-_cephalopod,_trilobites,_fish,_crinoids,_gastropods,_corals,_algae,_starfish,_brachiopods,_bryozoans_(44982225194).jpg",
+    "modified": false
+  },
+  "devonico": {
+    "file": "/images/segments/devonico",
+    "alt": {
+      "es": "Reconstrucción de la cabeza acorazada de un pez enorme con la boca abierta y placas cortantes en lugar de dientes."
+    },
+    "caption": {
+      "es": "Reconstrucción de la cabeza de *Dunkleosteus*, uno de los mayores peces acorazados (placodermos) del Devónico."
+    },
+    "author": "Neil Conway from Oakland, USA",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dunkleosteus_profile.jpg",
+    "modified": false
+  },
+  "devonico-inferior": {
+    "file": "/images/segments/devonico-inferior",
+    "alt": {
+      "es": "Dibujo de seis plantas pequeñas y sin hojas, con tallos que se dividen en dos."
+    },
+    "caption": {
+      "es": "Reconstrucción de las plantas del sílex de Rhynie (Escocia), como *Rhynia* y *Aglaophyton*, de los primeros ecosistemas terrestres."
+    },
+    "author": "Falconaumanni",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rhynie_Chert_flora.jpg",
+    "modified": false
+  },
+  "devonico-medio": {
+    "file": "/images/segments/devonico-medio",
+    "alt": {
+      "es": "Fragmento fósil de un tronco de árbol con la corteza marcada, expuesto en un museo."
+    },
+    "caption": {
+      "es": "Tronco fósil de *Wattieza* de Gilboa (Nueva York), uno de los primeros árboles. Museo del Estado de Nueva York."
+    },
+    "author": "Skye McDavid",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wattieza_trunk.jpg",
+    "modified": false
+  },
+  "devonico-superior": {
+    "file": "/images/segments/devonico-superior",
+    "alt": {
+      "es": "Ilustración de un pez con aletas carnosas y cabeza plana, apoyado en una orilla arenosa."
+    },
+    "caption": {
+      "es": "Recreación de *Tiktaalik roseae*, un pez de aletas lobuladas de hace unos 375 millones de años, a medio camino hacia los tetrápodos."
+    },
+    "author": "Zina Deretsky, National Science Foundation",
+    "license": "Dominio público",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing#Material_in_the_public_domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tiktaalik_roseae_life_restor.jpg",
+    "modified": false
+  },
+  "carbonifero": {
+    "file": "/images/segments/carbonifero",
+    "alt": {
+      "es": "Lámina antigua coloreada de un pantano con árboles altos y rectos, helechos y aguas tranquilas."
+    },
+    "caption": {
+      "es": "«Paisaje ideal de la época del carbón», lámina escolar alemana de paleontología del siglo XIX con un bosque pantanoso del Carbonífero."
+    },
+    "author": "Unknown authorUnknown author",
+    "license": "Dominio público",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing#Material_in_the_public_domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palaeontologische_Wandtafeln_-_Tafel_06_-_Ideale_Landschaft_aus_der_Steinkohlezeit.jpg",
+    "modified": false
+  },
+  "misisipico": {
+    "file": "/images/segments/misisipico",
+    "alt": {
+      "es": "Crinoideo fósil con un tallo largo y fino, sobre una losa de roca gris."
+    },
+    "caption": {
+      "es": "Crinoideo (*Cyathocrinites parvibrachiatus*) del Misisípico de Indiana (EE. UU.). Estos «lirios de mar» llenaban los mares someros de la época."
+    },
+    "author": "James St. John",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cyathocrinites_parvibrachiatus_(fossil_crinoid)_(Mississippian;_Crawfordsville,_Indiana,_USA)_1_(43319702742).jpg",
+    "modified": false
+  },
+  "misisipico-inferior": {
+    "file": "/images/segments/misisipico-inferior",
+    "alt": {
+      "es": "Crinoideo fósil con el cáliz y los brazos conservados, sobre roca gris."
+    },
+    "caption": {
+      "es": "Crinoideo fósil *Platycrinites hemisphericus*. Los crinoideos fueron muy abundantes en los mares del Misisípico Inferior."
+    },
+    "author": "Dwergenpaartje",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Platycrinites_hemisphericus.jpg",
+    "modified": false
+  },
+  "misisipico-medio": {
+    "file": "/images/segments/misisipico-medio",
+    "alt": {
+      "es": "Ilustración de un pequeño animal parecido a un lagarto, de cuerpo largo y patas cortas, sobre fondo negro."
+    },
+    "caption": {
+      "es": "Recreación de *Westlothiana lizziae*, un tetrápodo primitivo del yacimiento de East Kirkton (Escocia)."
+    },
+    "author": "Jacob Schick is the artist who recreated this artwork",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Westlothiana_render.png",
+    "modified": false
+  },
+  "misisipico-superior": {
+    "file": "/images/segments/misisipico-superior",
+    "alt": {
+      "es": "Maqueta de un tiburón con una estructura plana y dentada sobre el lomo, entre algas."
+    },
+    "caption": {
+      "es": "Diorama de *Stethacanthus*, un pez parecido a un tiburón del Misisípico. Museo de las Rocosas (Montana, EE. UU.)."
+    },
+    "author": "James St. John",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diorama_of_Mississippian_fossil_fish_-_Stethacanthus_(31828333408).jpg",
+    "modified": false
+  },
+  "pensilvanico": {
+    "file": "/images/segments/pensilvanico",
+    "alt": {
+      "es": "Dos ilustraciones de un árbol muy alto con tronco recto y copa ramificada, contra un cielo azul."
+    },
+    "caption": {
+      "es": "Dos reconstrucciones de *Lepidodendron aculeatum*, un licopodio gigante de los bosques de carbón."
+    },
+    "author": "Pott, Christian; Schöllmann, Lothar, Stefan Sølberg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lepidodendron_aculeatum_life_restoration.jpg",
+    "modified": false
+  },
+  "pensilvanico-inferior": {
+    "file": "/images/segments/pensilvanico-inferior",
+    "alt": {
+      "es": "Acantilado de rocas rojizas y grises junto al mar en la costa de Nueva Escocia."
+    },
+    "caption": {
+      "es": "Acantilados fósiles de Joggins (Canadá), donde se encontró *Hylonomus*, uno de los primeros reptiles."
+    },
+    "author": "Dustin M. Ramsey (Kralizec!)",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Joggins_Fossil_Cliffs_on_the_Bay_of_Fundy_at_Joggins,_NS_-_08734.JPG",
+    "modified": false
+  },
+  "pensilvanico-medio": {
+    "file": "/images/segments/pensilvanico-medio",
+    "alt": {
+      "es": "Ilustración de un animal alargado con una trompa fina terminada en pinza y ojos en los extremos de una barra."
+    },
+    "caption": {
+      "es": "Recreación del «monstruo de Tully» (*Tullimonstrum gregarium*), el enigmático animal del yacimiento de Mazon Creek (EE. UU.)."
+    },
+    "author": "Entelognathus",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tullimonstrum_recon.png",
+    "modified": false
+  },
+  "pensilvanico-superior": {
+    "file": "/images/segments/pensilvanico-superior",
+    "alt": {
+      "es": "Maqueta de una libélula gigante posada en el tronco de un árbol, en un bosque oscuro."
+    },
+    "caption": {
+      "es": "Maqueta de *Meganeura*, la libélula gigante, en el Museo Público de Milwaukee (EE. UU.)."
+    },
+    "author": "Michael Barera",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Milwaukee_Public_Museum_May_2023_10_(Third_Planet--Primeval_Forest_of_Northern_Illinois,_310_million_years_ago--Meganeura).jpg",
+    "modified": false
+  },
+  "permico": {
+    "file": "/images/segments/permico",
+    "alt": {
+      "es": "Modelo 3D de un animal de cuatro patas con una gran vela anaranjada sobre la espalda."
+    },
+    "caption": {
+      "es": "Reconstrucción de *Dimetrodon grandis*, un sinápsido con vela, pariente lejano de los mamíferos."
+    },
+    "author": "Max Bellomio",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dimetrodon_grandis_3D_Model_Reconstruction.png",
+    "modified": false
+  },
+  "cisuraliense": {
+    "file": "/images/segments/cisuraliense",
+    "alt": {
+      "es": "Esqueleto montado de un animal con una vela de espinas largas sobre la espalda."
+    },
+    "caption": {
+      "es": "Esqueleto de *Edaphosaurus pogonias*, un sinápsido herbívoro con vela. Museo Field de Chicago."
+    },
+    "author": "Jonathan Chen",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Edaphosaurus-Field_Museum.jpg",
+    "modified": false
+  },
+  "guadalupiense": {
+    "file": "/images/segments/guadalupiense",
+    "alt": {
+      "es": "Ilustración de dos animales robustos de cabeza grande y patas cortas en un paisaje seco."
+    },
+    "caption": {
+      "es": "Recreación de *Moschops capensis*, un dinocéfalo herbívoro del Pérmico Medio de Sudáfrica."
+    },
+    "author": "Creator:Dmitry Bogdanov",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Moschops_capensis.jpg",
+    "modified": false
+  },
+  "lopingiense": {
+    "file": "/images/segments/lopingiense",
+    "alt": {
+      "es": "Ilustración de un depredador de cuatro patas, rojizo, con grandes colmillos en forma de sable."
+    },
+    "caption": {
+      "es": "Recreación de *Inostrancevia africana*, un gorgonópsido de finales del Pérmico de Sudáfrica."
+    },
+    "author": "ДиБгд",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Inostrancevia_africana.jpg",
+    "modified": false
+  },
+  "mesozoico": {
+    "file": "/images/segments/mesozoico",
+    "alt": {
+      "es": "Ammonite fósil enrollado en espiral, con la concha marrón, en una roca caliza clara."
+    },
+    "caption": {
+      "es": "Ammonite en caliza. Los ammonites, parientes de los calamares con concha en espiral, son de los fósiles más comunes de los mares del Mesozoico."
+    },
+    "author": "James St. John",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ammonite_in_limestone_(Mesozoic).jpg",
+    "modified": false
+  },
+  "triasico": {
+    "file": "/images/segments/triasico",
+    "alt": {
+      "es": "Ilustración de un bosque con un gran depredador de cuatro patas, un herbívoro robusto y pequeños dinosaurios."
+    },
+    "caption": {
+      "es": "Recreación de un paisaje del Triásico Superior con *Postosuchus*, *Coelophysis* y *Placerias*."
+    },
+    "author": "ABelov2014",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Postosuchus,_Coelophysis,_and_Placerias.jpg",
+    "modified": false
+  },
+  "triasico-inferior": {
+    "file": "/images/segments/triasico-inferior",
+    "alt": {
+      "es": "Esqueleto montado de un animal robusto de cuatro patas con cabeza corta y dos colmillos."
+    },
+    "caption": {
+      "es": "Esqueleto de *Lystrosaurus georgi*, el herbívoro que se extendió por casi todo Pangea tras la gran extinción del Pérmico."
+    },
+    "author": "Jon Augier Museums Victoria",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lystrosaurus_georgi_mounted_skeleton.jpg",
+    "modified": false
+  },
+  "triasico-medio": {
+    "file": "/images/segments/triasico-medio",
+    "alt": {
+      "es": "Esqueleto de un reptil con un cuello larguísimo, más largo que el resto del cuerpo, colgado en una pared."
+    },
+    "caption": {
+      "es": "Esqueleto de *Tanystropheus*, un reptil de cuello extraordinariamente largo del Triásico Medio."
+    },
+    "author": "Ghedoghedo",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tanystropheus_longobardicus_4.JPG",
+    "modified": false
+  },
+  "triasico-superior": {
+    "file": "/images/segments/triasico-superior",
+    "alt": {
+      "es": "Ilustración de un dinosaurio carnívoro bípedo, con manchas oscuras, sobre fondo blanco."
+    },
+    "caption": {
+      "es": "Reconstrucción de *Herrerasaurus ischigualastensis*, uno de los dinosaurios más antiguos conocidos (Argentina)."
+    },
+    "author": "Fred Wierum",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Herrerasaurus_ischigualastensis_Illustration.jpg",
+    "modified": false
+  },
+  "jurasico": {
+    "file": "/images/segments/jurasico",
+    "alt": {
+      "es": "Ilustración de un dinosaurio de cuello muy largo y patas delanteras altas, sobre fondo negro."
+    },
+    "caption": {
+      "es": "Reconstrucción de *Brachiosaurus altithorax*, un saurópodo gigante del Jurásico Superior de Norteamérica."
+    },
+    "author": "DataBase Center for Life Science (DBCLS)",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:202009_Brachiosaurus_altithorax.png",
+    "modified": false
+  },
+  "jurasico-inferior": {
+    "file": "/images/segments/jurasico-inferior",
+    "alt": {
+      "es": "Cráneo fósil alargado de un reptil marino con un hocico largo y fino."
+    },
+    "caption": {
+      "es": "Cráneo de *Ichthyosaurus communis* de Lyme Regis (Inglaterra), los yacimientos donde buscaba fósiles Mary Anning. Museo Carnegie de Pittsburgh."
+    },
+    "author": "James St. John",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ichthyosaurus_communis_(fossil_ichthyosaur)_(Lower_Jurassic;_Lyme_Regis,_England)_1_(34978157203).jpg",
+    "modified": false
+  },
+  "jurasico-medio": {
+    "file": "/images/segments/jurasico-medio",
+    "alt": {
+      "es": "Ilustración de dos dinosaurios carnívoros bípedos, de color marrón, sobre fondo blanco."
+    },
+    "caption": {
+      "es": "Recreación de *Megalosaurus*, el primer dinosaurio con nombre científico (1824)."
+    },
+    "author": "LadyofHats Mariana Ruiz Altered by FunkMonk and Steveoc 86",
+    "license": "Dominio público",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing#Material_in_the_public_domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Megalosaurus_dinosaur.png",
+    "modified": false
+  },
+  "jurasico-superior": {
+    "file": "/images/segments/jurasico-superior",
+    "alt": {
+      "es": "Ilustración de un estegosaurio con placas en el lomo y púas en la cola, sobre fondo negro."
+    },
+    "caption": {
+      "es": "Reconstrucción de *Stegosaurus ungulatus*, de la Formación Morrison (EE. UU.)."
+    },
+    "author": "Connor Ashbridge",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stegosaurus_ungulatus.png",
+    "modified": false
+  },
+  "cretacico": {
+    "file": "/images/segments/cretacico",
+    "alt": {
+      "es": "Maqueta de un triceratops entre helechos en un bosque húmedo."
+    },
+    "caption": {
+      "es": "Maqueta de un *Triceratops* a la mitad de su tamaño real, en un bosque de helechos del Parque Nacional Great Otway (Australia)."
+    },
+    "author": "Martinvl",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:TriceratopsFernForest.jpg",
+    "modified": false
+  },
+  "cretacico-inferior": {
+    "file": "/images/segments/cretacico-inferior",
+    "alt": {
+      "es": "Ilustración de un pequeño dinosaurio con plumas negras y azuladas que salta entre árboles tras un pequeño pterosaurio."
+    },
+    "caption": {
+      "es": "Recreación de *Microraptor*, un dinosaurio con plumas de la biota de Jehol (China), cazando al pterosaurio *Nemicolopterus*."
+    },
+    "author": "User Lai bou shi",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Microraptor_hunting_Nemicolopterus.png",
+    "modified": false
+  },
+  "cretacico-superior": {
+    "file": "/images/segments/cretacico-superior",
+    "alt": {
+      "es": "Ilustración de un tiranosaurio caminando, visto de perfil sobre fondo negro."
+    },
+    "caption": {
+      "es": "Reconstrucción de *Tyrannosaurus rex* basada en el ejemplar «Black Beauty» (Canadá)."
+    },
+    "author": "Connor Ashbridge",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Life_reconstruction_of_Tyrannosaurus_rex_specimen_TMP_1981.006.0001_(%22Black_Beauty%22).png",
+    "modified": false
+  },
+  "cenozoico": {
+    "file": "/images/segments/cenozoico",
+    "alt": {
+      "es": "Pintura de una llanura con varios mamíferos extinguidos: rinocerontes, caballos, cerdos gigantes y camellos."
+    },
+    "caption": {
+      "es": "«Mamíferos de las llanuras del Mioceno», de Charles R. Knight: los mamíferos ocupan los ambientes que dejaron libres los dinosaurios."
+    },
+    "author": "Charles R. Knight",
+    "license": "Dominio público",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing#Material_in_the_public_domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Miocene_Plains_Mammals_by_Knight.jpg",
+    "modified": false
+  },
+  "paleogeno": {
+    "file": "/images/segments/paleogeno",
+    "alt": {
+      "es": "Esqueleto fósil de un lagarto aplastado en una losa de roca oscura."
+    },
+    "caption": {
+      "es": "Fósil de lagarto (necrosáurido) del yacimiento de Messel (Alemania), que conserva con gran detalle la vida del Paleógeno. Museo de Historia Natural de Viena."
+    },
+    "author": "Armin Reindl",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Messel_Necrosauridae.jpg",
+    "modified": false
+  },
+  "paleoceno": {
+    "file": "/images/segments/paleoceno",
+    "alt": {
+      "es": "Vértebra fósil enorme expuesta en una vitrina sobre fondo verde azulado."
+    },
+    "caption": {
+      "es": "Vértebra de *Titanoboa*, la serpiente gigante de las selvas del Paleoceno. Museo Geológico José Royo y Gómez (Bogotá)."
+    },
+    "author": "Anfecaro",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Titanoboa_paratype_precloacal_vertebra_UF-IGM_2.jpg",
+    "modified": false
+  },
+  "eoceno": {
+    "file": "/images/segments/eoceno",
+    "alt": {
+      "es": "Ilustración de una ballena primitiva muy alargada nadando en aguas azules."
+    },
+    "caption": {
+      "es": "Recreación de *Basilosaurus cetoides*, una de las primeras ballenas, del Eoceno."
+    },
+    "author": "Dominik Hammelsbruch",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Basilosaurus_cetoides.png",
+    "modified": false
+  },
+  "oligoceno": {
+    "file": "/images/segments/oligoceno",
+    "alt": {
+      "es": "Ilustración de un enorme rinoceronte sin cuernos, de patas largas y cuello alto, sobre fondo blanco."
+    },
+    "caption": {
+      "es": "Reconstrucción de *Paraceratherium*, el mamífero terrestre más grande conocido."
+    },
+    "author": "Dmitry Bogdanov",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Indricotherium11.jpg",
+    "modified": false
+  },
+  "neogeno": {
+    "file": "/images/segments/neogeno",
+    "alt": {
+      "es": "Ilustración de un bosque abierto con rinocerontes, cerdos y carnívoros, y un felino de dientes de sable en un árbol."
+    },
+    "caption": {
+      "es": "Recreación del ambiente y la fauna de Cerro de los Batallones (Madrid) hace unos 9 millones de años."
+    },
+    "author": "Mauricio Antón",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vallesian_Cerro_de_los_Batallones_environment_and_fauna.jpg",
+    "modified": false
+  },
+  "mioceno": {
+    "file": "/images/segments/mioceno",
+    "alt": {
+      "es": "Ilustración de un megalodón con la boca abierta en el mar, con ballenas y aves alrededor."
+    },
+    "caption": {
+      "es": "Recreación de *Otodus megalodon*, el tiburón gigante que dominó los mares del Mioceno."
+    },
+    "author": "Hugo Saláis",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Otodus_megalodon_in_sea_restoration.jpg",
+    "modified": false
+  },
+  "plioceno": {
+    "file": "/images/segments/plioceno",
+    "alt": {
+      "es": "Esqueleto humano pequeño e incompleto expuesto en una vitrina de madera."
+    },
+    "caption": {
+      "es": "Réplica del esqueleto de «Lucy» (*Australopithecus afarensis*), de unos 3,2 millones de años. Museo de Historia Natural de Cleveland."
+    },
+    "author": "Andrew from Cleveland, Ohio, USA",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lucy_Skeleton.jpg",
+    "modified": false
+  },
+  "cuaternario": {
+    "file": "/images/segments/cuaternario",
+    "alt": {
+      "es": "Ilustración de un paisaje nevado con mamuts lanudos, caballos, un rinoceronte lanudo y otros animales."
+    },
+    "caption": {
+      "es": "Fauna de la última glaciación en el norte de España, por Mauricio Antón: mamuts, caballos y rinoceronte lanudo."
+    },
+    "author": "Mauricio Antón",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ice_age_fauna_of_northern_Spain_-_Mauricio_Ant%C3%B3n.jpg",
+    "modified": false
+  },
+  "pleistoceno": {
+    "file": "/images/segments/pleistoceno",
+    "alt": {
+      "es": "Pintura de un bisonte rojo y negro sobre un fondo claro, al estilo del arte rupestre."
+    },
+    "caption": {
+      "es": "Interpretación moderna del bisonte del techo de la cueva de Altamira (Cantabria), pintado durante la última glaciación."
+    },
+    "author": "unknown prehistoric artist",
+    "license": "Dominio público",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing#Material_in_the_public_domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Altamira,_bison.jpg",
+    "modified": false
+  },
+  "holoceno": {
+    "file": "/images/segments/holoceno",
+    "alt": {
+      "es": "Restos de pilares de piedra en círculos en un yacimiento excavado en una colina árida."
+    },
+    "caption": {
+      "es": "Göbekli Tepe (Turquía), uno de los monumentos más antiguos conocidos, levantado al comienzo del Holoceno."
+    },
+    "author": "Teomancimit",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:G%C3%B6bekli_Tepe,_Urfa.jpg",
+    "modified": false
+  }
+}
