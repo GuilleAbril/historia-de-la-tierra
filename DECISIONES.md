@@ -73,3 +73,7 @@ Cuando la documentación de `docs/plan-app-geologica/` era ambigua o no se podí
 - **`BrowserRouter` + `404.html`** (copia de `index.html`) en lugar de `HashRouter`, para tener URLs limpias.
 - **El workflow pasa las mismas comprobaciones que se piden en local** (`tsc -b`, tests, lint, prettier) antes de compilar: si algo falla, no se publica.
 - **Node 24 en CI** (el mismo que en local); Vite 8 no funciona con versiones antiguas de Node 20.
+- **Repo en SHA-1**, no SHA-256: GitHub ofrece SHA-256 en *preview*, el soporte en `actions/checkout` es reciente, Git local (2.34) lo trata como experimental y no se puede mezclar con repos SHA-1. Sin ventaja práctica para este proyecto.
+- **`.gitattributes` con `eol=lf`:** Git en Windows tiene `core.autocrlf=true` y convertiría los ficheros a CRLF al sacarlos, lo que haría fallar `prettier --check`. Las imágenes van marcadas como binarias.
+- **Rutas profundas con código 404:** es el precio de `404.html` en GitHub Pages (ver `06-despliegue.md`). Se acepta por ahora; si hace falta SEO o vistas previas de enlaces, prerenderizar las rutas o pasar a Netlify.
+- **Rama `develop` para el día a día.** El workflow solo se dispara con `main`; así los cambios de documentación o el trabajo a medias no vuelven a publicar la web. Se pasa a `main` cuando hay algo que publicar.

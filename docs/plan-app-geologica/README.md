@@ -29,7 +29,7 @@ Pásale al asistente esta carpeta completa y un mensaje como:
 - **Precámbrico:** los niveles terminan donde la tabla de la ICS deja de subdividir (el Hádico no tiene eras; las eras del Arcaico no tienen periodos; los periodos del Proterozoico no tienen épocas).
 - **Idioma:** español, con la estructura preparada para añadir inglés más adelante (i18n).
 - **Stack:** React + Vite + TypeScript. Datos en JSON estático, sin backend.
-- **Hosting:** web estática en GitHub Pages (alternativa: Netlify).
+- **Hosting:** web estática en GitHub Pages (alternativa: Netlify). Publicada en <https://guilleabril.github.io/historia-de-la-tierra/>; se actualiza sola con cada push a `main`.
 - **Fichas:** con apartados (resumen, clima, vida, geografía, eventos clave, pisos/edades).
 - **Imágenes:** con licencia libre (Wikimedia Commons u otras), descargadas al proyecto y con su atribución visible.
 

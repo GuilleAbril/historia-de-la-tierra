@@ -9,6 +9,13 @@ Web estática (React 19 + TypeScript + Vite 8 + Tailwind 4 + Framer Motion) para
 - `DECISIONES.md`: decisiones tomadas y por qué. Léelo antes de cambiar algo relacionado y añade ahí las decisiones nuevas.
 - `README.md`: comandos.
 
+## Repositorio y despliegue
+
+- GitHub: `GuilleAbril/historia-de-la-tierra` (público, SHA-1). Ramas: **`develop`** para el trabajo diario (no despliega) y **`main`** para publicar: se pasa a `main` solo lo que debe salir en la web. Web: https://guilleabril.github.io/historia-de-la-tierra/.
+- Cada push a `main` lanza `.github/workflows/deploy.yml`: comprobaciones, build con `BASE_PATH=/<repo>/` y publicación en GitHub Pages. Si algo falla, no se publica. Detalles en `docs/plan-app-geologica/06-despliegue.md`.
+- `base` de Vite sale de `BASE_PATH` (en local, `/`). Las rutas a ficheros de `public/` deben anteponer `import.meta.env.BASE_URL` (como `ImageWithCredit`); el router ya usa `basename`.
+- Commit o push solo cuando lo pida el usuario. En Git Bash, para compilar con `BASE_PATH` hay que poner `MSYS_NO_PATHCONV=1`, o convierte la ruta a una de Windows.
+
 ## Imágenes
 
 Flujo en `scripts/` (detalles en `DECISIONES.md`, «Fase 4»):

@@ -51,7 +51,9 @@ Sigue las tareas en orden. Marca cada una con `[x]` al terminarla. Después de c
 ## Fase 6 · Despliegue
 
 - [x] Seguir `06-despliegue.md` (opción A: GitHub Pages): `base` por variable de entorno, workflow y `404.html`.
-- [ ] Comprobar en producción: recargar una ruta profunda funciona, imágenes cargan, atribuciones visibles.
+- [x] Publicada en https://guilleabril.github.io/historia-de-la-tierra/ (repo `GuilleAbril/historia-de-la-tierra`).
+- [x] Comprobar en producción: recargar una ruta profunda sirve la app (vía `404.html`), imágenes y favicon cargan.
+- [ ] Revisar a fondo en móvil y en otros navegadores (aspecto, tamaños táctiles, atribuciones visibles).
 
 ## Fase 7 · Extras (opcional)
 

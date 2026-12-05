@@ -1,5 +1,7 @@
 # Viaje por la historia de la Tierra
 
+**Web:** https://guilleabril.github.io/historia-de-la-tierra/
+
 Web interactiva para explorar la escala de tiempo geológico (eón → era → periodo → época). La documentación del proyecto está en [`docs/plan-app-geologica/`](docs/plan-app-geologica/README.md) y las decisiones tomadas durante el desarrollo, en [`DECISIONES.md`](DECISIONES.md).
 
 ## Comandos
@@ -18,4 +20,4 @@ Web interactiva para explorar la escala de tiempo geológico (eón → era → p
 
 ## Estado
 
-Fases 0-3 de [`07-tareas.md`](docs/plan-app-geologica/07-tareas.md) hechas: datos, navegación, diseño y animación. Fase 4 (imágenes) hecha: los 76 segmentos tienen imagen de Wikimedia Commons con licencia libre y su atribución (los eones, elegidos por el autor; el resto, por el asistente, ver `DECISIONES.md`). Fase 6: se publica en GitHub Pages (https://guilleabril.github.io/historia-de-la-tierra/) en cada push a `main`; ver [`06-despliegue.md`](docs/plan-app-geologica/06-despliegue.md).
+Fases 0-3 de [`07-tareas.md`](docs/plan-app-geologica/07-tareas.md) hechas: datos, navegación, diseño y animación. Fase 4 (imágenes) hecha: los 76 segmentos tienen imagen de Wikimedia Commons con licencia libre y su atribución (los eones, elegidos por el autor; el resto, por el asistente, ver `DECISIONES.md`). Fase 6 (despliegue) hecha: la web está en **https://guilleabril.github.io/historia-de-la-tierra/** y se vuelve a publicar sola en cada push a `main` (ver [`06-despliegue.md`](docs/plan-app-geologica/06-despliegue.md)). Queda pendiente la fase 5 (pulido: enlaces, accesibilidad, rendimiento, meta etiquetas) y revisar la web en móvil.
